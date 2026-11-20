@@ -1,0 +1,31 @@
+nombre = "O Te Ahi"
+rut = ""
+direccion = "Atamu Tekena, Hanga Roa, Isla de Pascua, Valparaíso"
+comuna = "Hanga Roa"
+region = "Valparaíso"
+rubro = "Cafetería"
+contacto = "Ariela Varela"
+telefono = "+56966728562"
+correo = "arioteahi@gmail.com"
+trabajadores = 10
+superficie_m2 = 200
+observaciones = "O Te Ahi es una pyme familiar de pastelería, panadería y cafetería ubicada en Rapa Nui, dedicada a ofrecer productos elaborados en el mismo local. Su propuesta combina panes, pasteles, repostería, café y preparaciones por lo que considera equipos de cocción, además se dispone de espacios para atención a clientes en el mismo local. "
+mapa_url = "https://www.google.com/maps/place/O+Te+Ahi/@-27.1512427,-109.4307383,214m/data=!3m1!1e3!4m6!3m5!1s0x9947fbd8247a5dab:0xeef57a623b61cc76!8m2!3d-27.1514221!4d-109.4306718!16s%2Fg%2F11g0cn3tlx?entry=ttu&g_ep=EgoyMDI2MTExNy4wIKXMDSoASAFQAw%3D%3D"
+latitud = -27.1512427
+longitud = -109.4307383
+schema_version = 1
+id = "EMP-016"
+created_at = "2026-11-20T14:35:15.457Z"
+updated_at = "2026-11-20T15:35:11.297Z"
+
+[sistema_fotovoltaico]
+estado = "planificado"
+proveedor = "Ilumina Energy"
+paneles = 16
+potencia_kwp = 15
+potencia_kwp_min = 6
+potencia_kwp_max = 15
+fecha_instalacion = "2026-12-20"
+tipo_conexion = "hibrido"
+almacenamiento_kwh = 0
+observaciones = "Cuenta con sistema de 4 paneles, actualmente se expande a 16 paneles, con más batería para un funcionamiento. "

@@ -1,0 +1,192 @@
+fecha = "2026-11-20"
+asesor = "Consultor Energético"
+grado_consumo = "moderado"
+descripcion_perfil = "Cada colegio tiene una cocina y es responsabilidad de la institución educativa el consumos. Cuenta con planilla de seguimiento de consumo, con un responsable designado en cada cocina. Con respecto al consumo de gas no hay una forma profesional de medición y sólo es informada por el personal de cocina de cada establecimiento. 3 cuentan con AC, Baeza, Eugenio,, Aldea, equipamiento de la empresa , ventiladores industriales, para cocinas y comedores. Cuentan con agua calefont para lavado de utensilio, puestos por la empresa.  En la bodega general trabajan 15 personas. Sin energías renovables. Cuenta con programa de mantenimiento y operación de los equipos refrigeración y equipos."
+usos_finales = [ "refrigeracion", "climatizacion", "coccion", "acs", "equipos_productivos" ]
+hallazgos = []
+recomendaciones = []
+acuerdos = []
+proxima_visita = ""
+observaciones = ""
+schema_version = 1
+id = "VIS-001"
+empresa_id = "EMP-017"
+created_at = "2026-11-20T17:58:57.514Z"
+updated_at = "2026-11-20T18:17:16.143Z"
+
+[[energeticos]]
+tipo = "electricidad"
+consumo = 3000
+unidad = "kWh/mes"
+costo = 1800000
+observacion = "en bodega general"
+
+[[energeticos]]
+tipo = "glp"
+consumo = 45
+unidad = "kg/mes"
+costo = 120000
+observacion = "cocina personal"
+
+[[equipos]]
+nombre = "fogones industrial"
+cantidad = 2
+horas_dia = 6
+estado = "regular"
+observacion = "por establecimiento"
+
+[[equipos]]
+nombre = "horno industrial"
+cantidad = 2
+horas_dia = 3
+estado = "regular"
+observacion = ""
+
+[[equipos]]
+nombre = "congeladores"
+cantidad = 2
+potencia_w = 250
+estado = "bueno"
+observacion = ""
+
+[[equipos]]
+nombre = "visi cooler"
+cantidad = 7
+potencia_w = 350
+estado = "bueno"
+observacion = ""
+
+[[equipos]]
+nombre = "refrigeradores"
+cantidad = 1
+estado = "bueno"
+observacion = ""
+
+[[equipos]]
+nombre = "camión refrigerado"
+cantidad = 1
+estado = "bueno"
+observacion = "materias primas refigeradas"
+
+[[equipos]]
+nombre = "camioneta"
+cantidad = 1
+estado = "bueno"
+observacion = "materias primas no refrigeradas"
+
+[[equipos]]
+nombre = "cámaras de refrigeración"
+cantidad = 1
+horas_dia = 24
+estado = "bueno"
+observacion = "funciona a 5C "
+
+[[equipos]]
+nombre = "cámaras de congelado"
+cantidad = 1
+horas_dia = 24
+estado = "bueno"
+observacion = "funciona a -18°C bodega general"
+
+[[equipos]]
+nombre = "aire acondicionado"
+cantidad = 3
+potencia_w = 2000
+horas_dia = 4
+estado = "bueno"
+observacion = "en cada colegio"
+
+[[equipos]]
+nombre = "aire acondicionado"
+cantidad = 1
+potencia_w = 2000
+horas_dia = 3
+estado = "bueno"
+observacion = "en bodega general"
+
+[[equipos]]
+nombre = "cortinas de viento"
+cantidad = 2
+estado = "bueno"
+observacion = "cocinas de colegios aldea y lorenzo"
+
+[evaluacion_fotovoltaica]
+consumo_mensual_kwh = 0
+consumo_diurno_pct = 50
+horas_sol_pico = 0
+performance_ratio = 0.8
+generacion_medida_kwh = 0
+autoconsumo_medido_kwh = 0
+excedentes_medidos_kwh = 0
+precio_kwh = 0
+precio_inyeccion_kwh = 0
+factor_co2_kg_kwh = 0.4
+observaciones = ""
+
+[secciones.iluminacion]
+puntaje = 0
+observaciones = ""
+tecnologia = "no_evaluado"
+estado = "no_evaluado"
+horas_uso_diarias = 0
+
+[secciones.refrigeracion]
+puntaje = 0
+observaciones = ""
+cantidad_equipos = 0
+antiguedad_anios = 0
+mantencion = "no_evaluado"
+
+[secciones.congelacion]
+puntaje = 0
+observaciones = ""
+cantidad_equipos = 0
+antiguedad_anios = 0
+estado = "no_evaluado"
+
+[secciones.climatizacion]
+puntaje = 0
+observaciones = ""
+tecnologia = ""
+mantenciones = "no_evaluado"
+control_temperatura = "no_evaluado"
+
+[secciones.acs]
+puntaje = 0
+observaciones = ""
+tecnologia = ""
+fuente_energetica = "electricidad"
+horarios = ""
+
+[secciones.coccion]
+puntaje = 0
+observaciones = ""
+equipos_principales = ""
+combustible = "electricidad"
+
+[secciones.motores]
+puntaje = 0
+observaciones = ""
+tipo = ""
+estado = "no_evaluado"
+mantencion = "no_evaluado"
+
+[secciones.envolvente]
+puntaje = 0
+observaciones = ""
+ventanas = "no_evaluado"
+puertas = "no_evaluado"
+infiltraciones = "no_evaluado"
+aislacion = "no_evaluado"
+
+[secciones.gestion]
+puntaje = 0
+observaciones = ""
+nivel = "no_evaluado"
+monitoreo = false
+responsable = ""
+
+[secciones.tarifas]
+puntaje = 0
+observaciones = ""
+tarifa_actual = ""

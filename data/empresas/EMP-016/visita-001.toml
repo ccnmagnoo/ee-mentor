@@ -1,0 +1,182 @@
+fecha = "2026-11-20"
+asesor = "Carlos Campos"
+grado_consumo = "relevante"
+descripcion_perfil = "O Te Ahi empresa de 13 años que funciona como panadería, cuenta con servicios de panadería para elaboración de masas, además un alá de atención a clientes que corresponde a O Te Ahí."
+usos_finales = [ "iluminacion", "refrigeracion", "climatizacion", "coccion", "acs", "equipos_productivos", "otros" ]
+hallazgos = []
+recomendaciones = []
+acuerdos = []
+proxima_visita = "2026-12-04"
+observaciones = ""
+schema_version = 1
+id = "VIS-001"
+empresa_id = "EMP-016"
+created_at = "2026-11-20T15:28:30.579Z"
+updated_at = "2026-11-20T15:46:06.000Z"
+
+[[energeticos]]
+tipo = "electricidad"
+unidad = "kWh/mes"
+costo = 3632000
+observacion = "mes"
+
+[[energeticos]]
+tipo = "glp"
+consumo = 4
+unidad = "balones/mes"
+costo = 500000
+observacion = "balones de 45 gas"
+
+[[equipos]]
+nombre = "sobadora"
+cantidad = 1
+estado = "bueno"
+observacion = ""
+
+[[equipos]]
+nombre = "hornos a combustión"
+cantidad = 2
+potencia_w = 4000
+horas_dia = 8
+estado = "regular"
+observacion = "hornos duales gas petroleo"
+
+[[equipos]]
+nombre = "hornos a gas/electricidad"
+cantidad = 1
+potencia_w = 3000
+horas_dia = 4
+estado = "bueno"
+observacion = "dual gas electricidad"
+
+[[equipos]]
+nombre = "batería"
+cantidad = 16
+horas_dia = 3
+estado = "bueno"
+observacion = "para iluminación"
+
+[[equipos]]
+nombre = "visi cooler"
+cantidad = 2
+potencia_w = 350
+horas_dia = 24
+estado = "regular"
+observacion = "doble puerta vertical"
+
+[[equipos]]
+nombre = "refrigeradores verticales"
+cantidad = 1
+estado = "bueno"
+observacion = "doble puerta función dual"
+
+[[equipos]]
+nombre = "mesones refrigerados"
+cantidad = 2
+potencia_w = 300
+estado = "bueno"
+observacion = "pastelería"
+
+[[equipos]]
+nombre = "cogelador vertical"
+cantidad = 2
+potencia_w = 350
+estado = "bueno"
+observacion = "pastelería materia prima"
+
+[[equipos]]
+nombre = "aire acondicionado"
+cantidad = 1
+potencia_w = 2000
+horas_dia = 0
+estado = "no_evaluado"
+observacion = "estado malo"
+
+[[equipos]]
+nombre = "luminaria LED"
+cantidad = 15
+potencia_w = 9
+horas_dia = 12
+estado = "bueno"
+observacion = "en sala de ventas y cocina"
+
+[evaluacion_fotovoltaica]
+consumo_mensual_kwh = 0
+consumo_diurno_pct = 50
+horas_sol_pico = 0
+performance_ratio = 0.8
+generacion_medida_kwh = 0
+autoconsumo_medido_kwh = 0
+excedentes_medidos_kwh = 0
+precio_kwh = 0
+precio_inyeccion_kwh = 0
+factor_co2_kg_kwh = 0.4
+observaciones = ""
+
+[secciones.iluminacion]
+puntaje = 0
+observaciones = ""
+tecnologia = "no_evaluado"
+estado = "no_evaluado"
+horas_uso_diarias = 0
+
+[secciones.refrigeracion]
+puntaje = 0
+observaciones = ""
+cantidad_equipos = 0
+antiguedad_anios = 0
+mantencion = "no_evaluado"
+
+[secciones.congelacion]
+puntaje = 0
+observaciones = ""
+cantidad_equipos = 0
+antiguedad_anios = 0
+estado = "no_evaluado"
+
+[secciones.climatizacion]
+puntaje = 0
+observaciones = ""
+tecnologia = ""
+mantenciones = "no_evaluado"
+control_temperatura = "no_evaluado"
+
+[secciones.acs]
+puntaje = 0
+observaciones = ""
+tecnologia = ""
+fuente_energetica = "electricidad"
+horarios = ""
+
+[secciones.coccion]
+puntaje = 0
+observaciones = ""
+equipos_principales = ""
+combustible = "electricidad"
+
+[secciones.motores]
+puntaje = 0
+observaciones = ""
+tipo = ""
+estado = "no_evaluado"
+mantencion = "no_evaluado"
+
+[secciones.envolvente]
+puntaje = 0
+observaciones = ""
+ventanas = "no_evaluado"
+puertas = "no_evaluado"
+infiltraciones = "no_evaluado"
+aislacion = "no_evaluado"
+
+[secciones.gestion]
+puntaje = 0
+observaciones = ""
+nivel = "no_evaluado"
+monitoreo = false
+responsable = ""
+
+[secciones.tarifas]
+puntaje = 0
+observaciones = ""
+tarifa_actual = ""

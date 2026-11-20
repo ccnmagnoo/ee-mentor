@@ -1,0 +1,31 @@
+nombre = "Tekarera"
+rut = ""
+direccion = ""
+comuna = "Hanga Roa"
+region = "Valparaíso"
+rubro = "Pequeña fábrica de alimentos"
+contacto = "María José Gómez Ruz"
+telefono = "+56933717015"
+correo = "majogomez.tekarera@gmail.com"
+trabajadores = 54
+superficie_m2 = 0
+observaciones = "Empresa dedicada a la alimentación escolar de 4 colegios de la isla y 3 jardines infantiles, se encuentran instalando. Lorenzo Baeza Vega, San Sebastián de Akivi, Hermano Eugenio Eyraud,, Liceo Aldea Educativa,  y a los jardines infantiles, Jardín Lucy Mahatu Riva (Junji), J. HARE NGA POKI (Junji), J. UMANGA RIKIRIKI (Integra). Cuenta con 33 manipuladores, 1 manipulador por cada 70 raciones. Cuenta con una bodega general donde mantienen refrigerado y almacenado los alimentos\r\n\r\n"
+schema_version = 1
+id = "EMP-017"
+created_at = "2026-11-20T17:41:35.779Z"
+updated_at = "2026-11-20T18:14:24.313Z"
+mapa_url = "https://www.google.com/maps/place/Isla+de+Pascua/@-27.1461534,-109.4249701,103m/data=!3m1!1e3!4m6!3m5!1s0x9947f017a8d4ae2b:0xbbe5b3edc02a2db6!8m2!3d-27.112723!4d-109.3496865!16zL20vMGRfeno?entry=ttu&g_ep=EgoyMDI2MTExNy4wIKXMDSoASAFQAw%3D%3D"
+latitud = -27.1461534
+longitud = -109.4249701
+
+[sistema_fotovoltaico]
+estado = "no_aplica"
+proveedor = ""
+paneles = 0
+potencia_kwp = 0
+potencia_kwp_min = 0
+potencia_kwp_max = 0
+fecha_instalacion = ""
+tipo_conexion = "no_definido"
+almacenamiento_kwh = 0
+observaciones = ""
