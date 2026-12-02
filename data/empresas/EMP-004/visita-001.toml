@@ -1,18 +1,16 @@
 fecha = "2026-11-03"
 asesor = "Carlos Campos"
 grado_consumo = "relevante"
-descripcion_perfil = "Mini Market Kaitoue corresponde a un establecimiento comercial dedicado a la venta de abarrotes, artículos de aseo, bebidas, cigarros y productos congelados, incluyendo carnes y hamburguesas. La empresa mantiene su inicio de actividades formalizado ante el Servicio de Impuestos Internos (SII) y cuenta con sus patentes comerciales vigentes.\r\nPara el desarrollo de sus operaciones dispone de una importante infraestructura de refrigeración, compuesta por cuatro congeladores, seis equipos tipo visi cooler y dos vitrinas refrigeradas destinadas a la conservación y exhibición de helados y productos cárnicos. Adicionalmente, cuenta con dos contenedores utilizados para almacenamiento de mercaderías e insumos.\r\nRespecto de sus instalaciones eléctricas, la empresa ha realizado de manera constante trabajos de mantenimiento y mejoras parciales. Si bien estas intervenciones presentan una calidad evaluada como regular, las instalaciones se mantienen operativas y funcionales para las necesidades actuales del establecimiento.\r\nUno de los principales desafíos identificados corresponde a las dificultades logísticas asociadas al abastecimiento de productos en la isla. En este contexto, la empresa señala haber experimentado pérdidas cercanas a los $50 millones debido al vencimiento de mercaderías provocado por retrasos en el transporte marítimo.\r\nAsimismo, se observa la implementación de diversas buenas prácticas de gestión energética. \r\nEl establecimiento cuenta con iluminación LED en la totalidad de sus dependencias y realiza mantenimiento preventivo periódico de los equipos de refrigeración. Estas labores son coordinadas con un especialista de la Armada, proveedor de confianza para la empresa, lo que permite asegurar la continuidad operativa y el adecuado funcionamiento de los sistemas.\r\nEl local dispone además de dos equipos de aire acondicionado, cuyo uso varía según las condiciones climáticas y los requerimientos de confort térmico del recinto. En relación con la cultura energética, existe conocimiento básico sobre el uso eficiente de la energía entre los trabajadores. Durante la jornada nocturna se procura desconectar aquellos equipos considerados no críticos, aunque una parte importante del equipamiento de refrigeración debe mantenerse en funcionamiento continuo para garantizar la conservación de los productos comercializados.\r\nEn términos generales, la empresa evidencia interés por mejorar su desempeño energético mediante la incorporación de tecnologías más eficientes y la adopción de medidas de mantenimiento preventivo, existiendo oportunidades de mejora asociadas a la gestión integral de los consumos eléctricos y al fortalecimiento de las prácticas de eficiencia energética. "
+descripcion_perfil = "Mini Market Kaitoue corresponde a un establecimiento comercial dedicado a la venta de abarrotes, artículos de aseo, bebidas, cigarros y productos congelados, incluyendo carnes y hamburguesas. La empresa mantiene su inicio de actividades formalizado ante el Servicio de Impuestos Internos (SII) y cuenta con sus patentes comerciales vigentes.\r\nPara el desarrollo de sus operaciones dispone de una importante infraestructura de refrigeración, compuesta por cuatro congeladores, seis equipos tipo visi cooler y dos vitrinas refrigeradas destinadas a la conservación y exhibición de helados y productos animales. Adicionalmente, cuenta con dos contenedores utilizados para almacenamiento de mercaderías e insumos.\r\nRespecto de sus instalaciones eléctricas, la empresa ha realizado de manera constante trabajos de mantenimiento y mejoras parciales. Si bien estas intervenciones presentan una calidad evaluada como regular, las instalaciones se mantienen operativas y funcionales para las necesidades actuales del establecimiento.\r\nUno de los principales desafíos identificados corresponde a las dificultades logísticas asociadas al abastecimiento de productos en la isla. En este contexto, la empresa señala haber experimentado pérdidas cercanas a los $50 millones debido al vencimiento de mercaderías provocado por retrasos en el transporte marítimo.\r\nAsimismo, se observa la implementación de diversas buenas prácticas de gestión energética. \r\nEl establecimiento cuenta con iluminación LED en la totalidad de sus dependencias y realiza mantenimiento preventivo periódico de los equipos de refrigeración. Estas labores son coordinadas con un especialista de la Armada, proveedor de confianza para la empresa, lo que permite asegurar la continuidad operativa y el adecuado funcionamiento de los sistemas.\r\nEl local dispone además de dos equipos de aire acondicionado, cuyo uso varía según las condiciones climáticas y los requerimientos de confort térmico del recinto. En relación con la cultura energética, existe conocimiento básico sobre el uso eficiente de la energía entre los trabajadores. Durante la jornada nocturna se procura desconectar aquellos equipos considerados no críticos, aunque una parte importante del equipamiento de refrigeración debe mantenerse en funcionamiento continuo para garantizar la conservación de los productos comercializados.\r\nEn términos generales, la empresa evidencia interés por mejorar su desempeño energético mediante la incorporación de tecnologías más eficientes y la adopción de medidas de mantenimiento preventivo, existiendo oportunidades de mejora asociadas a la gestión integral de los consumos eléctricos y al fortalecimiento de las prácticas de eficiencia energética. "
 usos_finales = [ "iluminacion", "refrigeracion", "climatizacion" ]
-hallazgos = []
-recomendaciones = []
-acuerdos = []
+acuerdos = [ "En consideración del interés demostrado por la empresa en mejorar su desempeño energético mediante la incorporación de tecnologías más eficientes y la ejecución de acciones de mantenimiento preventivo, y atendiendo a las capacidades operativas y recursos disponibles propios de una pequeña empresa, se propone establecer un proceso de acompañamiento orientado a la implementación progresiva de medidas de gestión energética. Por su parte, el equipo de acompañamiento brindará orientación técnica para la identificación de oportunidades de mejora, apoyará la elaboración de un plan de acción acorde a las necesidades del negocio, facilitará herramientas sencillas para el seguimiento de consumos e indicadores, orientará respecto de programas e instrumentos de apoyo disponibles para proyectos de eficiencia energética y efectuará un seguimiento periódico de los compromisos acordados. Lo anterior permitirá fortalecer las capacidades de gestión energética de la empresa, promoviendo la mejora continua, la optimización de costos operacionales y la adopción gradual de prácticas que favorezcan un uso más eficiente de la energía." ]
 proxima_visita = "2026-11-30"
-observaciones = ""
+observaciones = "Informe elaborado mediante entrevista online y revisiones a través de revisión guiada por webcam. Requiere una validación posterior en terreno para verificar cada uno de los hallazgos y recomendaciones."
 schema_version = 1
 id = "VIS-001"
 empresa_id = "EMP-004"
 created_at = "2026-11-03T14:33:56.931Z"
-updated_at = "2026-11-10T18:21:05.852Z"
+updated_at = "2026-12-02T14:23:52.326Z"
 
 [[energeticos]]
 tipo = "electricidad"
@@ -75,17 +73,17 @@ horas_uso_diarias = 6
 
 [secciones.refrigeracion]
 puntaje = 2
-observaciones = "6 Equipos tipo visi cooler utilizados para la refrigeración de bebestibles, prostres y lácteos en exposición. Adicionalmente el establecimiento cuenta con dos vitrinas refrigeradas para carnes y productos lácteos como quesos, jamones , yogures, entre otros. Estos equipos se usan tanto para exhibición como para almacenamiento de los mismo."
+observaciones = "6 Equipos tipo visi cooler utilizados para la refrigeración de bebestibles, prostres y lácteos en exposición. Adicionalmente el establecimiento cuenta con 2 vitrinas refrigeradas para carnes y productos lácteos como quesos, jamones , yogures, entre otros. Estos equipos se usan tanto para exhibición como para almacenamiento de dichos insumos."
 cantidad_equipos = 8
 antiguedad_anios = 5
 mantencion = "ocasional"
 
 [secciones.congelacion]
-puntaje = 0
-observaciones = ""
-cantidad_equipos = 0
-antiguedad_anios = 0
-estado = "no_evaluado"
+puntaje = 2
+observaciones = "Los equipos son del tipo horizontal , adecuado para almacenamiento de los productos. Estos cuentan con un mantenimiento regula por parte de profesionales especializado, pero no se detecta ninguna documentación de operación ni registro formal de estos."
+cantidad_equipos = 4
+antiguedad_anios = 5
+estado = "bueno"
 
 [secciones.climatizacion]
 puntaje = 0
@@ -115,21 +113,161 @@ estado = "no_evaluado"
 mantencion = "no_evaluado"
 
 [secciones.envolvente]
-puntaje = 0
-observaciones = ""
-ventanas = "no_evaluado"
-puertas = "no_evaluado"
-infiltraciones = "no_evaluado"
-aislacion = "no_evaluado"
+puntaje = 2
+observaciones = "El establecimiento es de construcción liviana, con aperturas que permite la ventilación natural, pero sin control de este. No cuenta con cortinas de viento, ni tampoco hay disposición de los equipos que permita óptima ventilación de los equipos de refrigeración, acumulando a veces aire caliente al interior del local."
+ventanas = "regular"
+puertas = "deficiente"
+infiltraciones = "deficiente"
+aislacion = "deficiente"
 
 [secciones.gestion]
-puntaje = 0
-observaciones = ""
-nivel = "no_evaluado"
+puntaje = 2
+observaciones = "Si bien existe una base informal de buen uso de la energía, este no se encuentra claramente identificada, ni hay documentación que respalde la ejecución y seguimiento de dichas medidas de cuidado. Al ser una empresa pequeña, la internalización de dicha gestión caerá directamente en la propietaria y requiere la adaptación progresiva de dicho sistema de gestión que se ajuste a las necesidades y disponibilidad de la usuaria."
+nivel = "sin_gestion"
 monitoreo = false
-responsable = ""
+responsable = "Propietaria"
 
 [secciones.tarifas]
-puntaje = 0
+puntaje = 3
 observaciones = ""
-tarifa_actual = ""
+tarifa_actual = "Tarifa domiciliaria mayor a 75 kWh"
+
+[[hallazgos]]
+hallazgo_id = "HAL-CONG-01"
+justificacion = ""
+
+[[hallazgos]]
+hallazgo_id = "HAL-CONG-03"
+justificacion = ""
+
+[[hallazgos]]
+hallazgo_id = "HAL-ENV-01"
+justificacion = ""
+
+[[hallazgos]]
+hallazgo_id = "HAL-ENV-02"
+justificacion = ""
+
+[[hallazgos]]
+hallazgo_id = "HAL-ENV-03"
+justificacion = "Construcción liviana con cielo expuesto a la techumbre."
+
+[[hallazgos]]
+hallazgo_id = "HAL-KB-ENV-01"
+justificacion = ""
+
+[[hallazgos]]
+hallazgo_id = "HAL-PROD-01"
+justificacion = ""
+
+[[hallazgos]]
+hallazgo_id = "HAL-GEST-01"
+justificacion = ""
+
+[[hallazgos]]
+hallazgo_id = "HAL-GEST-02"
+justificacion = ""
+
+[[hallazgos]]
+hallazgo_id = "HAL-GEST-03"
+justificacion = ""
+
+[[hallazgos]]
+hallazgo_id = "HAL-GEST-06-GEN"
+justificacion = ""
+
+[[hallazgos]]
+hallazgo_id = "HAL-ILUM-03"
+justificacion = ""
+
+[[hallazgos]]
+hallazgo_id = "HAL-ILUM-04"
+justificacion = ""
+
+[[hallazgos]]
+hallazgo_id = "HAL-REFR-01"
+justificacion = ""
+
+[[hallazgos]]
+hallazgo_id = "HAL-REFR-02"
+justificacion = ""
+
+[[hallazgos]]
+hallazgo_id = "HAL-REFR-04"
+justificacion = "Existen oportunidades de mejora para configurar setpoints de operación por temporada y horarios de utilización de los equipos de refrigeración, diferenciado por tipo de productos."
+
+[[hallazgos]]
+hallazgo_id = "HAL-REFR-06"
+justificacion = ""
+
+[[recomendaciones]]
+recomendacion_id = "REC-CONG-01"
+observacion = ""
+
+[[recomendaciones]]
+recomendacion_id = "REC-CONG-03"
+observacion = ""
+
+[[recomendaciones]]
+recomendacion_id = "REC-ENV-01"
+observacion = ""
+
+[[recomendaciones]]
+recomendacion_id = "REC-ENV-02"
+observacion = ""
+
+[[recomendaciones]]
+recomendacion_id = "REC-ENV-03"
+observacion = ""
+
+[[recomendaciones]]
+recomendacion_id = "REC-PROD-01"
+observacion = ""
+
+[[recomendaciones]]
+recomendacion_id = "REC-GEST-01"
+observacion = ""
+
+[[recomendaciones]]
+recomendacion_id = "REC-GEST-02"
+observacion = ""
+
+[[recomendaciones]]
+recomendacion_id = "REC-GEST-03"
+observacion = ""
+
+[[recomendaciones]]
+recomendacion_id = "REC-GEST-06-GEN"
+observacion = ""
+
+[[recomendaciones]]
+recomendacion_id = "REC-KB-GESTO-01"
+observacion = ""
+
+[[recomendaciones]]
+recomendacion_id = "REC-ILUM-02"
+observacion = ""
+
+[[recomendaciones]]
+recomendacion_id = "REC-ILUM-03"
+observacion = ""
+
+[[recomendaciones]]
+recomendacion_id = "REC-REFR-01"
+observacion = ""
+
+[[recomendaciones]]
+recomendacion_id = "REC-REFR-02"
+observacion = ""
+
+[[recomendaciones]]
+recomendacion_id = "REC-REFR-04"
+observacion = ""
+
+[[recomendaciones]]
+recomendacion_id = "REC-REFR-05"
+observacion = ""
+
+[[recomendaciones]]
+recomendacion_id = "REC-REFR-06"
+observacion = ""
