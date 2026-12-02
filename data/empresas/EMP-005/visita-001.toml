@@ -1,19 +1,16 @@
 fecha = "2026-11-03"
 asesor = "Carlos Campos"
 grado_consumo = "moderado"
-descripcion_perfil = "La empresa presenta una demanda energética asociada principalmente a procesos de elaboración gastronómica, conservación de alimentos, iluminación y servicios complementarios para la atención de clientes, los cuales vienen generalmente agrupados mediante operadores y paquetes turísticos. Asimismo, los sucesivos cambios de ubicación que ha experimentado el establecimiento a lo largo de su historia han requerido la adaptación e implementación reiterada de instalaciones eléctricas y equipamiento, generando desafíos permanentes en materia de infraestructura energética, pero también oportunidades para incorporar mejoras tecnológicas orientadas a la reducción de costos operacionales y al uso eficiente de la energía.\r\n\r\nEl comportamiento energético del restaurante presenta una marcada variabilidad estacional, estrechamente relacionada con las fluctuaciones de la actividad turística en Rapa Nui y con las condiciones climáticas propias de la isla. El establecimiento opera bajo un modelo de negocio mixto, funcionando como restaurante durante el día y como bar durante la tarde y primeras horas de la noche, aprovechando su privilegiada ubicación costera y el atractivo paisajístico de su entorno. Su horario de atención se extiende entre las 10:00 y las 23:00 horas, brindando servicios tanto a clientes individuales bajo modalidad de carta como a grupos organizados por agencias de turismo nacionales e internacionales. La capacidad máxima de atención alcanza aproximadamente 50 comensales.\r\n\r\nEn el ámbito de la producción gastronómica, la energía térmica utilizada para la preparación de alimentos proviene principalmente de Gas Licuado de Petróleo (GLP). El establecimiento dispone de cuatro cocinas industriales con quemadores a gas y una grilla de cocción, equipamiento que concentra gran parte de los requerimientos energéticos asociados a la operación culinaria. Actualmente no cuenta con sistemas de aprovechamiento solar térmico para la producción de agua caliente sanitaria o apoyo a procesos productivos, situación que se encuentra condicionada por la naturaleza arrendada del inmueble, lo que limita la realización de inversiones permanentes o de difícil traslado.\r\n\r\nEn cuanto al suministro eléctrico, el restaurante ha incorporado una solución fotovoltaica aislada (off-grid), destinada principalmente a abastecer sistemas de iluminación. Esta instalación cuenta con almacenamiento mediante baterías, permitiendo una autonomía cercana a cuatro horas y contribuyendo a disminuir parcialmente la dependencia de la red eléctrica convencional durante determinados periodos de operación.\r\n\r\nLa refrigeración constituye uno de los principales centros de consumo eléctrico del establecimiento, dada la necesidad de mantener condiciones adecuadas de conservación para alimentos y bebidas. La infraestructura disponible contempla cuatro congeladores horizontales destinados al almacenamiento de carnes, pescados, mariscos y vegetales; una cámara de congelación de pequeña capacidad orientada a la producción y almacenamiento de hielo; dos congeladores verticales para frutas porcionadas y postres; además de cinco equipos tipo V-Cooler, utilizados para la conservación de vinos, bebidas, alimentos frescos y otros insumos gastronómicos.\r\n\r\nRespecto de la iluminación, el restaurante ha realizado una transición completa hacia tecnología LED, medida que contribuye significativamente a la reducción del consumo eléctrico. Esta estrategia se complementa con un amplio aprovechamiento de la iluminación natural, favorecido por el diseño arquitectónico del local y su orientación. Como resultado, gran parte de la jornada diurna puede desarrollarse con un uso mínimo de iluminación artificial.\r\n\r\nLas características constructivas del establecimiento también aportan a la eficiencia energética. El recinto cuenta con cerramientos de PVC flexible que, durante la temporada invernal, son protegidos mediante tablillas para reducir pérdidas térmicas y mejorar el confort interior. En los meses de verano estas protecciones son retiradas o permanecen abiertas, favoreciendo la ventilación natural, la integración con el entorno costero y la disminución de requerimientos de climatización artificial.\r\n\r\nComplementariamente, el Restaurant Neptuno mantiene una política de mantenimiento preventivo consolidada. Anualmente, durante el mes de mayo, se ejecuta una revisión integral de sus instalaciones y equipos, considerando actividades de limpieza, mantenimiento correctivo menor y reemplazo de componentes cuando resulta necesario. Estas labores son desarrolladas por un técnico mantenedor que presta servicios de forma continua desde el año 2015, lo que ha permitido conservar adecuados niveles de desempeño operacional y evitar pérdidas energéticas derivadas de fallas o deterioro de los equipos.\r\n"
+descripcion_perfil = "La empresa presenta una demanda energética asociada principalmente a procesos de elaboración gastronómica, conservación de alimentos, iluminación y servicios complementarios para la atención de clientes, los cuales vienen generalmente agrupados mediante operadores y paquetes turísticos. Debido a los sucesivos cambios de ubicación que ha experimentado el establecimiento a lo largo de su historia han requerido la adaptación e implementación reiterada de instalaciones eléctricas y equipamiento, generando desafíos permanentes en materia de infraestructura energética, pero también oportunidades para incorporar mejoras tecnológicas orientadas a la reducción de costos operacionales y al uso eficiente de la energía.\r\n\r\nEl comportamiento energético del restaurante presenta una marcada variabilidad estacional, estrechamente relacionada con las fluctuaciones de la actividad turística en Rapa Nui y con las condiciones climáticas propias de la isla. El establecimiento opera bajo un modelo de negocio mixto, funcionando como restaurante durante el día y como bar durante la tarde y primeras horas de la noche, aprovechando su privilegiada ubicación costera y el atractivo paisajístico de su entorno. Su horario de atención se extiende entre las 10:00 y las 23:00 horas, brindando servicios tanto a clientes individuales bajo modalidad de carta como a grupos organizados por agencias de turismo nacionales e internacionales. La capacidad máxima de atención alcanza aproximadamente 50 comensales.\r\n\r\nEn el ámbito de la producción gastronómica, la energía térmica utilizada para la preparación de alimentos proviene principalmente de Gas Licuado de Petróleo (GLP). El establecimiento dispone de cuatro cocinas industriales con quemadores a gas y una grilla de cocción, equipamiento que concentra gran parte de los requerimientos energéticos asociados a la operación culinaria. Actualmente no cuenta con sistemas de aprovechamiento solar térmico para la producción de agua caliente sanitaria o apoyo a procesos productivos, situación que se encuentra condicionada por la naturaleza arrendada del inmueble, lo que limita la realización de inversiones permanentes o de difícil traslado.\r\n\r\nEn cuanto al suministro eléctrico, el restaurante ha incorporado una solución fotovoltaica aislada (off-grid), destinada principalmente a abastecer sistemas de iluminación. Esta instalación cuenta con almacenamiento mediante baterías, permitiendo una autonomía cercana a cuatro horas y contribuyendo a disminuir parcialmente la dependencia de la red eléctrica convencional durante determinados periodos de operación.\r\n\r\nLa refrigeración constituye uno de los principales centros de consumo eléctrico del establecimiento, dada la necesidad de mantener condiciones adecuadas de conservación para alimentos y bebidas. La infraestructura disponible contempla cuatro congeladores horizontales destinados al almacenamiento de carnes, pescados, mariscos y vegetales; una cámara de congelación de pequeña capacidad orientada a la producción y almacenamiento de hielo; dos congeladores verticales para frutas en porciones y postres; además de cinco equipos tipo visi cooler, utilizados para la conservación de vinos, bebidas, alimentos frescos y otros insumos gastronómicos.\r\n\r\nRespecto de la iluminación, el restaurante ha realizado una transición completa hacia tecnología LED, medida que contribuye significativamente a la reducción del consumo eléctrico. Esta estrategia se complementa con un amplio aprovechamiento de la iluminación natural, favorecido por el diseño arquitectónico del local y su orientación. Como resultado, gran parte de la jornada diurna puede desarrollarse con un uso mínimo de iluminación artificial.\r\n\r\nLas características constructivas del establecimiento también aportan a la eficiencia energética. El recinto cuenta con cerramientos de PVC flexible que, durante la temporada invernal, son protegidos mediante tablillas para reducir pérdidas térmicas y mejorar el confort interior. En los meses de verano estas protecciones son retiradas o permanecen abiertas, favoreciendo la ventilación natural, la integración con el entorno costero y la disminución de requerimientos de climatización artificial.\r\n\r\nComplementariamente, el Restaurant Neptuno mantiene una política de mantenimiento preventivo consolidada. Anualmente, durante el mes de mayo, se ejecuta una revisión integral de sus instalaciones y equipos, considerando actividades de limpieza, mantenimiento correctivo menor y reemplazo de componentes cuando resulta necesario. Estas labores son desarrolladas por un técnico mantenedor que presta servicios de forma continua desde el año 2015, lo que ha permitido conservar adecuados niveles de desempeño operacional y evitar pérdidas energéticas derivadas de fallas o deterioro de los equipos.\r\n"
 usos_finales = [ "iluminacion", "refrigeracion", "coccion", "acs" ]
-equipos = []
-hallazgos = []
-recomendaciones = []
-acuerdos = []
+acuerdos = [ "Se recomienda considerar un acompañamiento para la implementación gradual de un Sistema de Gestión de la Energía, mediante una metodología simple y de fácil aplicación en cada una de sus etapas. Este enfoque permitiría un escalamiento progresivo, alineado con el crecimiento del negocio y con la evolución de su cultura organizacional." ]
 proxima_visita = "2026-11-30"
-observaciones = ""
+observaciones = "Informe realizado en base a entrevista online, donde tiene que ser revisado tanto por los usuarios, como personal del equipo ambiental de la isla."
 schema_version = 1
 id = "VIS-001"
 empresa_id = "EMP-005"
 created_at = "2026-11-03T15:44:41.542Z"
-updated_at = "2026-11-11T12:15:39.166Z"
+updated_at = "2026-12-02T13:18:45.085Z"
 
 [[energeticos]]
 tipo = "electricidad"
@@ -29,39 +26,71 @@ unidad = "Balones 45kg / mes"
 costo = 1000000
 observacion = "en temporada baja se consumen 3 a 4 balones por mes"
 
+[[equipos]]
+nombre = "Luminarias LED"
+cantidad = 18
+potencia_w = 9
+horas_dia = 12
+estado = "regular"
+observacion = "no hay iluminación normalizada por zonas"
+
+[[equipos]]
+nombre = "Congeladores horizontales"
+cantidad = 4
+potencia_w = 250
+horas_dia = 24
+estado = "bueno"
+observacion = "cuentan con mantenimiento no documentado."
+
+[[equipos]]
+nombre = "visi cooler"
+cantidad = 5
+potencia_w = 350
+horas_dia = 24
+estado = "regular"
+observacion = "utilización para insumos y bodega, no vitrina"
+
+[[equipos]]
+nombre = "cocina industrial"
+cantidad = 1
+potencia_w = 6000
+horas_dia = 12
+estado = "regular"
+observacion = "6KW Térmico, cuenta con mantenimiento semestral de limpieza de quemadores"
+
 [evaluacion_fotovoltaica]
 consumo_mensual_kwh = 0
-consumo_diurno_pct = 50
+consumo_diurno_pct = 30
 horas_sol_pico = 4
 performance_ratio = 0.8
 generacion_medida_kwh = 24
-autoconsumo_medido_kwh = 24
+autoconsumo_medido_kwh = 299.98
 excedentes_medidos_kwh = 0
 precio_kwh = 465
 precio_inyeccion_kwh = 0
-factor_co2_kg_kwh = 0.4
-observaciones = "Sistema off-grid para alimentación de sistema de iluminación zona de atención a clientes y barra."
+factor_co2_kg_kwh = 0.79
+observaciones = "Sistema off-grid para alimentación de sistema de iluminación zona de atención a clientes y barra. Bajo estimaciones se pondera que las condiciones de radiación solar en Rapa Nui son favorables para la producción de energía mediante paneles solares. Para el sistema analizado, de 2,4 kW de potencia instalada, se estima una generación promedio de 10 kWh diarios y una producción anual cercana a 3,6 MWh (3.600 kWh), lo que evidencia un buen aprovechamiento del recurso solar disponible en la isla. La generación es mayor durante los meses de primavera y verano, especialmente entre noviembre y enero, mientras que disminuye en invierno debido a una menor disponibilidad de radiación solar. Además, las temperaturas moderadas, la presencia de viento y niveles de nubosidad relativamente bajos contribuyen a mantener condiciones adecuadas para el funcionamiento de los paneles fotovoltaicos. El negocio cuenta con un potencial solar significativo, permitiendo generar electricidad limpia y renovable de manera estable durante todo el año, bajo las estimaciones generales."
 
 [secciones.iluminacion]
 puntaje = 3
-observaciones = "Cuenta con un sistema de iluminación."
+observaciones = "Cuenta con un sistema de iluminación alimentado por una línea suministrada a partir de panales fotovoltaicos en modalidad offgrid de 2.4 kWh (estimado). La cantidad se estiman sobre 18 iluminarias en diversos puntos del local, incluyendo zona de mesas , cocina, exteriores, entre otros. Son todas de iluminación LED luz blanca, no existe normalización o consideraciones por tipo de zona."
 tecnologia = "led"
 estado = "regular"
 horas_uso_diarias = 8
 
 [secciones.refrigeracion]
-puntaje = 0
-observaciones = ""
-cantidad_equipos = 0
-antiguedad_anios = 0
-mantencion = "no_evaluado"
+puntaje = 2
+observaciones = "cinco equipos tipo visi cooler, utilizados para la conservación de vinos, bebidas, alimentos frescos y otros insumos gastronómicos. Esto equipos no tienen una función de vitrina, sino que su uso primario se enfoca en almacenamiento de dichos insumos."
+cantidad_equipos = 5
+antiguedad_anios = 2
+mantencion = "ocasional"
 
 [secciones.congelacion]
-puntaje = 0
-observaciones = ""
-cantidad_equipos = 0
+puntaje = 3
+observaciones = "El local cuenta con 4 congeladores horizontales destinados al almacenamiento de carnes, pescados, mariscos y vegetales; una cámara de congelación de pequeña capacidad orientada a la producción y almacenamiento de hielo; dos congeladores verticales para frutas en porciones y postres. Cuentan con mantenimiento regular, y con un chequeo no documentado de funcionamiento de los mismos. Esto último puede mejorar con sistemas de gestión para seguimiento y detección preventivo de problemas"
+cantidad_equipos = 4
 antiguedad_anios = 0
-estado = "no_evaluado"
+estado = "bueno"
 
 [secciones.climatizacion]
 puntaje = 0
@@ -106,6 +135,146 @@ monitoreo = true
 responsable = "Propietaria"
 
 [secciones.tarifas]
-puntaje = 0
-observaciones = ""
-tarifa_actual = ""
+puntaje = 3
+observaciones = "La tarifa corresponde a lo requerido por el local."
+tarifa_actual = "domiciliaria sobre 75 kWh"
+
+[[hallazgos]]
+hallazgo_id = "HAL-COCC-07-GEN"
+justificacion = "Se suele mantener operaciones de cocción despendiendo del tipo de preparación, sin embargo con hay una instrucción clara del cómo ni cuando de dichas acciones que sería valioso documentar."
+
+[[hallazgos]]
+hallazgo_id = "HAL-CONG-01"
+justificacion = "Se realiza limpieza regular de los equipos, pero estos mantienen superficies con escarcha, ni tampoco hay un registro programado de dicha limpieza. Se espera generalmente a la limpieza y revisiones que cada cierto tiempo realizan en el local."
+
+[[hallazgos]]
+hallazgo_id = "HAL-CONG-02"
+justificacion = "Las operaciones requieren una constante rotación de insumos."
+
+[[hallazgos]]
+hallazgo_id = "HAL-CONG-03"
+justificacion = ""
+
+[[hallazgos]]
+hallazgo_id = "HAL-ENV-03"
+justificacion = "El local es en arriendo y cuenta con limitaciones para control de la ventilación ya que cuenta con \"ventanales\" de material pvc transparente, que favorece la ventilación natural, pero no permite el control de este."
+
+[[hallazgos]]
+hallazgo_id = "HAL-ERNC-02-GEN"
+justificacion = "Se puede hacer consideraciones de suministro de agua caliente mediante equipamiento solar especializado para aquello."
+
+[[hallazgos]]
+hallazgo_id = "HAL-GEST-01"
+justificacion = ""
+
+[[hallazgos]]
+hallazgo_id = "HAL-GEST-02"
+justificacion = ""
+
+[[hallazgos]]
+hallazgo_id = "HAL-GEST-03"
+justificacion = "Existe una cultura enfocada en el cuidado de los recursos naturales, por lo que requiere formalizar y documentar un sistema de gestión que registre dichas acciones en el establecimiento"
+
+[[hallazgos]]
+hallazgo_id = "HAL-GEST-06-GEN"
+justificacion = "Existe una fluctuación por temporada del uso de los equipos , podría haber opciones de optimización para reducción de la utilización de alguno de estos en temporada baja de turismo."
+
+[[hallazgos]]
+hallazgo_id = "HAL-ILUM-03"
+justificacion = ""
+
+[[hallazgos]]
+hallazgo_id = "HAL-ILUM-04"
+justificacion = ""
+
+[[hallazgos]]
+hallazgo_id = "HAL-REFR-01"
+justificacion = ""
+
+[[hallazgos]]
+hallazgo_id = "HAL-REFR-06"
+justificacion = "los equipos se encuentran en los espacios de cocina ni tampoco se garantiza que la ubicación de estos cuenten con buena iluminación."
+
+[[hallazgos]]
+hallazgo_id = "HAL-REFR-08-GEN"
+justificacion = ""
+
+[[recomendaciones]]
+recomendacion_id = "REC-ACS-02"
+observacion = ""
+
+[[recomendaciones]]
+recomendacion_id = "REC-COCC-07-GEN"
+observacion = ""
+
+[[recomendaciones]]
+recomendacion_id = "REC-CONG-01"
+observacion = ""
+
+[[recomendaciones]]
+recomendacion_id = "REC-CONG-02"
+observacion = ""
+
+[[recomendaciones]]
+recomendacion_id = "REC-CONG-03"
+observacion = ""
+
+[[recomendaciones]]
+recomendacion_id = "REC-ENV-03"
+observacion = ""
+
+[[recomendaciones]]
+recomendacion_id = "REC-ERNC-02-GEN"
+observacion = ""
+
+[[recomendaciones]]
+recomendacion_id = "REC-GEST-01"
+observacion = ""
+
+[[recomendaciones]]
+recomendacion_id = "REC-GEST-02"
+observacion = ""
+
+[[recomendaciones]]
+recomendacion_id = "REC-GEST-03"
+observacion = ""
+
+[[recomendaciones]]
+recomendacion_id = "REC-GEST-06-GEN"
+observacion = ""
+
+[[recomendaciones]]
+recomendacion_id = "REC-ILUM-02"
+observacion = ""
+
+[[recomendaciones]]
+recomendacion_id = "REC-ILUM-03"
+observacion = ""
+
+[[recomendaciones]]
+recomendacion_id = "REC-ILUM-05-GEN"
+observacion = ""
+
+[[recomendaciones]]
+recomendacion_id = "REC-REFR-01"
+observacion = ""
+
+[[recomendaciones]]
+recomendacion_id = "REC-REFR-03"
+observacion = "Recomendable planificar con tiempo el mantenimiento de sellamientos, debido a los tiempos amplios de espera de suministros a la isla."
+
+[[recomendaciones]]
+recomendacion_id = "REC-REFR-04"
+observacion = ""
+
+[[recomendaciones]]
+recomendacion_id = "REC-REFR-05"
+observacion = "Se recomienda planificar el reemplazo progresivo de visi cooler por equipos más apropiados para almacenamiento permanente de insumos."
+
+[[recomendaciones]]
+recomendacion_id = "REC-REFR-06"
+observacion = ""
+
+[[recomendaciones]]
+recomendacion_id = "REC-REFR-08-GEN"
+observacion = ""
