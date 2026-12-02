@@ -11,7 +11,7 @@ comuna: Hanga Roa
 region: Valparaíso
 rubro: Almacén / minimarket
 version: 1
-generado: 2026-12-02T15:21:19.044Z
+generado: 2026-12-02T15:24:05.743Z
 puntaje_global: 2
 clasificacion: Deficiente
 hallazgos: 13
@@ -648,7 +648,7 @@ El puntaje global se calcula como el promedio simple de las 7 dimensiones evalua
 - **Asesor:** Carlos Campos
 - **Grado de consumo:** Moderado
 - **Clasificación global:** Deficiente
-- **Generado:** 02-12-2026, 12:21:19 p. m.
+- **Generado:** 02-12-2026, 12:24:05 p. m.
 
 ---
 

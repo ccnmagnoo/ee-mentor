@@ -3,16 +3,14 @@ asesor = "Carlos Campos"
 grado_consumo = "ligero"
 descripcion_perfil = "El perfil energético de la empresa Revive Gourmet se caracteriza por un consumo energético ligero asociado principalmente a procesos de elaboración y conservación de alimentos, incluyendo servicios de coffee break, alimentos sellados al vacío y preparación de productos para eventos y pedidos especiales. La operación se desarrolla en un centro comercial donde el consumo eléctrico es compartido con otros establecimientos mediante re marcadores, por lo que no dispone de una medición independiente. Sus principales usos energéticos corresponden a la refrigeración y congelación de alimentos, apoyados por dos visicoolers, dos congeladores y un refrigerador, además de equipos de producción como una selladora al vacío y un horno eléctrico de 3 kW. El negocio complementa sus requerimientos térmicos con GLP, utilizado en dos anafres de dos quemadores para las actividades de cocción. En términos de gestión energética, destaca la realización de controles diarios de temperatura para resguardar la calidad e inocuidad de los productos ante eventuales cortes de suministro o variaciones de voltaje; sin embargo, se identifican oportunidades de mejora en la gestión energética formal y en la eficiencia de los equipos de refrigeración y cocción. Las principales oportunidades están asociadas a una mejor administración de los consumos y al fortalecimiento de las prácticas operacionales de eficiencia energética."
 usos_finales = [ "iluminacion", "refrigeracion", "coccion", "equipos_productivos" ]
-hallazgos = []
-recomendaciones = []
 acuerdos = [ "Se realizara un reporte que se enviará a la usuaria para revisión conjunta, y validar qué elementos se pueden potenciar para alienarse al modelo de negocios." ]
 proxima_visita = "2026-11-30"
-observaciones = "Tiene una buena base de trabajo para implementar un sistema de gestión, se vuelve necesario coordinar en conjunto que acciones son posibles concordar para mejorar la propuesta de valor comercial, usando herramientas como la gestión eficiencia de la energía."
+observaciones = "Tiene una buena base de trabajo para implementar un sistema de gestión, se vuelve necesario coordinar en conjunto que acciones son posibles concordar para mejorar la propuesta de valor comercial, usando herramientas como la gestión eficiencia de la energía. El diagnóstico se basa en una visita mediante entrevista telemática, y requiere una eventual revisión en terreno."
 schema_version = 1
 id = "VIS-001"
 empresa_id = "EMP-007"
 created_at = "2026-11-06T14:46:07.933Z"
-updated_at = "2026-11-06T15:01:12.999Z"
+updated_at = "2026-12-02T18:36:33.442Z"
 
 [[energeticos]]
 tipo = "electricidad"
@@ -36,7 +34,7 @@ estado = "bueno"
 observacion = "funciona a pedido"
 
 [[equipos]]
-nombre = "Vici cooler"
+nombre = "Visi cooler"
 cantidad = 2
 potencia_w = 250
 horas_dia = 24
@@ -66,6 +64,19 @@ potencia_w = 300
 horas_dia = 24
 estado = "bueno"
 observacion = "convencional"
+
+[evaluacion_fotovoltaica]
+consumo_mensual_kwh = 0
+consumo_diurno_pct = 50
+horas_sol_pico = 0
+performance_ratio = 0.8
+generacion_medida_kwh = 0
+autoconsumo_medido_kwh = 0
+excedentes_medidos_kwh = 0
+precio_kwh = 0
+precio_inyeccion_kwh = 0
+factor_co2_kg_kwh = 0.4
+observaciones = ""
 
 [secciones.iluminacion]
 puntaje = 3
@@ -125,12 +136,128 @@ aislacion = "bueno"
 
 [secciones.gestion]
 puntaje = 1
-observaciones = "Hay un chequeo diario de las temperaturas, en caso de corte eléctrico y baja de voltaje. Esto es preventivo ya que resulta fundamental de funcionamiento del negocio y la calidad de los productos producidos."
+observaciones = "Hay indicios básicos de gestión de la energía mediante un chequeo diario de las temperaturas, orientado a verificar potenciales cortes y baja de voltaje nocturno de los equipos. Esto tiene un utilidad tanto de seguimiento, como preventivo de fallos, ya que resulta fundamental de funcionamiento del negocio y la calidad de los productos producidos."
 nivel = "sin_gestion"
 monitoreo = false
 responsable = "Cintya Pradenas"
 
 [secciones.tarifas]
 puntaje = 3
-observaciones = "El cliente se encuentra compartiendo consumos con otros negocios, los cuales se encuentra divido por re marcadores. Probablemente sea un trifásico por las características del centro."
+observaciones = "El cliente se encuentra compartiendo consumos con otros negocios, los cuales se encuentra divido por re marcadores. sea un trifásico por las características del centro."
 tarifa_actual = "Trifásica"
+
+[[hallazgos]]
+hallazgo_id = "HAL-CONG-01"
+justificacion = ""
+
+[[hallazgos]]
+hallazgo_id = "HAL-CONG-02"
+justificacion = ""
+
+[[hallazgos]]
+hallazgo_id = "HAL-CONG-03"
+justificacion = ""
+
+[[hallazgos]]
+hallazgo_id = "HAL-GEST-01"
+justificacion = ""
+
+[[hallazgos]]
+hallazgo_id = "HAL-GEST-02"
+justificacion = "Si bien existe un chequeo para detectar interrupciones en el funcionamiento, sería de utilidad el integrar un sistema de gestión formalizado con el objetivo de optimizar la performance de los equipos y sus puntos de operación."
+
+[[hallazgos]]
+hallazgo_id = "HAL-GEST-03"
+justificacion = ""
+
+[[hallazgos]]
+hallazgo_id = "HAL-GEST-05-GEN"
+justificacion = "Si bien hay un chequeo tiempo a tiempo de los equipos, no existe un plan de esto que considere entre otros factores, la dificultad logística para obtener piezas y repuestos."
+
+[[hallazgos]]
+hallazgo_id = "HAL-GEST-06-GEN"
+justificacion = ""
+
+[[hallazgos]]
+hallazgo_id = "HAL-ILUM-03"
+justificacion = ""
+
+[[hallazgos]]
+hallazgo_id = "HAL-ILUM-06-GEN"
+justificacion = ""
+
+[[hallazgos]]
+hallazgo_id = "HAL-REFR-02"
+justificacion = ""
+
+[[recomendaciones]]
+recomendacion_id = "REC-CLIM-02"
+observacion = ""
+
+[[recomendaciones]]
+recomendacion_id = "REC-CLIM-05"
+observacion = ""
+
+[[recomendaciones]]
+recomendacion_id = "REC-CONG-01"
+observacion = ""
+
+[[recomendaciones]]
+recomendacion_id = "REC-CONG-02"
+observacion = ""
+
+[[recomendaciones]]
+recomendacion_id = "REC-CONG-03"
+observacion = ""
+
+[[recomendaciones]]
+recomendacion_id = "REC-PROD-01"
+observacion = ""
+
+[[recomendaciones]]
+recomendacion_id = "REC-GEST-01"
+observacion = ""
+
+[[recomendaciones]]
+recomendacion_id = "REC-GEST-02"
+observacion = ""
+
+[[recomendaciones]]
+recomendacion_id = "REC-GEST-03"
+observacion = ""
+
+[[recomendaciones]]
+recomendacion_id = "REC-GEST-04"
+observacion = ""
+
+[[recomendaciones]]
+recomendacion_id = "REC-GEST-05-GEN"
+observacion = ""
+
+[[recomendaciones]]
+recomendacion_id = "REC-GEST-06-GEN"
+observacion = ""
+
+[[recomendaciones]]
+recomendacion_id = "REC-KB-GESTO-01"
+observacion = ""
+
+[[recomendaciones]]
+recomendacion_id = "REC-ILUM-02"
+observacion = ""
+
+[[recomendaciones]]
+recomendacion_id = "REC-REFR-02"
+observacion = ""
+
+[[recomendaciones]]
+recomendacion_id = "REC-REFR-04"
+observacion = ""
+
+[[recomendaciones]]
+recomendacion_id = "REC-REFR-05"
+observacion = ""
+
+[[recomendaciones]]
+recomendacion_id = "REC-REFR-08-GEN"
+observacion = ""
