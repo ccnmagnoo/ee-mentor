@@ -10,7 +10,7 @@ schema_version = 1
 id = "VIS-001"
 empresa_id = "EMP-006"
 created_at = "2026-11-04T13:43:49.659Z"
-updated_at = "2026-11-09T13:32:45.239Z"
+updated_at = "2026-12-02T15:21:18.986Z"
 
 [[energeticos]]
 tipo = "electricidad"
@@ -24,7 +24,7 @@ tipo = "glp"
 consumo = 22
 unidad = "kg / mes"
 costo = 65000
-observacion = "dura 2 meses el balón de 45 kg"
+observacion = "balón de 45 kg dura 60 días aprox."
 
 [[equipos]]
 nombre = "Procesadora de alimentos"
@@ -35,10 +35,49 @@ estado = "bueno"
 observacion = "para pastas de alimentos"
 
 [[equipos]]
-nombre = ""
-cantidad = 1
+nombre = "Visi Cooler doble"
+cantidad = 3
+potencia_w = 400
+horas_dia = 24
 estado = "bueno"
-observacion = ""
+observacion = "conservación de alimentos"
+
+[[equipos]]
+nombre = "Visi Cooler simple"
+cantidad = 4
+potencia_w = 350
+horas_dia = 24
+estado = "bueno"
+observacion = "exhibición "
+
+[[equipos]]
+nombre = "Congeladores"
+cantidad = 5
+potencia_w = 250
+horas_dia = 24
+estado = "bueno"
+observacion = "permanentes cortes de sum eléctrico"
+
+[[equipos]]
+nombre = "LED"
+cantidad = 115
+potencia_w = 6
+horas_dia = 12
+estado = "regular"
+observacion = "requieren limpieza, no hay zonificación"
+
+[evaluacion_fotovoltaica]
+consumo_mensual_kwh = 2000
+consumo_diurno_pct = 60
+horas_sol_pico = 5.7
+performance_ratio = 0.8
+generacion_medida_kwh = 816
+autoconsumo_medido_kwh = 816
+excedentes_medidos_kwh = 0
+precio_kwh = 465
+precio_inyeccion_kwh = 0
+factor_co2_kg_kwh = 0.75
+observaciones = "La evaluación energética realizada para un sistema fotovoltaico ubicado en Mi Sitio, en Isla de Pascua (Rapa Nui), considera una potencia instalada de 6,6 kWp mediante módulos bifaciales, configuración fija inclinada a 27°, eficiencia de inversor de 96% y pérdidas globales estimadas de 14%. Los resultados indican un desempeño favorable para las condiciones climáticas y de radiación solar de la isla, alcanzando una generación promedio de 27,0 kWh diarios y una producción anual estimada de 9,81 MWh, equivalente al consumo eléctrico anual de una vivienda de alto consumo o de una instalación comunitaria de pequeña escala. El sistema presenta un factor de planta de 16%, valor coherente con zonas insulares de clima subtropical y niveles moderados de nubosidad. La producción energética se distribuye de manera relativamente uniforme durante el año, observándose los mayores rendimientos entre noviembre y febrero, período en que la generación mensual alcanza entre 0,88 y 1,07 MWh, mientras que durante los meses de invierno la producción disminuye hasta valores cercanos a 0,61 MWh mensuales debido a una menor disponibilidad de radiación solar."
 
 [secciones.iluminacion]
 puntaje = 3
@@ -182,7 +221,7 @@ observacion = ""
 
 [[recomendaciones]]
 recomendacion_id = "REC-ERNC-01"
-observacion = ""
+observacion = "Propuesta a evaluar de 6.6kWp nominales"
 
 [[recomendaciones]]
 recomendacion_id = "REC-GEST-01"
@@ -202,6 +241,26 @@ observacion = ""
 
 [[recomendaciones]]
 recomendacion_id = "REC-ILUM-02"
+observacion = ""
+
+[[recomendaciones]]
+recomendacion_id = "REC-KB-REFR-01"
+observacion = ""
+
+[[recomendaciones]]
+recomendacion_id = "REC-REFR-01"
+observacion = ""
+
+[[recomendaciones]]
+recomendacion_id = "REC-REFR-02"
+observacion = ""
+
+[[recomendaciones]]
+recomendacion_id = "REC-REFR-03"
+observacion = "Se requiere una planificación de recambio de sellos que se ajuste a la realidad de la dificultad logística para encontrar y adquirir repuestos adecuados."
+
+[[recomendaciones]]
+recomendacion_id = "REC-REFR-04"
 observacion = ""
 
 [[recomendaciones]]

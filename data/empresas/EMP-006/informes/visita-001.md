@@ -11,17 +11,30 @@ comuna: Hanga Roa
 region: Valparaíso
 rubro: Almacén / minimarket
 version: 1
-generado: 2026-11-13T18:01:43.713Z
+generado: 2026-12-02T15:21:19.044Z
 puntaje_global: 2
 clasificacion: Deficiente
 hallazgos: 13
-recomendaciones: 12
+recomendaciones: 17
 tags:
   - eficiencia-energetica
   - almacén-/-minimarket
 latitud: -27.147053
 longitud: -109.4303547
 mapa_url: https://www.google.com/maps/place/27%C2%B008'49.4%22S+109%C2%B025'47.0%22W/@-27.147053,-109.4303547,252m/data=!3m2!1e3!4b1!4m4!3m3!8m2!3d-27.147053!4d-109.429711?entry=ttu&g_ep=EgoyMDI2MTEwMi4wIKXMDSoASAFQAw%3D%3D
+fotovoltaica:
+  estado: en_evaluacion
+  proveedor: en evaluación
+  paneles: 6
+  potencia_kwp: 6.6
+  potencia_kwp_min: 6.6
+  potencia_kwp_max: 6.6
+  generacion_kwh_mes: 816
+  generacion_medida: true
+  autoconsumo_pct: 100
+  cobertura_demanda_pct: 40.8
+  ahorro_mensual_clp: 379440
+  co2_evitado_kg_mes: 612
 ernc:
   hallazgos:
     - ERNC-01
@@ -47,13 +60,15 @@ El presente informe resume el diagnóstico energético realizado a **Minimarket 
 
 El **puntaje global de desempeño es 2.0/5**, clasificado como **Deficiente**. El desempeño está por debajo de lo esperado; se recomienda un plan de mejora.
 
+El establecimiento proyecta incorporar un sistema fotovoltaico de 6,6 kWp. La generación medida de **816 kWh/mes** cubriría aproximadamente el **40.8%** de la demanda eléctrica mensual, con un autoconsumo del **100.0%**.
+
 En materia de energías renovables, la visita registra **1 hallazgo** y **1 recomendación**, detallados en la sección 1.5.
 
-Se identificaron **13 hallazgos** y **12 recomendaciones** de mejora. De ellos, 3 hallazgos presentan impacto alto o crítico y deberían abordarse en el corto plazo.
+Se identificaron **13 hallazgos** y **17 recomendaciones** de mejora. De ellos, 3 hallazgos presentan impacto alto o crítico y deberían abordarse en el corto plazo.
 
-Un total de **10 medidas son de bajo costo** y pueden implementarse principalmente mediante ajustes operacionales, mantención y capacitación, sin comprometer inversiones relevantes.
+Un total de **15 medidas son de bajo costo** y pueden implementarse principalmente mediante ajustes operacionales, mantención y capacitación, sin comprometer inversiones relevantes.
 
-Las acciones prioritarias sugeridas son: **Descongelación y control de escarcha**; **Implementar un sistema simple de gestión energética**; **Mantención periódica de equipos de climatización**.
+Las acciones prioritarias sugeridas son: **Ajuste de setpoints y control de temperaturas**; **Control activo de puntos de temperatura equipos de refrigeración**; **Descongelación y control de escarcha**.
 
 Las estimaciones de ahorro incluidas son referenciales, no son aditivas entre sí y deben validarse con mediciones y cotizaciones antes de su implementación.
 
@@ -82,18 +97,21 @@ En términos de gestión energética, el negocio no cuenta actualmente con un si
 | Energético | Consumo declarado | Costo mensual | Observación |
 | --- | ---: | ---: | --- |
 | Electricidad | 2.000 kWh/mes | $420.000 | cuenta con 2 medidores |
-| GLP | 22 kg / mes | $65.000 | dura 2 meses el balón de 45 kg |
+| GLP | 22 kg / mes | $65.000 | balón de 45 kg dura 60 días aprox. |
 
 **Principales usos finales:** 💡 Iluminación, 🧊 Refrigeración y congelación, 🌡️ Climatización y ventilación, 🔥 Cocción.
 
-**Observaciones de la empresa:** Descripción del negocio para reporte energético La empresa inició sus operaciones en agosto de 2020 como un emprendimiento familiar, surgido a partir de la experiencia previa de sus propietarios en el rubro gastronómico. Su modelo de negocio se orienta a la comercialización de productos de primera necesidad, incluyendo abarrotes, alimentos, bebidas, cigarrillos y otros artículos de consumo habitual, privilegiando la oferta de productos provenientes de productores locales. Si bien cuenta con una trayectoria relativamente reciente en el formato de minimarket, ha logrado consolidar una propuesta diferenciadora mediante la elaboración y venta de alimentos preparados en sus propias instalaciones, tales como sándwiches, café y otros productos alimenticios. Asimismo, participa en iniciativas de apoyo comunitario asociadas al programa municipal “Pro-Empleo”, ofreciendo alimentos a precios accesibles, en muchos casos cercanos a los $1.000 o a valores de bajo costo. Como parte de su identidad comercial, el establecimiento ha optado por no comercializar bebidas alcohólicas, considerando su ubicación frente a un entorno deportivo y familiar. Esta decisión constituye un elemento distintivo de su propuesta de valor y refleja su compromiso con el bienestar de la comunidad. En materia de responsabilidad social empresarial, el negocio mantiene una participación activa en actividades comunitarias, promoviendo y apoyando eventos deportivos, familiares y de vida saludable, fortaleciendo así su vínculo con el entorno local y contribuyendo al desarrollo de hábitos saludables entre sus clientes y vecinos.
+**Observaciones de la empresa:** Descripción del negocio para reporte energético La empresa inició sus operaciones en agosto de 2020 como un emprendimiento familiar, surgido a partir de la experiencia previa de sus propietarios en el rubro gastronómico. Su modelo de negocio se orienta a la comercialización de productos de necesidades básicas, incluyendo abarrotes, alimentos, bebidas, cigarrillos y otros artículos de consumo habitual, privilegiando la oferta de productos provenientes de productores locales. Si bien cuenta con una trayectoria relativamente reciente en el formato de minimarket, ha logrado consolidar una propuesta diferenciadora mediante la elaboración y venta de alimentos preparados en sus propias instalaciones, tales como sándwiches, café y otros productos alimenticios. Asimismo, participa en iniciativas de apoyo comunitario asociadas al programa municipal “Pro-Empleo” del 2020, ofreciendo alimentos a precios accesibles, en muchos casos cercanos a los $1.000 o a valores de bajo costo. Como parte de su identidad comercial, el establecimiento no comercializa bebidas alcohólicas, considerando su ubicación frente a un entorno deportivo y familiar. Esta decisión constituye un elemento distintivo de su propuesta de valor y refleja su compromiso con el bienestar de la comunidad. Esto se consolidad que en materia de responsabilidad social empresarial, el negocio mantiene una participación activa en actividades comunitarias, promoviendo y apoyando eventos deportivos, familiares y de vida saludable, fortaleciendo así su vínculo con el entorno local y contribuyendo al desarrollo de hábitos saludables entre sus clientes y vecinos. Dicho compromiso se extiende a aspectos ambientales y energéticos para el uso responsable de la energía en post del desarrollo sostenible de la isla.
 
 ### 1.3 Equipos y procesos observados
 
 | Equipo | Cantidad | Potencia | Uso diario | Estado | Observación |
 | --- | ---: | ---: | ---: | --- | --- |
 | Procesadora de alimentos | 1 | 1.000 W | 1 h/día | bueno | para pastas de alimentos |
-| — | 1 | — | — | bueno | — |
+| Visi Cooler doble | 3 | 400 W | 24 h/día | bueno | conservación de alimentos |
+| Visi Cooler simple | 4 | 350 W | 24 h/día | bueno | exhibición |
+| Congeladores | 5 | 250 W | 24 h/día | bueno | permanentes cortes de sum eléctrico |
+| LED | 115 | 6 W | 12 h/día | regular | requieren limpieza, no hay zonificación |
 
 ### 1.4 Evaluación energética global
 
@@ -119,9 +137,43 @@ En términos de gestión energética, el negocio no cuenta actualmente con un si
 
 #### Estado actual
 
-No se registran sistemas de generación renovable en la ficha de la empresa.
+El establecimiento cuenta con un proyecto fotovoltaico en estado **evaluación**: 6 paneles · 6,6 kWp · instalador en evaluación · fecha de instalación 01 de marzo de 2027 · conexión no definido.
+
+Se realiza una propuesta preliminar para la instalación de un sistema fotovoltaico híbrido con almacenamiento mediante baterías de 6.6 kWh , cuyo objetivo es evaluar, a grandes rasgos, la conveniencia técnica y económica de este tipo de solución. Este análisis considera aspectos como el potencial de generación solar, la capacidad de almacenamiento energético, la reducción de consumos desde la red eléctrica, los ahorros estimados y los costos de inversión asociados, permitiendo determinar de manera referencial qué tan atractivo resulta el modelo para su eventual implementación.
 
 La visita identificó **1 hallazgo** y **1 recomendación** en materia de energías renovables.
+
+#### Evaluación del sistema fotovoltaico
+
+Los indicadores se calculan con la generación medida y, cuando no existe medición, con el autoconsumo estimado a partir del consumo diurno.
+
+##### Supuestos de la evaluación
+
+| Parámetro | Valor |
+| --- | ---: |
+| Consumo mensual | 2.000 kWh/mes |
+| Consumo diurno | 60% |
+| Horas de sol pico | 5,7 h/día |
+| Performance ratio | 0.80 |
+| Precio energía | $465/kWh |
+| Precio inyección | $0/kWh |
+| Factor CO₂ | 0,8 kg/kWh |
+
+##### Indicadores de desempeño
+
+| Indicador | Resultado |
+| --- | ---: |
+| Potencia considerada | 6,6 kWp |
+| Generación medida | 816 kWh/mes |
+| Generación anual | 9.792 kWh/año |
+| Autoconsumo | 816 kWh/mes (100.0%) |
+| Cobertura demanda total | 40.8% |
+| Cobertura demanda diurna | 68.0% |
+| Excedentes | 0 kWh/mes |
+| Ahorro estimado | $379.440/mes · $4.553.280/año |
+| CO₂ evitado | 612 kg/mes |
+| Rendimiento específico | 123,6 kWh/kWp/mes |
+| Performance ratio medido | 0.72 |
 
 #### Oportunidades ERNC identificadas en la visita
 
@@ -131,19 +183,21 @@ La visita identificó **1 hallazgo** y **1 recomendación** en materia de energ�
 
 **Recomendaciones**
 
-- **🌿 REC-ERNC-01 · Estudio e instalación de autoconsumo solar fotovoltaico** — Prioridad media · Inversión: alto costo · Plazo: Largo plazo (6-12 meses). Realizar una prefactibilidad técnica y económica considerando cubierta disponible, curva de consumo y normativa de generación distribuida. Dimensionar el sistema para maximizar el autoconsumo. **Ahorro estimado:** 20-50% del consumo eléctrico diurno.
+- **🌿 REC-ERNC-01 · Estudio e instalación de autoconsumo solar fotovoltaico** — Prioridad media · Inversión: alto costo · Plazo: Largo plazo (6-12 meses). Realizar una prefactibilidad técnica y económica considerando cubierta disponible, curva de consumo y normativa de generación distribuida. Dimensionar el sistema para maximizar el autoconsumo. **Ahorro estimado:** 20-50% del consumo eléctrico diurno. **Observación:** Propuesta a evaluar de 6.6kWp nominales
 
 #### Oportunidades de optimización y seguimiento
 
+- Revisar sombreamiento, limpieza de paneles, orientación e inclinación, y el estado del inversor para recuperar el rendimiento esperado.
 - Solicitar prefactibilidad técnica y económica de las medidas ERNC identificadas, incluyendo cotizaciones y verificación de requisitos de conexión o permisos.
 - Validar el recurso disponible y la superficie utilizable antes de comprometer la inversión.
 
 #### Indicadores de seguimiento
 
-- Registrar el avance de las medidas ERNC identificadas y las cotizaciones recibidas.
-- Medir el consumo y la generación antes y después de la implementación.
-- Documentar supuestos, costos de inversión y ahorros verificados.
-- Revisar los requisitos normativos y de conexión aplicables antes de la instalación.
+- Registrar mensualmente la generación del sistema y, si aplica, la energía inyectada a la red.
+- Comparar la generación medida con la estimada y analizar desviaciones superiores al 10%.
+- Medir el consumo total y el consumo diurno para recalcular autoconsumo y cobertura.
+- Revisar el performance ratio y la disponibilidad del sistema, incluyendo limpieza y mantenciones.
+- Actualizar el ahorro económico y el CO₂ evitado con los precios y factores vigentes.
 
 ## 2. Principales falencias detectadas
 
@@ -299,9 +353,23 @@ No se ha evaluado la incorporación de generación solar fotovoltaica u otra fue
 
 ## 3. Recomendaciones de mejora energética
 
-Las 12 medidas propuestas se ordenan por nivel de inversión. La prioridad considera el impacto potencial, el costo y la facilidad de implementación.
+Las 17 medidas propuestas se ordenan por nivel de inversión. La prioridad considera el impacto potencial, el costo y la facilidad de implementación.
 
 ### Bajo costo
+
+#### 🧊 REC-REFR-04 · Ajuste de setpoints y control de temperaturas
+
+**Prioridad:** Alta · **Inversión:** Bajo costo · **Complejidad:** Baja · **Ahorro estimado:** 5-15% del consumo de refrigeración · **Plazo:** Inmediato (0-30 días)
+
+Ajustar las temperaturas de consigna a los requisitos sanitarios y de conservación de cada producto, instalar termómetros visibles y registrar los valores al menos dos veces al día.
+
+**Beneficio esperado:** Evita el frío excesivo innecesario, mejora el control de inocuidad y facilita la detección temprana de fallas.
+
+#### 🧊 REC-KB-REFR-01 · Control activo de puntos de temperatura equipos de refrigeración
+
+**Prioridad:** Alta · **Inversión:** Bajo costo · **Complejidad:** Baja · **Ahorro estimado:** 5-20% de los quipos de frío · **Plazo:** Corto plazo (1-3 meses)
+
+Realizar un control periódico de las temperaturas de conservación y establecer un plan de mantenimiento preventivo para los equipos de refrigeración. Se recomienda además verificar el estado de sellos, burletes y condensadores, manteniendo estos últimos limpios para optimizar el rendimiento energético. Asimismo, evaluar la necesidad real de mantener todos los equipos operativos de manera permanente según la demanda efectiva de productos.
 
 #### ❄️ REC-CONG-01 · Descongelación y control de escarcha
 
@@ -313,6 +381,14 @@ Establecer un calendario de descongelación según las instrucciones del fabrica
 
 **Atiende hallazgos:** CONG-01
 
+#### 🧊 REC-REFR-01 · Gestión diferenciada de equipos de refrigeración
+
+**Prioridad:** Alta · **Inversión:** Bajo costo · **Complejidad:** Baja · **Ahorro estimado:** 10-25% del consumo de refrigeración · **Plazo:** Inmediato (0-30 días)
+
+Definir que vitrinas y mesones refrigerados se usen para exhibición y apoyo de corto plazo, y que el almacenamiento prolongado se realice en refrigeradores o cámaras cerradas. Implementar rotación FIFO y señalización de equipos.
+
+**Beneficio esperado:** Reduce el consumo base de refrigeración, mejora la conservación de alimentos y prolonga la vida útil de los equipos de exhibición.
+
 #### 🎯 REC-GEST-01 · Implementar un sistema simple de gestión energética
 
 **Prioridad:** Alta · **Inversión:** Bajo costo · **Complejidad:** Media · **Ahorro estimado:** 5-15% del consumo total · **Plazo:** Mediano plazo (3-6 meses)
@@ -322,6 +398,14 @@ Designar un responsable, establecer una línea base de consumo, definir indicado
 **Beneficio esperado:** Sostiene los ahorros en el tiempo, permite detectar desviaciones y prepara a la empresa para programas como el Sello de Eficiencia Energética.
 
 **Atiende hallazgos:** GEST-01
+
+#### 🧊 REC-REFR-02 · Limpieza programada de condensadores y serpentines
+
+**Prioridad:** Alta · **Inversión:** Bajo costo · **Complejidad:** Baja · **Ahorro estimado:** 5-15% del consumo de refrigeración · **Plazo:** Inmediato (0-30 días)
+
+Incorporar la limpieza de condensadores, serpentines y rejillas en un plan trimestral, con registro de la actividad y verificación de la ventilación alrededor de los equipos.
+
+**Beneficio esperado:** Mejora la transferencia de calor, reduce el tiempo de operación del compresor y disminuye el riesgo de fallas.
 
 #### 🌡️ REC-CLIM-02 · Mantención periódica de equipos de climatización
 
@@ -373,6 +457,16 @@ Realizar charlas breves al personal, entregar procedimientos escritos y asignar 
 
 **Atiende hallazgos:** GEST-03
 
+#### 🧊 REC-REFR-03 · Recambio de sellos y cortinas de frío
+
+**Prioridad:** Media · **Inversión:** Bajo costo · **Complejidad:** Baja · **Ahorro estimado:** 3-10% del consumo de refrigeración · **Plazo:** Corto plazo (1-3 meses)
+
+Reemplazar empaquetaduras deterioradas, ajustar bisagras y verificar el cierre hermético de puertas. En vitrinas abiertas, evaluar cortinas de tiras o puertas de vidrio.
+
+**Beneficio esperado:** Reduce la infiltración de aire caliente y humedad, disminuye la formación de escarcha y el consumo del compresor.
+
+**Observación del consultor:** Se requiere una planificación de recambio de sellos que se ajuste a la realidad de la dificultad logística para encontrar y adquirir repuestos adecuados.
+
 #### ❄️ REC-CONG-03 · Registro y control documentado de la cadena de frío
 
 **Prioridad:** Media · **Inversión:** Bajo costo · **Complejidad:** Media · **Ahorro estimado:** 5-10% del consumo de congelación · **Plazo:** Corto plazo (1-3 meses)
@@ -413,6 +507,8 @@ Realizar una prefactibilidad técnica y económica considerando cubierta disponi
 
 **Beneficio esperado:** Reduce la dependencia de la red, estabiliza costos y mejora el posicionamiento de sostenibilidad del negocio.
 
+**Observación del consultor:** Propuesta a evaluar de 6.6kWp nominales
+
 **Atiende hallazgos:** ERNC-01
 
 #### 🌡️ REC-CLIM-05 · Reemplazo por equipamiento adecuado
@@ -429,7 +525,7 @@ Revisar y optimizar el uso de los equipos de climatización por otros que sean a
 
 | Uso final | Recomendaciones | Inversión predominante |
 | --- | --- | --- |
-| 🧊 Refrigeración y congelación | ❄️ Descongelación y control de escarcha; ❄️ Registro y control documentado de la cadena de frío; 🧊 Reubicación y ventilación de equipos de frío | Baja |
+| 🧊 Refrigeración y congelación | 🧊 Ajuste de setpoints y control de temperaturas; 🧊 Control activo de puntos de temperatura equipos de refrigeración; ❄️ Descongelación y control de escarcha; 🧊 Gestión diferenciada de equipos de refrigeración; 🧊 Limpieza programada de condensadores y serpentines; 🧊 Recambio de sellos y cortinas de frío; ❄️ Registro y control documentado de la cadena de frío; 🧊 Reubicación y ventilación de equipos de frío | Baja |
 | ✨ Otros usos | 🎯 Implementar un sistema simple de gestión energética; 🎯 Medición y monitoreo de consumos; 📋 Protocolo de cierre y control de horarios; 🏠 Sellamiento de infiltraciones en la envolvente; 📋 Capacitación y cultura energética; 🌿 Estudio e instalación de autoconsumo solar fotovoltaico | Alta |
 | 🌡️ Climatización y ventilación | 🌡️ Mantención periódica de equipos de climatización; 🌡️ Reemplazo por equipamiento adecuado | Alta |
 | 💡 Iluminación | 💡 Zonificación y control automático de iluminación | Baja |
@@ -440,12 +536,17 @@ El siguiente plan ordena las medidas según horizonte de implementación. Se sug
 
 | Prioridad | Acción | Inversión | Plazo | Ahorro referencial |
 | --- | --- | --- | --- | --- |
+| Alta | 🧊 Ajuste de setpoints y control de temperaturas | Bajo costo | Inmediato (0-30 días) | 5-15% del consumo de refrigeración |
 | Alta | ❄️ Descongelación y control de escarcha | Bajo costo | Inmediato (0-30 días) | 5-15% del consumo de congelación |
+| Alta | 🧊 Gestión diferenciada de equipos de refrigeración | Bajo costo | Inmediato (0-30 días) | 10-25% del consumo de refrigeración |
+| Alta | 🧊 Limpieza programada de condensadores y serpentines | Bajo costo | Inmediato (0-30 días) | 5-15% del consumo de refrigeración |
 | Alta | 📋 Protocolo de cierre y control de horarios | Bajo costo | Inmediato (0-30 días) | 3-10% del consumo total |
+| Alta | 🧊 Control activo de puntos de temperatura equipos de refrigeración | Bajo costo | Corto plazo (1-3 meses) | 5-20% de los quipos de frío |
 | Alta | 🌡️ Mantención periódica de equipos de climatización | Bajo costo | Corto plazo (1-3 meses) | 5-15% del consumo de climatización |
 | Alta | 🎯 Medición y monitoreo de consumos | Bajo costo | Corto plazo (1-3 meses) | 5-10% del consumo total |
 | Alta | 🏠 Sellamiento de infiltraciones en la envolvente | Bajo costo | Corto plazo (1-3 meses) | 5-15% del consumo de climatización |
 | Media | 📋 Capacitación y cultura energética | Bajo costo | Corto plazo (1-3 meses) | 3-8% del consumo total |
+| Media | 🧊 Recambio de sellos y cortinas de frío | Bajo costo | Corto plazo (1-3 meses) | 3-10% del consumo de refrigeración |
 | Media | ❄️ Registro y control documentado de la cadena de frío | Bajo costo | Corto plazo (1-3 meses) | 5-10% del consumo de congelación |
 | Media | 🧊 Reubicación y ventilación de equipos de frío | Bajo costo | Corto plazo (1-3 meses) | 5-10% del consumo de refrigeración |
 | Media | 💡 Zonificación y control automático de iluminación | Bajo costo | Corto plazo (1-3 meses) | 10-25% del consumo de iluminación |
@@ -476,7 +577,7 @@ Los siguientes recursos públicos pueden apoyar la implementación de las medida
 - **Sello de Eficiencia Energética (Sello EE).** Programa gratuito para MiPyMEs que reconoce la gestión energética y entrega una hoja de ruta de mejora continua. [https://plataforma.selloee.cl/](https://plataforma.selloee.cl/)
 - **Buscador de instaladores certificados SEC.** Listado oficial de instaladores eléctricos y de gas certificados para regularizaciones, proyectos y modificaciones. [https://www.sec.cl/area-ciudadana/nuevo-buscador-de-instaladores-e-instaladoras/](https://www.sec.cl/area-ciudadana/nuevo-buscador-de-instaladores-e-instaladoras/)
 - **Registro de Consultores Energéticos.** Plataforma para contactar profesionales y empresas que prestan servicios de eficiencia energética y energías renovables. [https://consultores.registroenergetico.cl/](https://consultores.registroenergetico.cl/)
-- **Manual para Equipos de Refrigeración Comercial.** Manual de buenas prácticas de operación y mantenimiento de equipos de refrigeración comercial dirigido para administradores, encargados de locales comerciales, personal de mantención y operadores. Aplicable a equipos tipo Visi coolers, refrigeradores comerciales, congeladores horizontales y verticales, vitrinas refrigeradas. [https://crcamposn.notion.site/Manual-para-equipos-de-refrigeraci-n-416938ab020580039dddf3a96b2ee238?pvs=74](https://crcamposn.notion.site/Manual-para-equipos-de-refrigeraci-n-416938ab020580039dddf3a96b2ee238?pvs=74)
+- **Manual para Equipos de Refrigeración Comercial.** Manual de buenas prácticas de operación y mantenimiento de equipos de refrigeración comercial pequeño y mediano [https://crcamposn.notion.site/Manual-para-equipos-de-refrigeraci-n-416938ab020580039dddf3a96b2ee238?pvs=74](https://crcamposn.notion.site/Manual-para-equipos-de-refrigeraci-n-416938ab020580039dddf3a96b2ee238?pvs=74)
 
 ### Agencia de Sostenibilidad Energética
 
@@ -547,7 +648,7 @@ El puntaje global se calcula como el promedio simple de las 7 dimensiones evalua
 - **Asesor:** Carlos Campos
 - **Grado de consumo:** Moderado
 - **Clasificación global:** Deficiente
-- **Generado:** 13-11-2026, 3:01:43 p. m.
+- **Generado:** 02-12-2026, 12:21:19 p. m.
 
 ---
 
