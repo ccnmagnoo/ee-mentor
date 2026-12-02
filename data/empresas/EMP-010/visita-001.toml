@@ -1,7 +1,7 @@
 fecha = "2026-11-09"
 asesor = "Carlos Campos"
 grado_consumo = "moderado"
-descripcion_perfil = ""
+descripcion_perfil = "El servicio concentra su operación en actividades de hospedaje, equipamiento de cocina nivel domiciliaria, servicios sanitarios, lavandería y climatización de espacios, lo que determina sus principales consumos energéticos. La gestión del establecimiento mantiene un enfoque orientado a la sostenibilidad ambiental, promoviendo el uso eficiente de los recursos y la reducción de impactos asociados a su actividad turística. En este contexto, el desempeño energético de la instalación adquiere especial relevancia, ya que influye directamente en los costos operacionales, la calidad del servicio y la huella ambiental del alojamiento. Por ello, se mantiene una búsqueda permanente de oportunidades de mejora orientadas a optimizar el consumo de energía, incorporar buenas prácticas de eficiencia energética y fortalecer la sostenibilidad integral del establecimiento, contribuyendo al desarrollo responsable del turismo en Rapa Nui."
 usos_finales = [ "iluminacion", "refrigeracion", "climatizacion", "acs" ]
 equipos = []
 acuerdos = [ "Se acuerda promover el desarrollo de una política de gestión energética integrada al modelo de negocio del establecimiento, orientada a mejorar progresivamente el desempeño energético de las instalaciones y fortalecer la sustentabilidad de la operación. Dicha política deberá implementarse de manera gradual, considerando la realidad operativa, capacidades de inversión y necesidades específicas del emprendimiento, incorporando acciones tales como el monitoreo de consumos, definición de metas de reducción, mantención eficiente de equipos, mejora de la envolvente térmica, optimización de la iluminación y sensibilización de trabajadores y huéspedes. Asimismo, se establece el compromiso de revisar periódicamente los avances alcanzados, priorizando medidas de bajo costo y alto impacto que contribuyan al confort de los usuarios y a la reducción de los costos operacionales asociados al consumo de energía." ]
@@ -11,7 +11,7 @@ schema_version = 1
 id = "VIS-001"
 empresa_id = "EMP-010"
 created_at = "2026-11-09T17:29:04.782Z"
-updated_at = "2026-11-10T12:30:09.507Z"
+updated_at = "2026-12-02T19:07:00.483Z"
 
 [[energeticos]]
 tipo = "electricidad"
@@ -28,15 +28,15 @@ observacion = ""
 
 [evaluacion_fotovoltaica]
 consumo_mensual_kwh = 530
-consumo_diurno_pct = 50
-horas_sol_pico = 5
+consumo_diurno_pct = 45
+horas_sol_pico = 5.7
 performance_ratio = 0.8
-generacion_medida_kwh = 0
-autoconsumo_medido_kwh = 1488
-excedentes_medidos_kwh = 0
+generacion_medida_kwh = 1488
+autoconsumo_medido_kwh = 530
+excedentes_medidos_kwh = 958
 precio_kwh = 465
 precio_inyeccion_kwh = 0
-factor_co2_kg_kwh = 0.4
+factor_co2_kg_kwh = 0.75
 observaciones = "El establecimiento se encuentra próximo a incorporar un sistema de generación fotovoltaica compuesto por 18 paneles solares, con una potencia nominal estimada entre 10 y 12 kWp, cuya instalación está programada para finales de noviembre por la empresa Solari Energía."
 
 [secciones.iluminacion]
@@ -108,6 +108,10 @@ observaciones = "Corresponde a la tarifa domiciliaria"
 tarifa_actual = "Domiciliaria sobre 75 kWh"
 
 [[hallazgos]]
+hallazgo_id = "HAL-ERNC-01"
+justificacion = "Si bien hay proyectado la instalación de un equipo FV de gran envergadura, no se a especificado claramente cual es el rendimiento esperado del sistema. Se requiere recabar antecedentes dejados por el proveedor para real dimensionamiento de los efectos de la solución propuesta."
+
+[[hallazgos]]
 hallazgo_id = "HAL-GEST-01"
 justificacion = "Hay nociones básicas de gestión energética pero requiere profesionalización para un buen aprovechamiento técnico y comercial como valor agregado alineado a valores de sostenibilidad."
 
@@ -124,6 +128,18 @@ hallazgo_id = "HAL-ILUM-04"
 justificacion = "Hay limpieza permanente de los espacios, pero se vuelve necesario especificar en políticas de gestión energética la limpieza de luminarias, de forma segura y adecuada para los trabajadores."
 
 [[recomendaciones]]
+recomendacion_id = "REC-ENV-01"
+observacion = ""
+
+[[recomendaciones]]
+recomendacion_id = "REC-ENV-03"
+observacion = ""
+
+[[recomendaciones]]
+recomendacion_id = "REC-ERNC-01"
+observacion = ""
+
+[[recomendaciones]]
 recomendacion_id = "REC-GEST-01"
 observacion = ""
 
@@ -132,9 +148,25 @@ recomendacion_id = "REC-GEST-02"
 observacion = ""
 
 [[recomendaciones]]
+recomendacion_id = "REC-GEST-03"
+observacion = ""
+
+[[recomendaciones]]
+recomendacion_id = "REC-GEST-06-GEN"
+observacion = ""
+
+[[recomendaciones]]
 recomendacion_id = "REC-ILUM-02"
 observacion = ""
 
 [[recomendaciones]]
 recomendacion_id = "REC-ILUM-03"
+observacion = ""
+
+[[recomendaciones]]
+recomendacion_id = "REC-ILUM-05-GEN"
+observacion = ""
+
+[[recomendaciones]]
+recomendacion_id = "REC-ILUM-06-GEN"
 observacion = ""

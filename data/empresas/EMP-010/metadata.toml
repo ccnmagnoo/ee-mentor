@@ -16,4 +16,16 @@ longitud = -109.4241205
 schema_version = 1
 id = "EMP-010"
 created_at = "2026-11-09T17:16:33.165Z"
-updated_at = "2026-11-09T18:46:41.414Z"
+updated_at = "2026-12-02T18:57:28.410Z"
+
+[sistema_fotovoltaico]
+estado = "planificado"
+proveedor = "Solari Energía"
+paneles = 18
+potencia_kwp = 12
+potencia_kwp_min = 10
+potencia_kwp_max = 12
+fecha_instalacion = ""
+tipo_conexion = "hibrido"
+almacenamiento_kwh = 0
+observaciones = "próximo a incorporar un sistema de generación fotovoltaica compuesto por 18 paneles solares sin detalle, con una potencia nominal estimada entre 10 y 12 kWp, cuya instalación está programada para finales de noviembre por la empresa Solari Energía. El equipo constará con baterías, no se especifica, pero se estima entre 9 a 15 kWh de almacenamiento con carga efectiva al 50% para la vida útil de los mismos."

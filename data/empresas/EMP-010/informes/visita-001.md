@@ -11,17 +11,35 @@ comuna: Hanga Roa
 region: Valparaíso
 rubro: Hostal
 version: 1
-generado: 2026-11-13T18:01:43.853Z
+generado: 2026-12-02T19:07:00.546Z
 puntaje_global: 2.8
 clasificacion: Aceptable
-hallazgos: 4
-recomendaciones: 4
+hallazgos: 5
+recomendaciones: 11
 tags:
   - eficiencia-energetica
   - hostal
 latitud: -27.1343959
 longitud: -109.4241205
 mapa_url: https://www.google.com/maps/place/Caba%C3%B1as+Tokerau/@-27.1343959,-109.4241205,110m/data=!3m1!1e3!4m9!3m8!1s0x9947fafe4427c925:0xa37ce436d4812308!5m2!4m1!1i2!8m2!3d-27.1343519!4d-109.4239055!16s%2Fg%2F12vr9f8t2?entry=ttu&g_ep=EgoyMDI2MTEwMy4wIKXMDSoASAFQAw%3D%3D
+fotovoltaica:
+  estado: planificado
+  proveedor: Solari Energía
+  paneles: 18
+  potencia_kwp: 12
+  potencia_kwp_min: 10
+  potencia_kwp_max: 12
+  generacion_kwh_mes: 1488
+  generacion_medida: true
+  autoconsumo_pct: 35.6
+  cobertura_demanda_pct: 100
+  ahorro_mensual_clp: 246450
+  co2_evitado_kg_mes: 1116
+ernc:
+  hallazgos:
+    - ERNC-01
+  recomendaciones:
+    - REC-ERNC-01
 ---
 
 # Informe Técnico de Eficiencia Energética
@@ -42,11 +60,15 @@ El presente informe resume el diagnóstico energético realizado a **Tokarau Cab
 
 El **puntaje global de desempeño es 2.8/5**, clasificado como **Aceptable**. Cumple lo básico, pero persisten oportunidades de optimización.
 
-Se identificaron **4 hallazgos** y **4 recomendaciones** de mejora. De ellos, 2 hallazgos presentan impacto alto o crítico y deberían abordarse en el corto plazo.
+El establecimiento proyecta incorporar un sistema fotovoltaico de 10–12 kWp. La generación medida de **1.488 kWh/mes** cubriría aproximadamente el **100.0%** de la demanda eléctrica mensual, con un autoconsumo del **35.6%**.
 
-Un total de **4 medidas son de bajo costo** y pueden implementarse principalmente mediante ajustes operacionales, mantención y capacitación, sin comprometer inversiones relevantes.
+En materia de energías renovables, la visita registra **1 hallazgo** y **1 recomendación**, detallados en la sección 1.5.
 
-Las acciones prioritarias sugeridas son: **Implementar un sistema simple de gestión energética**; **Medición y monitoreo de consumos**; **Plan de mantención y limpieza de luminarias**.
+Se identificaron **5 hallazgos** y **11 recomendaciones** de mejora. De ellos, 2 hallazgos presentan impacto alto o crítico y deberían abordarse en el corto plazo.
+
+Un total de **7 medidas son de bajo costo** y pueden implementarse principalmente mediante ajustes operacionales, mantención y capacitación, sin comprometer inversiones relevantes.
+
+Las acciones prioritarias sugeridas son: **Control automático de iluminación exterior y de fachada**; **Control de iluminación por ocupación en habitaciones y cabañas**; **Implementar un sistema simple de gestión energética**.
 
 Las estimaciones de ahorro incluidas son referenciales, no son aditivas entre sí y deben validarse con mediciones y cotizaciones antes de su implementación.
 
@@ -54,7 +76,7 @@ Las estimaciones de ahorro incluidas son referenciales, no son aditivas entre s�
 
 ### 1.1 Contexto del negocio
 
-**Tokarau Cabañas** corresponde a un negocio del rubro **Hostal**, ubicado en la comuna de Hanga Roa, Región de Valparaíso. La operación considera 5 trabajadores y una superficie aproximada de 200 m². Los principales energéticos declarados son Electricidad, GLP. El grado de consumo observado se clasifica como **Moderado**.
+El servicio concentra su operación en actividades de hospedaje, equipamiento de cocina nivel domiciliaria, servicios sanitarios, lavandería y climatización de espacios, lo que determina sus principales consumos energéticos. La gestión del establecimiento mantiene un enfoque orientado a la sostenibilidad ambiental, promoviendo el uso eficiente de los recursos y la reducción de impactos asociados a su actividad turística. En este contexto, el desempeño energético de la instalación adquiere especial relevancia, ya que influye directamente en los costos operacionales, la calidad del servicio y la huella ambiental del alojamiento. Por ello, se mantiene una búsqueda permanente de oportunidades de mejora orientadas a optimizar el consumo de energía, incorporar buenas prácticas de eficiencia energética y fortalecer la sostenibilidad integral del establecimiento, contribuyendo al desarrollo responsable del turismo en Rapa Nui.
 
 ### 1.2 Energéticos utilizados
 
@@ -91,15 +113,83 @@ _No se registró un inventario detallado de equipos._
 
 **Observaciones generales de la visita:** El establecimiento se encuentra próximo a incorporar un sistema de generación fotovoltaica compuesto por 18 paneles solares, con una potencia nominal estimada entre 10 y 12 kWp, cuya instalación está programada para finales de noviembre por la empresa Solari Energía. Esta iniciativa representa un avance significativo en la incorporación de energías renovables y en la reducción de los costos operacionales asociados al consumo eléctrico. En este contexto, se acuerda realizar un dimensionamiento y evaluación del desempeño energético del sistema, con el objetivo de estimar su aporte a la demanda eléctrica del establecimiento, determinar porcentajes de autoconsumo, identificar oportunidades de optimización y establecer indicadores de seguimiento que permitan evaluar los beneficios económicos y energéticos de la inversión una vez que el sistema entre en operación.
 
+### 1.5 Análisis de energías renovables
+
+#### Estado actual
+
+El establecimiento cuenta con un proyecto fotovoltaico en estado **planificado**: 18 paneles · 10–12 kWp · instalador Solari Energía · conexión híbrido con almacenamiento.
+
+próximo a incorporar un sistema de generación fotovoltaica compuesto por 18 paneles solares sin detalle, con una potencia nominal estimada entre 10 y 12 kWp, cuya instalación está programada para finales de noviembre por la empresa Solari Energía. El equipo constará con baterías, no se especifica, pero se estima entre 9 a 15 kWh de almacenamiento con carga efectiva al 50% para la vida útil de los mismos.
+
+La visita identificó **1 hallazgo** y **1 recomendación** en materia de energías renovables.
+
+#### Evaluación del sistema fotovoltaico
+
+Los indicadores se calculan con la generación medida y, cuando no existe medición, con el autoconsumo estimado a partir del consumo diurno.
+
+##### Supuestos de la evaluación
+
+| Parámetro | Valor |
+| --- | ---: |
+| Consumo mensual | 530 kWh/mes |
+| Consumo diurno | 45% |
+| Horas de sol pico | 5,7 h/día |
+| Performance ratio | 0.80 |
+| Precio energía | $465/kWh |
+| Precio inyección | $0/kWh |
+| Factor CO₂ | 0,8 kg/kWh |
+
+##### Indicadores de desempeño
+
+| Indicador | Resultado |
+| --- | ---: |
+| Potencia considerada | 12 kWp (rango 10–12 kWp) |
+| Generación medida | 1.488 kWh/mes |
+| Generación anual | 17.856 kWh/año |
+| Autoconsumo | 530 kWh/mes (35.6%) |
+| Cobertura demanda total | 100.0% |
+| Cobertura demanda diurna | 100.0% |
+| Excedentes | 958 kWh/mes |
+| Ahorro estimado | $246.450/mes · $2.957.400/año |
+| CO₂ evitado | 1.116 kg/mes |
+| Rendimiento específico | 124 kWh/kWp/mes |
+| Performance ratio medido | 0.73 |
+
+#### Oportunidades ERNC identificadas en la visita
+
+**Hallazgos**
+
+- **🌿 ERNC-01 · Sin evaluación de autoconsumo con energías renovables** — Impacto medio · Energías renovables. No se ha evaluado la incorporación de generación solar fotovoltaica u otra fuente renovable para autoconsumo, pese a disponer de cubierta o superficie útil y de un consumo eléctrico diurno relevante. **Evidencia:** Si bien hay proyectado la instalación de un equipo FV de gran envergadura, no se a especificado claramente cual es el rendimiento esperado del sistema. Se requiere recabar antecedentes dejados por el proveedor para real dimensionamiento de los efectos de la solución propuesta.
+
+**Recomendaciones**
+
+- **🌿 REC-ERNC-01 · Estudio e instalación de autoconsumo solar fotovoltaico** — Prioridad media · Inversión: alto costo · Plazo: Largo plazo (6-12 meses). Realizar una prefactibilidad técnica y económica considerando cubierta disponible, curva de consumo y normativa de generación distribuida. Dimensionar el sistema para maximizar el autoconsumo. **Ahorro estimado:** 20-50% del consumo eléctrico diurno.
+
+#### Oportunidades de optimización y seguimiento
+
+- Desplazar cargas eléctricas hacia las horas de mayor generación solar para aumentar el autoconsumo y reducir la dependencia de la red.
+- Analizar la valorización de excedentes mediante netbilling o la incorporación de almacenamiento para aprovecharlos en horarios sin sol.
+- Revisar sombreamiento, limpieza de paneles, orientación e inclinación, y el estado del inversor para recuperar el rendimiento esperado.
+- Solicitar prefactibilidad técnica y económica de las medidas ERNC identificadas, incluyendo cotizaciones y verificación de requisitos de conexión o permisos.
+- Validar el recurso disponible y la superficie utilizable antes de comprometer la inversión.
+
+#### Indicadores de seguimiento
+
+- Registrar mensualmente la generación del sistema y, si aplica, la energía inyectada a la red.
+- Comparar la generación medida con la estimada y analizar desviaciones superiores al 10%.
+- Medir el consumo total y el consumo diurno para recalcular autoconsumo y cobertura.
+- Revisar el performance ratio y la disponibilidad del sistema, incluyendo limpieza y mantenciones.
+- Actualizar el ahorro económico y el CO₂ evitado con los precios y factores vigentes.
+
 ## 2. Principales falencias detectadas
 
-Se identificaron 4 hallazgos. La distribución por impacto es: crítico: 0, alto: 2, medio: 1, bajo: 1.
+Se identificaron 5 hallazgos. La distribución por impacto es: crítico: 0, alto: 2, medio: 2, bajo: 1.
 
 ### Distribución por energético
 
 | Energético | Hallazgos |
 | --- | ---: |
-| Electricidad | 4 |
+| Electricidad | 5 |
 
 ### 💡 Iluminación
 
@@ -145,11 +235,31 @@ Se dispone solo de la facturación mensual o de remarcadores sin registro sistem
 
 **Recomendación asociada:** REC-GEST-02
 
+### 🌿 Energías renovables
+
+#### 🌿 ERNC-01 · Sin evaluación de autoconsumo con energías renovables
+
+**Impacto:** Medio · **Energético:** Electricidad · **Categoría:** 🌿 Energías renovables
+
+No se ha evaluado la incorporación de generación solar fotovoltaica u otra fuente renovable para autoconsumo, pese a disponer de cubierta o superficie útil y de un consumo eléctrico diurno relevante.
+
+**Justificación técnica:** Si bien hay proyectado la instalación de un equipo FV de gran envergadura, no se a especificado claramente cual es el rendimiento esperado del sistema. Se requiere recabar antecedentes dejados por el proveedor para real dimensionamiento de los efectos de la solución propuesta.
+
+**Recomendación asociada:** REC-ERNC-01
+
 ## 3. Recomendaciones de mejora energética
 
-Las 4 medidas propuestas se ordenan por nivel de inversión. La prioridad considera el impacto potencial, el costo y la facilidad de implementación.
+Las 11 medidas propuestas se ordenan por nivel de inversión. La prioridad considera el impacto potencial, el costo y la facilidad de implementación.
 
 ### Bajo costo
+
+#### 💡 REC-ILUM-05-GEN · Control automático de iluminación exterior y de fachada
+
+**Prioridad:** Alta · **Inversión:** Bajo costo · **Complejidad:** Baja · **Ahorro estimado:** 20-50% del consumo de iluminación exterior · **Plazo:** Inmediato (0-30 días)
+
+Instalar fotocélula o reloj astronómico, sectorizar los circuitos de fachada, jardines, terrazas y estacionamientos, migrar a LED y definir horarios diferenciados por temporada y por requerimiento de seguridad.
+
+**Beneficio esperado:** Reduce el consumo nocturno, evita el encendido durante horas de luz natural y mantiene la seguridad y la imagen del establecimiento.
 
 #### 🎯 REC-GEST-01 · Implementar un sistema simple de gestión energética
 
@@ -171,6 +281,22 @@ Registrar mensualmente la facturación y, si es posible, instalar remarcadores o
 
 **Atiende hallazgos:** GEST-02
 
+#### 📋 REC-GEST-06-GEN · Protocolo de operación por temporada y nivel de ocupación
+
+**Prioridad:** Alta · **Inversión:** Bajo costo · **Complejidad:** Media · **Ahorro estimado:** 5-15% del consumo total · **Plazo:** Corto plazo (1-3 meses)
+
+Definir modos de operación para temporada alta, media y baja, establecer qué sectores y equipos se apagan o reducen, asignar responsables, usar listas de verificación y revisar mensualmente el cumplimiento y los consumos.
+
+**Beneficio esperado:** Evita consumos fijos innecesarios en temporada baja, mejora el control operacional y facilita la gestión energética del establecimiento.
+
+#### 📋 REC-GEST-03 · Capacitación y cultura energética
+
+**Prioridad:** Media · **Inversión:** Bajo costo · **Complejidad:** Baja · **Ahorro estimado:** 3-8% del consumo total · **Plazo:** Corto plazo (1-3 meses)
+
+Realizar charlas breves al personal, entregar procedimientos escritos y asignar responsables por turno para el apagado de equipos, manejo de frío y control de temperaturas.
+
+**Beneficio esperado:** Asegura la consistencia de las buenas prácticas y aumenta la adherencia a las medidas de bajo costo.
+
 #### 💡 REC-ILUM-03 · Plan de mantención y limpieza de luminarias
 
 **Prioridad:** Media · **Inversión:** Bajo costo · **Complejidad:** Baja · **Ahorro estimado:** 5-15% del consumo de iluminación · **Plazo:** Inmediato (0-30 días)
@@ -191,12 +317,50 @@ Separar circuitos por zona funcional e incorporar sensores de presencia en baño
 
 **Atiende hallazgos:** ILUM-03
 
+### Costo medio
+
+#### 💡 REC-ILUM-06-GEN · Control de iluminación por ocupación en habitaciones y cabañas
+
+**Prioridad:** Alta · **Inversión:** Costo medio · **Complejidad:** Baja · **Ahorro estimado:** 20-40% del consumo de iluminación de habitaciones · **Plazo:** Corto plazo (1-3 meses)
+
+Incorporar llaves de tarjeta o sensores de presencia, temporizadores en baños y pasillos, luminarias LED y un protocolo de apagado al check-out, verificando el funcionamiento en cada recambio de huésped.
+
+**Beneficio esperado:** Evita que las luces queden encendidas en recintos desocupados y reduce el consumo sin afectar la comodidad del huésped.
+
+### Alto costo
+
+#### 🏠 REC-ENV-03 · Aislación térmica de cubierta y muros
+
+**Prioridad:** Media · **Inversión:** Alto costo · **Complejidad:** Alta · **Ahorro estimado:** 10-20% del consumo de climatización · **Plazo:** Largo plazo (6-12 meses)
+
+Incorporar aislación térmica en cubierta y muros priorizando las áreas con mayor pérdida, y corregir puentes térmicos y condensaciones.
+
+**Beneficio esperado:** Reduce la demanda de climatización de forma sostenida, mejora el confort y puede disminuir el riesgo de humedad y deterioro estructural.
+
+#### 🌿 REC-ERNC-01 · Estudio e instalación de autoconsumo solar fotovoltaico
+
+**Prioridad:** Media · **Inversión:** Alto costo · **Complejidad:** Alta · **Ahorro estimado:** 20-50% del consumo eléctrico diurno · **Plazo:** Largo plazo (6-12 meses)
+
+Realizar una prefactibilidad técnica y económica considerando cubierta disponible, curva de consumo y normativa de generación distribuida. Dimensionar el sistema para maximizar el autoconsumo.
+
+**Beneficio esperado:** Reduce la dependencia de la red, estabiliza costos y mejora el posicionamiento de sostenibilidad del negocio.
+
+**Atiende hallazgos:** ERNC-01
+
+#### 🏠 REC-ENV-01 · Mejoramiento de vidrios y control solar
+
+**Prioridad:** Media · **Inversión:** Alto costo · **Complejidad:** Alta · **Ahorro estimado:** 10-25% del consumo de climatización · **Plazo:** Largo plazo (6-12 meses)
+
+Evaluar doble vidriado hermético, láminas de control solar, aleros o persianas en las fachadas con mayor exposición. Priorizar las superficies con mayor ganancia o pérdida térmica.
+
+**Beneficio esperado:** Mejora el confort, reduce la demanda de climatización y protege los productos y mobiliario de la radiación solar.
+
 ### Vista por uso final
 
 | Uso final | Recomendaciones | Inversión predominante |
 | --- | --- | --- |
-| ✨ Otros usos | 🎯 Implementar un sistema simple de gestión energética; 🎯 Medición y monitoreo de consumos | Baja |
-| 💡 Iluminación | 💡 Plan de mantención y limpieza de luminarias; 💡 Zonificación y control automático de iluminación | Baja |
+| 💡 Iluminación | 💡 Control automático de iluminación exterior y de fachada; 💡 Control de iluminación por ocupación en habitaciones y cabañas; 💡 Plan de mantención y limpieza de luminarias; 💡 Zonificación y control automático de iluminación | Media |
+| ✨ Otros usos | 🎯 Implementar un sistema simple de gestión energética; 🎯 Medición y monitoreo de consumos; 📋 Protocolo de operación por temporada y nivel de ocupación; 🏠 Aislación térmica de cubierta y muros; 📋 Capacitación y cultura energética; 🌿 Estudio e instalación de autoconsumo solar fotovoltaico; 🏠 Mejoramiento de vidrios y control solar | Alta |
 
 ## 4. Plan de acción sugerido
 
@@ -204,10 +368,17 @@ El siguiente plan ordena las medidas según horizonte de implementación. Se sug
 
 | Prioridad | Acción | Inversión | Plazo | Ahorro referencial |
 | --- | --- | --- | --- | --- |
+| Alta | 💡 Control automático de iluminación exterior y de fachada | Bajo costo | Inmediato (0-30 días) | 20-50% del consumo de iluminación exterior |
 | Media | 💡 Plan de mantención y limpieza de luminarias | Bajo costo | Inmediato (0-30 días) | 5-15% del consumo de iluminación |
+| Alta | 💡 Control de iluminación por ocupación en habitaciones y cabañas | Costo medio | Corto plazo (1-3 meses) | 20-40% del consumo de iluminación de habitaciones |
 | Alta | 🎯 Medición y monitoreo de consumos | Bajo costo | Corto plazo (1-3 meses) | 5-10% del consumo total |
+| Alta | 📋 Protocolo de operación por temporada y nivel de ocupación | Bajo costo | Corto plazo (1-3 meses) | 5-15% del consumo total |
+| Media | 📋 Capacitación y cultura energética | Bajo costo | Corto plazo (1-3 meses) | 3-8% del consumo total |
 | Media | 💡 Zonificación y control automático de iluminación | Bajo costo | Corto plazo (1-3 meses) | 10-25% del consumo de iluminación |
 | Alta | 🎯 Implementar un sistema simple de gestión energética | Bajo costo | Mediano plazo (3-6 meses) | 5-15% del consumo total |
+| Media | 🏠 Aislación térmica de cubierta y muros | Alto costo | Largo plazo (6-12 meses) | 10-20% del consumo de climatización |
+| Media | 🌿 Estudio e instalación de autoconsumo solar fotovoltaico | Alto costo | Largo plazo (6-12 meses) | 20-50% del consumo eléctrico diurno |
+| Media | 🏠 Mejoramiento de vidrios y control solar | Alto costo | Largo plazo (6-12 meses) | 10-25% del consumo de climatización |
 
 ### Metas y seguimiento recomendado
 
@@ -232,7 +403,7 @@ Los siguientes recursos públicos pueden apoyar la implementación de las medida
 - **Sello de Eficiencia Energética (Sello EE).** Programa gratuito para MiPyMEs que reconoce la gestión energética y entrega una hoja de ruta de mejora continua. [https://plataforma.selloee.cl/](https://plataforma.selloee.cl/)
 - **Buscador de instaladores certificados SEC.** Listado oficial de instaladores eléctricos y de gas certificados para regularizaciones, proyectos y modificaciones. [https://www.sec.cl/area-ciudadana/nuevo-buscador-de-instaladores-e-instaladoras/](https://www.sec.cl/area-ciudadana/nuevo-buscador-de-instaladores-e-instaladoras/)
 - **Registro de Consultores Energéticos.** Plataforma para contactar profesionales y empresas que prestan servicios de eficiencia energética y energías renovables. [https://consultores.registroenergetico.cl/](https://consultores.registroenergetico.cl/)
-- **Manual para Equipos de Refrigeración Comercial.** Manual de buenas prácticas de operación y mantenimiento de equipos de refrigeración comercial dirigido para administradores, encargados de locales comerciales, personal de mantención y operadores. Aplicable a equipos tipo Visi coolers, refrigeradores comerciales, congeladores horizontales y verticales, vitrinas refrigeradas. [https://crcamposn.notion.site/Manual-para-equipos-de-refrigeraci-n-416938ab020580039dddf3a96b2ee238?pvs=74](https://crcamposn.notion.site/Manual-para-equipos-de-refrigeraci-n-416938ab020580039dddf3a96b2ee238?pvs=74)
+- **Manual para Equipos de Refrigeración Comercial.** Manual de buenas prácticas de operación y mantenimiento de equipos de refrigeración comercial pequeño y mediano [https://crcamposn.notion.site/Manual-para-equipos-de-refrigeraci-n-416938ab020580039dddf3a96b2ee238?pvs=74](https://crcamposn.notion.site/Manual-para-equipos-de-refrigeraci-n-416938ab020580039dddf3a96b2ee238?pvs=74)
 
 ### Agencia de Sostenibilidad Energética
 
@@ -303,7 +474,7 @@ El puntaje global se calcula como el promedio simple de las 8 dimensiones evalua
 - **Asesor:** Carlos Campos
 - **Grado de consumo:** Moderado
 - **Clasificación global:** Aceptable
-- **Generado:** 13-11-2026, 3:01:43 p. m.
+- **Generado:** 02-12-2026, 4:07:00 p. m.
 
 ---
 
