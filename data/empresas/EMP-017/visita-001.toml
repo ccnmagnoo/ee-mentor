@@ -1,18 +1,18 @@
 fecha = "2026-11-20"
 asesor = "Consultor Energético"
 grado_consumo = "moderado"
-descripcion_perfil = "Cada colegio tiene una cocina y es responsabilidad de la institución educativa el consumos. Cuenta con planilla de seguimiento de consumo, con un responsable designado en cada cocina. Con respecto al consumo de gas no hay una forma profesional de medición y sólo es informada por el personal de cocina de cada establecimiento. 3 cuentan con AC, Baeza, Eugenio,, Aldea, equipamiento de la empresa , ventiladores industriales, para cocinas y comedores. Cuentan con agua calefont para lavado de utensilio, puestos por la empresa.  En la bodega general trabajan 15 personas. Sin energías renovables. Cuenta con programa de mantenimiento y operación de los equipos refrigeración y equipos."
+descripcion_perfil = "La empresa presta servicios de alimentación para establecimientos educacionales de la isla. Cada colegio dispone de una cocina propia y es responsable de asumir los costos asociados al consumo energético de sus instalaciones. Para el control de la energía eléctrica, se cuenta con una planilla de seguimiento de consumos y un responsable designado en cada cocina, encargado de registrar y monitorear la información.\r\nEn relación con el consumo de gas, actualmente no existe un sistema formal de medición o monitoreo, por lo que los datos son reportados directamente por el personal de cocina de cada establecimiento. Tres de los recintos (Baeza, Eugenio y Aldea) cuentan con equipos de aire acondicionado. Adicionalmente, la empresa dispone de ventiladores industriales para apoyar la ventilación de cocinas y comedores.\r\nEl agua caliente utilizada para el lavado de utensilios es suministrada mediante calefones instalados y mantenidos por la propia empresa. Asimismo, la organización cuenta con instalaciones propias independientes destinadas a bodega y logística, donde se almacenan insumos alimenticios y operan equipos de refrigeración y congelación, incluyendo congeladores de uso industrial. Desde estas instalaciones se realiza además la distribución de los insumos hacia los distintos establecimientos educacionales atendidos.\r\nEn la bodega general trabajan aproximadamente 15 personas. La empresa no cuenta con sistemas de generación de energías renovables. No obstante, dispone de un programa de operación y mantenimiento preventivo para los equipos de refrigeración, congelación y demás equipos utilizados en sus procesos, con el fin de asegurar su correcto funcionamiento, prolongar su vida útil y favorecer un uso eficiente de la energía."
 usos_finales = [ "refrigeracion", "climatizacion", "coccion", "acs", "equipos_productivos" ]
-hallazgos = []
-recomendaciones = []
-acuerdos = []
-proxima_visita = ""
-observaciones = ""
+acuerdos = [ "Durante la entrevista, la empresa manifestó su interés y disposición para avanzar en el fortalecimiento de su gestión energética, reconociendo la importancia que tiene la energía en sus procesos productivos y en la operación diaria de sus servicios. En este sentido, expresó su compromiso de promover e implementar acciones de mejora continua en coordinación con el Sello Tapa'o Ritomata, participando activamente en las instancias de acompañamiento, capacitación y asesoría que se dispongan." ]
+proxima_visita = "2027-01-24"
+observaciones = "Las observaciones y antecedentes levantados para la presente caracterización fueron obtenidos mediante una entrevista en modalidad online, basada en un proceso de preguntas y respuestas con representantes de la empresa O Te Ahi. En consecuencia, la información recopilada corresponde a antecedentes declarados por la pyme y observaciones de carácter preliminar, sin haber realizado una inspección técnica presencial de las instalaciones ni una evaluación detallada de los procesos y equipamientos asociados al consumo energético. Dado el alcance de la instancia desarrollada, se estima recomendable realizar una eventual visita especializada en terreno, a cargo de un equipo de profesionales con competencias específicas en gestión energética, procesos productivos y eficiencia energética, según corresponda."
+estado = "final"
+origen = "manual"
 schema_version = 1
 id = "VIS-001"
 empresa_id = "EMP-017"
 created_at = "2026-11-20T17:58:57.514Z"
-updated_at = "2026-11-20T18:17:16.143Z"
+updated_at = "2026-12-09T16:19:25.590Z"
 
 [[energeticos]]
 tipo = "electricidad"
@@ -111,17 +111,17 @@ estado = "bueno"
 observacion = "cocinas de colegios aldea y lorenzo"
 
 [evaluacion_fotovoltaica]
-consumo_mensual_kwh = 0
+consumo_mensual_kwh = 3000
 consumo_diurno_pct = 50
 horas_sol_pico = 0
 performance_ratio = 0.8
 generacion_medida_kwh = 0
 autoconsumo_medido_kwh = 0
 excedentes_medidos_kwh = 0
-precio_kwh = 0
+precio_kwh = 600
 precio_inyeccion_kwh = 0
 factor_co2_kg_kwh = 0.4
-observaciones = ""
+observaciones = "Precio medio derivado de la boleta de la bodega (1.800.000 CLP / 3.000 kWh). Falta horas sol pico y superficie de cubierta disponible para dimensionar."
 
 [secciones.iluminacion]
 puntaje = 0
@@ -131,38 +131,38 @@ estado = "no_evaluado"
 horas_uso_diarias = 0
 
 [secciones.refrigeracion]
-puntaje = 0
-observaciones = ""
-cantidad_equipos = 0
+puntaje = 4
+observaciones = "Cámara de refrigeración a 5 °C 24 h, 7 visicoolers y 1 refrigerador; equipos en buen estado con programa de mantención preventiva."
+cantidad_equipos = 9
 antiguedad_anios = 0
-mantencion = "no_evaluado"
+mantencion = "programada"
 
 [secciones.congelacion]
-puntaje = 0
-observaciones = ""
-cantidad_equipos = 0
+puntaje = 4
+observaciones = "Cámara de congelado a -18 °C 24 h y 2 congeladores industriales en bodega general, cubiertos por el programa preventivo."
+cantidad_equipos = 3
 antiguedad_anios = 0
-estado = "no_evaluado"
+estado = "bueno"
 
 [secciones.climatizacion]
-puntaje = 0
-observaciones = ""
-tecnologia = ""
+puntaje = 3
+observaciones = "Equipos en buen estado; no se registraron setpoints ni programación horaria."
+tecnologia = "Split (4 equipos de 2 kW) + ventiladores industriales + 2 cortinas de aire"
 mantenciones = "no_evaluado"
 control_temperatura = "no_evaluado"
 
 [secciones.acs]
-puntaje = 0
-observaciones = ""
-tecnologia = ""
-fuente_energetica = "electricidad"
+puntaje = 3
+observaciones = "ACS para lavado de utensilios mediante calefones instalados y mantenidos por la empresa."
+tecnologia = "Calefones"
+fuente_energetica = "glp"
 horarios = ""
 
 [secciones.coccion]
-puntaje = 0
-observaciones = ""
-equipos_principales = ""
-combustible = "electricidad"
+puntaje = 2
+observaciones = "Fogones y hornos en estado regular; consumo de gas sin medición formal."
+equipos_principales = "2 fogones y 2 hornos industriales por establecimiento"
+combustible = "glp"
 
 [secciones.motores]
 puntaje = 0
@@ -180,13 +180,74 @@ infiltraciones = "no_evaluado"
 aislacion = "no_evaluado"
 
 [secciones.gestion]
-puntaje = 0
-observaciones = ""
-nivel = "no_evaluado"
-monitoreo = false
-responsable = ""
+puntaje = 2
+observaciones = "Planilla de consumo eléctrico por cocina; el gas no se mide y depende del reporte del personal."
+nivel = "basica"
+monitoreo = true
+responsable = "Encargado designado en cada cocina"
 
 [secciones.tarifas]
 puntaje = 0
 observaciones = ""
 tarifa_actual = ""
+
+[[hallazgos]]
+hallazgo_id = "HAL-COCC-02"
+justificacion = "Los fogones (2 por establecimiento, unas 6 h/día) y los hornos industriales (unas 3 h/día) están en estado regular. Al no medirse el gas, no hay cómo detectar si la combustión empeora."
+
+[[hallazgos]]
+hallazgo_id = "HAL-ERNC-01"
+justificacion = "La bodega general consume unos 3.000 kWh/mes con cámaras de frío funcionando 24 h, y paga cerca de 600 CLP/kWh (red insular con generación diésel). No tiene generación renovable ni se ha evaluado el autoconsumo."
+
+[[hallazgos]]
+hallazgo_id = "HAL-ERNC-02-GEN"
+justificacion = "El agua caliente para lavar utensilios sale de calefones a GLP, con una demanda diaria estable mientras dura el año escolar. No se ha evaluado precalentar el agua con colectores solares."
+
+[[hallazgos]]
+hallazgo_id = "HAL-GEST-02"
+justificacion = "El consumo de gas no tiene medición ni monitoreo formal: los datos los informa el personal de cada cocina. La electricidad sí se registra en una planilla por cocina, pero no se cruza con la producción (raciones)."
+
+[[recomendaciones]]
+recomendacion_id = "REC-CLIM-03"
+prioridad = "baja"
+observacion = "Fijar los aires acondicionados entre 24 y 26 °C y dejarlos apagados fuera del horario de servicio."
+
+[[recomendaciones]]
+recomendacion_id = "REC-COCC-02"
+prioridad = "alta"
+observacion = "Sumar fogones y hornos al programa preventivo que ya existe para el frío: limpieza de quemadores e inyectores, regulación de llama y revisión de fugas por un instalador SEC."
+
+[[recomendaciones]]
+recomendacion_id = "REC-COCC-07-GEN"
+prioridad = "media"
+observacion = "Capacitar breve a los 33 manipuladores en uso de tapas, ajuste de la llama al tamaño de la olla y aprovechamiento del calor residual."
+
+[[recomendaciones]]
+recomendacion_id = "REC-CONG-03"
+prioridad = "baja"
+observacion = "Agregar al programa preventivo un registro diario de temperatura de las cámaras (5 °C y -18 °C) y de las descongelaciones."
+
+[[recomendaciones]]
+recomendacion_id = "REC-ERNC-01"
+prioridad = "alta"
+observacion = "Hacer una prefactibilidad fotovoltaica en la cubierta de la bodega: la carga de frío continua y el alto costo del kWh en la isla favorecen el autoconsumo. Hay que levantar la superficie disponible y 12 meses de boletas."
+
+[[recomendaciones]]
+recomendacion_id = "REC-ERNC-02-GEN"
+prioridad = "media"
+observacion = "Evaluar colectores solares para precalentar el agua que entra a los calefones de las cocinas, partiendo por el establecimiento que más raciones prepara."
+
+[[recomendaciones]]
+recomendacion_id = "REC-GEST-01"
+prioridad = "media"
+observacion = "Definir indicadores por ración (kWh/ración y kg GLP/ración) tomando como base unas 70 raciones por manipulador, y revisarlos cada mes con los encargados de cocina."
+
+[[recomendaciones]]
+recomendacion_id = "REC-GEST-02"
+prioridad = "alta"
+observacion = "Llevar el registro de gas por cocina (cilindros o kg recargados, con su fecha) y sumarlo a la planilla eléctrica existente. Así queda una línea base mensual por establecimiento y para la bodega."
+
+[[recomendaciones]]
+recomendacion_id = "REC-TAR-01"
+prioridad = "media"
+observacion = "Revisar con la distribuidora la tarifa y la potencia contratada de la bodega: el costo medio observado ronda los 600 CLP/kWh."
