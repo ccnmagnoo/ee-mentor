@@ -80,6 +80,8 @@ const usosSeleccionados = new Set(visita?.usos_finales ?? []);
 ---
 
 <form action={action} method="post" data-api class="space-y-5">
+  {/* Guardar desde el formulario confirma la visita (estado = final); se conserva la procedencia. */}
+  {!esNueva && visita?.origen === 'ia' && <input type="hidden" name="origen" value="ia" />}
   <div data-form-error class="hidden"></div>
 
   <div class="card card-pad">

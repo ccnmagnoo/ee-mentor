@@ -873,6 +873,8 @@ export function generarMarkdown(input: ReportInput): string {
     region: empresa.region,
     rubro: empresa.rubro,
     version: 1,
+    estado: visita.estado,
+    origen: visita.origen,
     generado: new Date().toISOString(),
     puntaje_global:
       evaluacion.puntajeGlobal !== null ? redondear(evaluacion.puntajeGlobal, 1) : null,
@@ -943,6 +945,13 @@ export function generarMarkdown(input: ReportInput): string {
     );
   }
   lines.push('---', '');
+
+  if (visita.estado === 'borrador') {
+    lines.push(
+      `> ⚠️ **Borrador${visita.origen === 'ia' ? ' generado con IA' : ''}, pendiente de revisión.** Puntajes, consumos y hallazgos son preliminares hasta que el asesor valide la visita.`,
+      '',
+    );
+  }
 
   lines.push('## Resumen ejecutivo', '');
   lines.push(construirResumenEjecutivo(input, hallazgos, recomendaciones), '');

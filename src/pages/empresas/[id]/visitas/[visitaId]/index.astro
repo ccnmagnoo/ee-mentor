@@ -3,6 +3,7 @@ import Layout from '@/layouts/Layout.astro';
 import Icon from '@/components/ui/Icon.astro';
 import PageHeader from '@/components/ui/PageHeader.astro';
 import ClasificacionBadge from '@/components/ui/ClasificacionBadge.astro';
+import Badge from '@/components/ui/Badge.astro';
 import { catalogos, empresas, informes, visitas } from '@/lib/repositories';
 import { evaluarSecciones, redondear } from '@/lib/scoring';
 import {
@@ -78,6 +79,17 @@ const oportunidadesFv = evaluacionFv
       <a href={`/empresas/${empresa.id}/visitas/${visita.id}/informe`} class="btn-primary"><Icon name="file" size={16} /> Ver informe</a>
     </Fragment>
   </PageHeader>
+
+  {visita.estado === 'borrador' && (
+    <div class="card card-pad mb-4 flex flex-wrap items-center gap-3 border-amber-300 bg-amber-50">
+      <Badge tone="amber">{visita.origen === 'ia' ? 'Borrador IA' : 'Borrador'}</Badge>
+      <p class="text-sm text-amber-900">
+        Visita pendiente de revisión. Revisa puntajes, consumos y hallazgos y guarda desde
+        <a class="font-semibold underline" href={`/empresas/${empresa.id}/visitas/${visita.id}/editar`}>Editar</a>
+        para confirmarla.
+      </p>
+    </div>
+  )}
 
   <div class="grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
     <div class="card card-pad">

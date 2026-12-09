@@ -136,6 +136,14 @@ async function validateEmpresas() {
       check(visita.empresa_id === empresa.id, `Visita ${visita.id} no coincide con ${empresa.id}`);
       check(/^\d{4}-\d{2}-\d{2}$/.test(visita.fecha ?? ''), `Fecha inválida en ${path.basename(file)}`);
       check(Boolean(visita.secciones), `Visita sin secciones: ${path.basename(file)}`);
+      check(
+        visita.estado === undefined || ['borrador', 'final'].includes(visita.estado),
+        `Estado de visita inválido en ${path.basename(file)}: ${visita.estado}`,
+      );
+      check(
+        visita.origen === undefined || ['manual', 'ia'].includes(visita.origen),
+        `Origen de visita inválido en ${path.basename(file)}: ${visita.origen}`,
+      );
 
       const fv = visita.evaluacion_fotovoltaica;
       if (fv) {

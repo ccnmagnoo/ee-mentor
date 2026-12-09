@@ -545,6 +545,22 @@ export const RecomendacionSeleccionadaSchema = z.object({
   observacion: text,
 });
 
+export const ESTADOS_VISITA = {
+  borrador: 'Borrador',
+  final: 'Final',
+} as const;
+export const ESTADO_VISITA_ENUM = z.enum(
+  Object.keys(ESTADOS_VISITA) as [keyof typeof ESTADOS_VISITA, ...(keyof typeof ESTADOS_VISITA)[]],
+);
+
+export const ORIGENES_VISITA = {
+  manual: 'Manual',
+  ia: 'Autocompletado IA',
+} as const;
+export const ORIGEN_VISITA_ENUM = z.enum(
+  Object.keys(ORIGENES_VISITA) as [keyof typeof ORIGENES_VISITA, ...(keyof typeof ORIGENES_VISITA)[]],
+);
+
 export const VisitaBodySchema = z.object({
   fecha,
   asesor: z.string().trim().min(2, 'El asesor es obligatorio'),
@@ -560,6 +576,10 @@ export const VisitaBodySchema = z.object({
   acuerdos: z.array(z.string()).default([]),
   proxima_visita: z.union([z.literal(''), fecha]).default(''),
   observaciones: text,
+  /** `borrador` mientras no la revise el asesor (p. ej. generada por IA vía MCP). */
+  estado: ESTADO_VISITA_ENUM.default('final'),
+  /** Procedencia del contenido: formulario manual o autocompletado por IA. */
+  origen: ORIGEN_VISITA_ENUM.default('manual'),
 });
 
 export const VisitaSchema = VisitaBodySchema.extend({

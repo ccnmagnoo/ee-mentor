@@ -190,6 +190,33 @@ Los usos tecnológicos, las dimensiones de evaluación y los usos finales tienen
    - crea/actualiza candidatos sin perder el estado de revisión previo.
 4. En `/biblioteca` revisa cada candidato y apruébalo o descártalo. Al aprobar se crea un ítem `KB-…` / `REC-KB-…` en el catálogo.
 
+## Autocompletado con IA (MCP)
+
+`mcp/server.ts` expone EE Mentor como servidor MCP para que Claude genere una **visita en borrador** a partir de la descripción de un negocio. La IA elige hallazgos y recomendaciones del catálogo y se apoya en casos históricos similares.
+
+- **Claude Code**: el proyecto incluye `.mcp.json`. Al abrir Claude Code en la carpeta, aprueba el servidor `ee-mentor`.
+- **Claude Desktop**: agrega a `claude_desktop_config.json`:
+
+  ```json
+  {
+    "mcpServers": {
+      "ee-mentor": {
+        "command": "npx",
+        "args": ["tsx", "D:/Dev/ee-mentor/mcp/server.ts"],
+        "env": { "EE_DATA_DIR": "D:/Dev/ee-mentor/data" }
+      }
+    }
+  }
+  ```
+
+Uso: invoca el prompt **autocompletar_informe** o pide «autocompleta un informe para: …». La visita queda marcada como **Borrador IA**. Revísala en la app y guárdala desde *Editar* para confirmarla. Las secciones sin evidencia quedan como no evaluadas.
+
+Herramientas: `pauta_visita`, `buscar_catalogo`, `casos_similares`, `listar_empresas`, `obtener_empresa`, `validar_visita`, `crear_empresa`, `crear_visita_borrador` y `actualizar_visita_borrador`.
+
+> **Privacidad:** los datos que leen las herramientas (fichas, visitas, casos) se envían al modelo de IA del cliente MCP.
+
+Guía completa (configuración, ejemplos, revisión y solución de problemas): [`docs/MCP.md`](docs/MCP.md).
+
 ## Exportación y PDF
 
 - **Markdown**: `/api/empresas/<id>/visitas/<visitaId>/markdown`
@@ -211,5 +238,6 @@ Las vistas y servicios dependen de interfaces (`EmpresaRepository`, `VisitaRepos
 | `npm run seed:demo` | Carga empresas y visitas de ejemplo |
 | `npm run import:knowledge` | Importa casos HTML a la biblioteca |
 | `npm run smoke` | Valida TOML, render de informes y flujo de importación |
+| `npm run mcp` | Servidor MCP (stdio) para autocompletar visitas con IA |
 
 > Los datos de ejemplo usan empresas ficticias para no exponer información real.

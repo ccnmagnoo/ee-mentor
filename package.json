@@ -13,10 +13,12 @@
     "import:knowledge": "node scripts/import-knowledge.mjs",
     "seed:catalogs": "node scripts/seed-catalogs.mjs",
     "seed:demo": "node scripts/seed-demo.mjs",
-    "smoke": "node scripts/smoke-test.mjs"
+    "smoke": "node scripts/smoke-test.mjs",
+    "mcp": "tsx mcp/server.ts"
   },
   "dependencies": {
     "@astrojs/node": "^9.4.3",
+    "@modelcontextprotocol/sdk": "^1.32.2",
     "astro": "^5.14.1",
     "marked": "^16.4.0",
     "sanitize-html": "^2.17.0",
@@ -30,6 +32,7 @@
     "@types/node": "^26.6.5",
     "@types/sanitize-html": "^2.16.0",
     "tailwindcss": "^4.1.14",
+    "tsx": "^4.23.15",
     "typescript": "^5.9.3"
   }
 }
