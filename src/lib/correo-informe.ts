@@ -1,5 +1,6 @@
 import type { Empresa, Hallazgo, Recomendacion, Visita } from './schemas';
-import { evaluarSecciones } from './scoring';
+import { evaluarSecciones, type Clasificacion } from './scoring';
+import { SECCION_EMOJIS } from './iconografia';
 import { formatFecha, formatNumero } from './config';
 import { recomendacionesSeleccionadas } from './report';
 
@@ -21,19 +22,35 @@ function primerNombre(contacto: string): string {
   return contacto.trim().split(/\s+/)[0] ?? '';
 }
 
-/** Insight breve (1–3 frases) calculado al vuelo: clasificación, brecha principal y primera acción. */
-function insight(input: CorreoInformeInput): string {
+/** Semáforo orientativo según el tono de la clasificación global. */
+const EMOJI_TONO: Record<Clasificacion['tono'], string> = {
+  critical: '🔴',
+  warning: '🟠',
+  neutral: '🟡',
+  good: '🟢',
+  excellent: '🌟',
+  muted: '⚪',
+};
+
+/**
+ * Insight breve calculado al vuelo: una línea por idea, cada una con un emoji
+ * que orienta la lectura (nivel, brecha principal y primera acción).
+ */
+function insight(input: CorreoInformeInput): string[] {
   const evaluacion = evaluarSecciones(input.visita.secciones);
-  const frases: string[] = [];
+  const lineas: string[] = [];
 
   if (evaluacion.puntajeGlobal !== null) {
-    frases.push(
-      `El diagnóstico ubica a su negocio en un nivel ${evaluacion.clasificacionGlobal.etiqueta.toLowerCase()} de eficiencia energética (${formatNumero(evaluacion.puntajeGlobal)}/5).`,
+    const clasificacion = evaluacion.clasificacionGlobal;
+    lineas.push(
+      `${EMOJI_TONO[clasificacion.tono]} Nivel actual: ${clasificacion.etiqueta.toLowerCase()} (${formatNumero(evaluacion.puntajeGlobal)}/5 en eficiencia energética).`,
     );
     const evaluadas = evaluacion.secciones.filter((s) => s.aplica);
     const masBaja = [...evaluadas].sort((a, b) => a.puntaje - b.puntaje)[0];
     if (masBaja && evaluadas.length > 1 && masBaja.puntaje < 4) {
-      frases.push(`La mayor oportunidad de mejora está en «${masBaja.nombre}».`);
+      lineas.push(
+        `${SECCION_EMOJIS[masBaja.key]} Mayor oportunidad de mejora: ${masBaja.nombre}.`,
+      );
     }
   }
 
@@ -41,15 +58,16 @@ function insight(input: CorreoInformeInput): string {
   const primera = recomendacionesSeleccionadas(input)[0]?.reco;
   if (primera) {
     const ahorro = primera.ahorro_estimado.trim();
-    frases.push(
-      `Como primer paso le sugerimos: «${primera.titulo}»${ahorro ? `, con un ahorro estimado de ${ahorro}` : ''}.`,
-    );
+    lineas.push(`Primer paso sugerido: ${primera.titulo}.`);
+    if (ahorro) lineas.push(`Ahorro estimado: ${ahorro}.`);
   }
 
-  if (frases.length === 0) {
-    frases.push('En el informe encontrará el detalle del diagnóstico y las oportunidades de ahorro identificadas.');
+  if (lineas.length === 0) {
+    lineas.push(
+      'En el informe encontrará el detalle del diagnóstico y las oportunidades de ahorro identificadas.',
+    );
   }
-  return frases.join(' ');
+  return lineas;
 }
 
 export function construirCorreoInforme(input: CorreoInformeInput): CorreoInforme {
@@ -59,19 +77,20 @@ export function construirCorreoInforme(input: CorreoInformeInput): CorreoInforme
   const saludo = nombre ? `Estimada ${nombre}:` : `Estimado equipo de ${empresa.nombre}:`;
   const fecha = formatFecha(visita.fecha);
 
-  const asunto = `Informe de eficiencia energética — ${empresa.nombre} (${fecha})`;
+  const asunto = `⚡ Informe de eficiencia energética — ${empresa.nombre} (${fecha})`;
 
   const lineas = [
     saludo,
     '',
     `Junto con saludar, le comparto el informe del diagnóstico energético realizado el ${fecha}.`,
     '',
-    insight(input),
+    '📊 Resumen en breve',
+    ...insight(input),
     '',
-    'Adjunto el informe completo en PDF, con los hallazgos y recomendaciones priorizadas.',
+    '📎 Adjunto el informe completo en PDF, con los hallazgos y recomendaciones priorizadas.',
   ];
   if (visita.proxima_visita) {
-    lineas.push(`Quedamos agendados para la próxima visita el ${formatFecha(visita.proxima_visita)}.`);
+    lineas.push(`📅 Próxima visita: ${formatFecha(visita.proxima_visita)}.`);
   }
   lineas.push('', 'Quedo a su disposición para cualquier consulta.', '', 'Saludos cordiales,', visita.asesor);
 
