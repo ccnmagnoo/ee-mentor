@@ -174,8 +174,11 @@ const oportunidadesFv = evaluacionFv
         <a href={`/api/empresas/${empresa.id}/visitas/${visita.id}/html`} target="_blank" rel="noopener" class="btn-secondary w-full justify-start">
           <Icon name="external" size={16} /> HTML imprimible
         </a>
-        <a href={`/empresas/${empresa.id}/visitas/${visita.id}/informe#imprimir`} class="btn-secondary w-full justify-start">
-          <Icon name="print" size={16} /> Imprimir / PDF
+        <a href={`/api/empresas/${empresa.id}/visitas/${visita.id}/pdf`} class="btn-secondary w-full justify-start">
+          <Icon name="download" size={16} /> Descargar PDF
+        </a>
+        <a href={`/empresas/${empresa.id}/visitas/${visita.id}/informe`} class="btn-secondary w-full justify-start">
+          <Icon name="mail" size={16} /> Enviar por correo
         </a>
       </div>
       {!informeDisponible && (

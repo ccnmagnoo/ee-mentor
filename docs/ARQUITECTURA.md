@@ -96,3 +96,5 @@ No es necesario tocar páginas, endpoints ni componentes.
 - **Markdown con frontmatter**: el informe es portable, versionable y editable sin la aplicación.
 - **Sin framework cliente**: el JavaScript compartido (~230 líneas) cubre formularios dinámicos, filtros y confirmaciones, reduciendo el peso y la complejidad.
 - **Zod con `preprocess`**: tolera formularios HTML (strings vacíos, checkboxes ausentes) y valida tanto entradas como archivos en disco.
+- **PDF con el Edge del sistema**: `src/lib/pdf.ts` usa `playwright-core` con `channel: "msedge"` para imprimir el HTML independiente (`reportStandaloneHtml`) sin descargar Chromium. El navegador se lanza una vez y se reutiliza.
+- **Correo vía `mailto:`**: `src/lib/correo-informe.ts` arma asunto y mensaje (insight calculado al vuelo con `evaluarSecciones` y la misma priorización de `recomendacionesSeleccionadas` del informe). `mailto:` no admite adjuntos, así que el botón descarga el PDF y el asesor lo adjunta a mano.

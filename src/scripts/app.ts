@@ -499,6 +499,46 @@ document.addEventListener('change', (event) => {
   if ((event.target as HTMLElement).matches('select[data-score]')) updateScoreOutputs();
 });
 
+/* --------------------------- Enviar informe por correo --------------------------- */
+
+async function enviarInformePorCorreo(button: HTMLButtonElement): Promise<void> {
+  const { pdf, mailto, archivo } = button.dataset;
+  if (!pdf || !mailto) return;
+  const aviso = document.querySelector<HTMLElement>('[data-correo-aviso]');
+  aviso?.classList.add('hidden');
+
+  const original = button.innerHTML;
+  button.disabled = true;
+  button.innerHTML =
+    '<span class="inline-block h-3.5 w-3.5 animate-spin rounded-full border-2 border-white/40 border-t-white"></span> Generando PDF…';
+
+  try {
+    const response = await fetch(pdf);
+    if (!response.ok) {
+      const data = await response.json().catch(() => null);
+      throw new Error(data?.message ?? `Error ${response.status} al generar el PDF`);
+    }
+    const url = URL.createObjectURL(await response.blob());
+    const enlace = document.createElement('a');
+    enlace.href = url;
+    enlace.download = archivo ?? 'informe.pdf';
+    document.body.appendChild(enlace);
+    enlace.click();
+    enlace.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 60_000);
+  } catch (error) {
+    if (aviso) {
+      aviso.textContent = `No se pudo descargar el PDF: ${error instanceof Error ? error.message : String(error)}. Se abrirá el correo igualmente; adjunta el PDF usando “Imprimir”.`;
+      aviso.classList.remove('hidden');
+    }
+  } finally {
+    button.disabled = false;
+    button.innerHTML = original;
+  }
+
+  window.location.href = mailto;
+}
+
 /* --------------------------------- Varios ---------------------------------- */
 
 document.addEventListener('click', (event) => {
@@ -506,6 +546,11 @@ document.addEventListener('click', (event) => {
   if (target.closest('[data-print]')) {
     event.preventDefault();
     window.print();
+  }
+  const correoInforme = target.closest<HTMLButtonElement>('[data-correo-informe]');
+  if (correoInforme) {
+    event.preventDefault();
+    void enviarInformePorCorreo(correoInforme);
   }
   const confirmAction = target.closest<HTMLElement>('[data-confirm]');
   if (confirmAction && !window.confirm(confirmAction.dataset.confirm ?? '¿Confirmar acción?')) {

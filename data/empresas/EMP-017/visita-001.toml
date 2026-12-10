@@ -1,5 +1,5 @@
 fecha = "2026-11-20"
-asesor = "Consultor Energético"
+asesor = "Carlos Campos"
 grado_consumo = "moderado"
 descripcion_perfil = "La empresa presta servicios de alimentación para establecimientos educacionales de la isla. Cada colegio dispone de una cocina propia y es responsable de asumir los costos asociados al consumo energético de sus instalaciones. Para el control de la energía eléctrica, se cuenta con una planilla de seguimiento de consumos y un responsable designado en cada cocina, encargado de registrar y monitorear la información.\r\nEn relación con el consumo de gas, actualmente no existe un sistema formal de medición o monitoreo, por lo que los datos son reportados directamente por el personal de cocina de cada establecimiento. Tres de los recintos (Baeza, Eugenio y Aldea) cuentan con equipos de aire acondicionado. Adicionalmente, la empresa dispone de ventiladores industriales para apoyar la ventilación de cocinas y comedores.\r\nEl agua caliente utilizada para el lavado de utensilios es suministrada mediante calefones instalados y mantenidos por la propia empresa. Asimismo, la organización cuenta con instalaciones propias independientes destinadas a bodega y logística, donde se almacenan insumos alimenticios y operan equipos de refrigeración y congelación, incluyendo congeladores de uso industrial. Desde estas instalaciones se realiza además la distribución de los insumos hacia los distintos establecimientos educacionales atendidos.\r\nEn la bodega general trabajan aproximadamente 15 personas. La empresa no cuenta con sistemas de generación de energías renovables. No obstante, dispone de un programa de operación y mantenimiento preventivo para los equipos de refrigeración, congelación y demás equipos utilizados en sus procesos, con el fin de asegurar su correcto funcionamiento, prolongar su vida útil y favorecer un uso eficiente de la energía."
 usos_finales = [ "refrigeracion", "climatizacion", "coccion", "acs", "equipos_productivos" ]
@@ -12,7 +12,7 @@ schema_version = 1
 id = "VIS-001"
 empresa_id = "EMP-017"
 created_at = "2026-11-20T17:58:57.514Z"
-updated_at = "2026-12-09T16:19:25.590Z"
+updated_at = "2026-12-10T03:34:55.628Z"
 
 [[energeticos]]
 tipo = "electricidad"

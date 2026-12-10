@@ -6,14 +6,14 @@ empresa: Tekarera
 rut: ""
 visita_id: VIS-001
 fecha_visita: 2026-11-20
-asesor: Consultor Energético
+asesor: Carlos Campos
 comuna: Hanga Roa
 region: Valparaíso
 rubro: Pequeña fábrica de alimentos
 version: 1
 estado: final
 origen: manual
-generado: 2026-12-09T16:19:25.634Z
+generado: 2026-12-10T03:34:55.668Z
 puntaje_global: 3
 clasificacion: Aceptable
 hallazgos: 4
@@ -37,7 +37,7 @@ ernc:
 
 ## Tekarera
 
-**Visita:** VIS-001 · **Fecha:** 20 de noviembre de 2026 · **Asesor:** Consultor Energético
+**Visita:** VIS-001 · **Fecha:** 20 de noviembre de 2026 · **Asesor:** Carlos Campos
 
 Rubro: Pequeña fábrica de alimentos · Comuna: Hanga Roa · Región: Valparaíso · Trabajadores: 54
 
@@ -431,10 +431,10 @@ El puntaje global se calcula como el promedio simple de las 6 dimensiones evalua
 ### Antecedentes de la visita
 
 - **Fecha:** 20 de noviembre de 2026
-- **Asesor:** Consultor Energético
+- **Asesor:** Carlos Campos
 - **Grado de consumo:** Moderado
 - **Clasificación global:** Aceptable
-- **Generado:** 09-12-2026, 1:19:25 p. m.
+- **Generado:** 10-12-2026, 12:34:55 a. m.
 
 ---
 

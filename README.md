@@ -16,7 +16,7 @@ Todo el contenido vive en archivos locales (TOML + Markdown), sin base de datos 
 - **Dashboard** con cartera, actividad mensual, rubros y hallazgos/recomendaciones más frecuentes.
 - **Búsqueda** de empresas por nombre, RUT, rubro o comuna y filtros en catálogos.
 - **Reutilización**: una nueva visita precarga la configuración de la última visita de la empresa.
-- **Exportación**: Markdown descargable, HTML imprimible independiente y PDF vía impresión del navegador.
+- **Exportación**: Markdown descargable, HTML imprimible independiente, PDF generado en el servidor y botón **Enviar por correo**.
 
 ## Stack
 
@@ -221,7 +221,8 @@ Guía completa (configuración, ejemplos, revisión y solución de problemas): [
 
 - **Markdown**: `/api/empresas/<id>/visitas/<visitaId>/markdown`
 - **HTML independiente**: `/api/empresas/<id>/visitas/<visitaId>/html`
-- **PDF**: desde la vista del informe, botón **Imprimir / PDF** → “Guardar como PDF” del navegador. El HTML imprimible incluye reglas `@media print`.
+- **PDF**: `/api/empresas/<id>/visitas/<visitaId>/pdf`. Se genera con el **Microsoft Edge** instalado en el sistema (`playwright-core`, sin descargar navegadores). Si Edge no está disponible, usa **Imprimir** → “Guardar como PDF”.
+- **Enviar por correo**: en la vista del informe, descarga el PDF y abre un `mailto:` dirigido al correo de la empresa, con asunto y un mensaje personalizado (saludo al contacto, clasificación, brecha principal y primera acción recomendada). `mailto:` no admite adjuntos: arrastra el PDF descargado al correo.
 
 ## Preparado para SQLite
 

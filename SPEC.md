@@ -85,7 +85,8 @@ Un mentor/consultor energético visita pequeñas empresas (cafeterías, restaura
 - RF-4.2 Contenido: perfil energético, evaluación por sección, análisis de energías renovables (§RF-6), hallazgos agrupados por categoría, recomendaciones ordenadas por costo, plan de acción, recursos activos y anexos.
 - RF-4.3 Se guarda en `informes/visita-NNN.md` y como copia en `informe.md` (última generada).
 - RF-4.4 Se puede regenerar a mano desde la vista del informe (`POST …/regenerar`). **Regenerar sobrescribe** el Markdown: las ediciones manuales al archivo se pierden.
-- RF-4.5 Exportación: Markdown descargable, HTML independiente imprimible (con `@media print`) y PDF mediante la impresión del navegador.
+- RF-4.5 Exportación: Markdown descargable, HTML independiente imprimible (con `@media print`) PDF generado en el servidor (Microsoft Edge vía `playwright-core`) o mediante la impresión del navegador.
+- RF-4.6 Envío por correo: desde el informe, descarga el PDF y abre un `mailto:` a `empresa.correo` con asunto y mensaje personalizado (insight breve calculado al vuelo, sin persistir). El adjunto se agrega a mano porque `mailto:` no admite archivos.
 - RF-4.6 Los iconos de categoría o sección se muestran como emoji **junto** a la etiqueta escrita, nunca solos.
 
 ### RF-5 Catálogos

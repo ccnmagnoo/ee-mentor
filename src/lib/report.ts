@@ -43,7 +43,7 @@ export interface ReportInput {
   recursos: Recurso[];
 }
 
-interface RecoSeleccionada {
+export interface RecoSeleccionada {
   reco: Recomendacion;
   prioridad: keyof typeof PRIORIDADES;
   observacion: string;
@@ -160,7 +160,7 @@ function plazoNormalizado(reco: Recomendacion): string {
   return ORDEN_PLAZO[3];
 }
 
-function recomendacionesSeleccionadas(input: ReportInput): RecoSeleccionada[] {
+export function recomendacionesSeleccionadas(input: Pick<ReportInput, 'visita' | 'hallazgos' | 'recomendaciones'>): RecoSeleccionada[] {
   const seleccionadas: RecoSeleccionada[] = [];
   const vistos = new Set<string>();
 

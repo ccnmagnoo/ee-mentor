@@ -2,7 +2,8 @@
 import Layout from '@/layouts/Layout.astro';
 import Icon from '@/components/ui/Icon.astro';
 import PageHeader from '@/components/ui/PageHeader.astro';
-import { empresas, informes, visitas } from '@/lib/repositories';
+import { catalogos, empresas, informes, visitas } from '@/lib/repositories';
+import { construirCorreoInforme } from '@/lib/correo-informe';
 import { construirInforme } from '@/lib/services/report-service';
 import { renderMarkdown, parseFrontmatter } from '@/lib/markdown';
 import { formatFecha } from '@/lib/config';
@@ -23,6 +24,16 @@ if (!markdown) return Astro.redirect(`/empresas/${id}/visitas/${visitaId}`);
 const meta = parseFrontmatter(markdown);
 const html = renderMarkdown(markdown);
 const base = `/api/empresas/${empresa.id}/visitas/${visita.id}`;
+const [catalogoHallazgos, catalogoRecos] = await Promise.all([
+  catalogos.listHallazgos(true),
+  catalogos.listRecomendaciones(true),
+]);
+const correo = construirCorreoInforme({
+  empresa,
+  visita,
+  hallazgos: new Map(catalogoHallazgos.map((item) => [item.id, item])),
+  recomendaciones: new Map(catalogoRecos.map((item) => [item.id, item])),
+});
 ---
 
 <Layout title={`Informe · ${empresa.nombre}`} wide>
@@ -41,9 +52,28 @@ const base = `/api/empresas/${empresa.id}/visitas/${visita.id}`;
       <Fragment slot="actions">
         <a href={`${base}/markdown`} class="btn-secondary"><Icon name="download" size={16} /> Markdown</a>
         <a href={`${base}/html`} target="_blank" rel="noopener" class="btn-secondary"><Icon name="external" size={16} /> HTML</a>
-        <button type="button" class="btn-primary" data-print><Icon name="print" size={16} /> Imprimir / PDF</button>
+        <a href={`${base}/pdf`} class="btn-secondary"><Icon name="download" size={16} /> PDF</a>
+        <button type="button" class="btn-secondary" data-print><Icon name="print" size={16} /> Imprimir</button>
+        <button
+          type="button"
+          class="btn-primary"
+          data-correo-informe
+          data-pdf={`${base}/pdf`}
+          data-archivo={`informe-${empresa.id}-${visita.id}.pdf`}
+          data-mailto={correo.mailto}
+        >
+          <Icon name="mail" size={16} /> Enviar por correo
+        </button>
       </Fragment>
     </PageHeader>
+
+    <p data-correo-aviso class="mb-3 hidden rounded-lg border border-rose-200 bg-rose-50 px-3 py-2 text-xs text-rose-700"></p>
+    {!correo.para && (
+      <p class="mb-3 rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-xs text-amber-800">
+        La empresa no tiene correo registrado: el mensaje se abrirá sin destinatario.
+        <a href={`/empresas/${empresa.id}/editar`} class="font-semibold underline">Editar empresa</a>
+      </p>
+    )}
 
     <div class="mb-4 flex flex-wrap items-center justify-between gap-3 rounded-xl border border-slate-200 bg-white px-4 py-3 shadow-sm">
       <div class="flex flex-wrap items-center gap-2 text-xs text-slate-500">
@@ -67,6 +97,6 @@ const base = `/api/empresas/${empresa.id}/visitas/${visita.id}`;
   </article>
 
   <p class="no-print mt-6 text-center text-xs text-slate-400">
-    Para exportar a PDF, usa “Imprimir” y selecciona “Guardar como PDF”. El HTML imprimible también está disponible como archivo independiente.
+    “Enviar por correo” descarga el PDF y abre tu cliente de correo con el mensaje listo: arrastra el PDF descargado al correo antes de enviarlo.
   </p>
 </Layout>
