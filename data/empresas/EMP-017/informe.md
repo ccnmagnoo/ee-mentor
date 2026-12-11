@@ -13,7 +13,7 @@ rubro: Pequeña fábrica de alimentos
 version: 1
 estado: final
 origen: manual
-generado: 2026-12-10T03:34:55.668Z
+generado: 2026-12-11T14:38:03.465Z
 puntaje_global: 3
 clasificacion: Aceptable
 hallazgos: 4
@@ -352,7 +352,7 @@ El siguiente plan ordena las medidas según horizonte de implementación. Se sug
 
 - Durante la entrevista, la empresa manifestó su interés y disposición para avanzar en el fortalecimiento de su gestión energética, reconociendo la importancia que tiene la energía en sus procesos productivos y en la operación diaria de sus servicios. En este sentido, expresó su compromiso de promover e implementar acciones de mejora continua en coordinación con el Sello Tapa'o Ritomata, participando activamente en las instancias de acompañamiento, capacitación y asesoría que se dispongan.
 
-**Próxima visita sugerida:** 24 de enero de 2027
+**Próxima visita sugerida:** 01 de julio de 2027
 
 ## 5. Información complementaria
 
@@ -434,7 +434,7 @@ El puntaje global se calcula como el promedio simple de las 6 dimensiones evalua
 - **Asesor:** Carlos Campos
 - **Grado de consumo:** Moderado
 - **Clasificación global:** Aceptable
-- **Generado:** 10-12-2026, 12:34:55 a. m.
+- **Generado:** 11-12-2026, 11:38:03 a. m.
 
 ---
 

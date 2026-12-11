@@ -11,7 +11,9 @@ comuna: Hanga Roa
 region: Valparaíso
 rubro: Taller
 version: 1
-generado: 2026-12-02T18:36:34.641Z
+estado: final
+origen: manual
+generado: 2026-12-11T14:38:03.280Z
 puntaje_global: 2.6
 clasificacion: Aceptable
 hallazgos: 11
@@ -115,7 +117,7 @@ Se identificaron 11 hallazgos. La distribución por impacto es: crítico: 0, alt
 
 La iluminación permanece encendida de forma homogénea durante toda la jornada, incluso en sectores sin ocupación como bodegas, baños, vitrinas o áreas de preparación cerradas. No se observan sensores, temporizadores ni circuitos independientes.
 
-**Justificación técnica:** La iluminación es una carga base relevante en comercios pequeños. Zonificar y automatizar el encendido reduce horas de operación innecesarias sin afectar la atención al público.
+**Justificación técnica:** La iluminación está en estado adecuado, pero no está zonificada ni normalizada para las áreas de producción de alimentos.
 
 **Recomendación asociada:** REC-ILUM-02
 
@@ -125,7 +127,7 @@ La iluminación permanece encendida de forma homogénea durante toda la jornada,
 
 Las luces de habitaciones, baños, pasillos y cabañas quedan encendidas cuando los recintos están desocupados, sin llave de tarjeta, sensores de presencia ni apagado centralizado.
 
-**Justificación técnica:** La iluminación de habitaciones desocupadas es un consumo evitable que se repite todos los días del año. Llaves de tarjeta, sensores y luminarias LED reducen las horas de encendido sin afectar la experiencia del huésped.
+**Justificación técnica:** No aplica a cabañas; el local no tiene control de iluminación por ocupación en las áreas de trabajo y almacenamiento.
 
 **Recomendación asociada:** REC-ILUM-06-GEN
 
@@ -137,7 +139,7 @@ Las luces de habitaciones, baños, pasillos y cabañas quedan encendidas cuando 
 
 Se observa escarcha o hielo acumulado en evaporadores, paredes o puertas de congeladores. El ciclo de descongelación no se realiza de forma programada o no se registra.
 
-**Justificación técnica:** La escarcha actúa como aislante térmico y reduce la transferencia de frío, obligando al equipo a operar más tiempo. Puede además obstruir la circulación de aire.
+**Justificación técnica:** Los 2 congeladores (297 y 150 litros) presentan problemas de cierre según la usuaria; una puerta que no cierra bien facilita el ingreso de humedad y la acumulación de escarcha.
 
 **Recomendación asociada:** REC-CONG-01
 
@@ -147,7 +149,7 @@ Se observa escarcha o hielo acumulado en evaporadores, paredes o puertas de cong
 
 Las puertas de congeladores y cámaras se abren con frecuencia durante la jornada, o permanecen abiertas mientras se retiran productos. No se utilizan cortinas de tiras ni se ha definido un protocolo de acceso.
 
-**Justificación técnica:** Cada apertura introduce aire caliente y húmedo que incrementa la carga térmica y la formación de escarcha. La gestión operacional es una medida de bajo costo y rápida implementación.
+**Justificación técnica:** Los congeladores se abren con frecuencia durante la preparación de pedidos y eventos, sin una organización interna que permita ubicar rápido los productos.
 
 **Recomendación asociada:** REC-CONG-02
 
@@ -157,7 +159,7 @@ Las puertas de congeladores y cámaras se abren con frecuencia durante la jornad
 
 La operación de equipos de congelación se basa en la experiencia del personal, sin registros formales de temperatura, setpoints, ciclos de descongelación ni mantenciones. No se identifican termómetros calibrados en todos los equipos.
 
-**Justificación técnica:** La falta de registros impide detectar desviaciones de consumo y temperatura, y dificulta demostrar la inocuidad de los alimentos. Un registro simple permite ambas cosas.
+**Justificación técnica:** Se revisan las temperaturas a diario para detectar cortes y bajas de voltaje nocturnas, pero no se deja registro escrito de los valores ni de los incidentes.
 
 **Recomendación asociada:** REC-CONG-03
 
@@ -167,7 +169,7 @@ La operación de equipos de congelación se basa en la experiencia del personal,
 
 Se observan condensadores, serpentines y rejillas de ventilación con polvo, grasa o pelusa, especialmente en equipos ubicados en cocinas o zonas de preparación. No se evidencia una pauta periódica de limpieza.
 
-**Justificación técnica:** La suciedad reduce la transferencia de calor y obliga al compresor a trabajar más tiempo para alcanzar la temperatura de consigna, aumentando el consumo eléctrico y el desgaste del equipo.
+**Justificación técnica:** Uno de los visicoolers es de segunda mano y está en estado regular; no hay registro de limpieza de los condensadores de los equipos de frío.
 
 **Recomendación asociada:** REC-REFR-02
 
@@ -179,7 +181,7 @@ Se observan condensadores, serpentines y rejillas de ventilación con polvo, gra
 
 No existe un responsable designado, una línea base de consumo, indicadores clave ni un procedimiento de revisión periódica. Las acciones energéticas son reactivas y no se documentan.
 
-**Justificación técnica:** Sin gestión sistemática las mejoras no se sostienen y las desviaciones se detectan tarde. Es la brecha transversal más frecuente en las MiPyMEs diagnosticadas.
+**Justificación técnica:** La gestión de la energía se limita a la revisión diaria de los equipos de frío; no existen metas, indicadores ni procedimientos definidos.
 
 **Recomendación asociada:** REC-GEST-01
 
@@ -199,7 +201,7 @@ Se dispone solo de la facturación mensual o de remarcadores sin registro sistem
 
 El personal no ha recibido orientación sobre el uso eficiente de equipos, apagado de luces, manejo de puertas de frío o control de temperaturas. Las prácticas dependen de cada turno.
 
-**Justificación técnica:** Muchas medidas de bajo costo dependen del comportamiento. La capacitación y los procedimientos escritos aseguran consistencia y sostenibilidad de los ahorros.
+**Justificación técnica:** La usuaria tiene conocimientos de gastronomía y buen manejo de los quemadores, pero no hay pautas escritas de buenas prácticas energéticas para quienes apoyan en la producción.
 
 **Recomendación asociada:** REC-GEST-03
 
@@ -219,7 +221,7 @@ No existe un plan de mantenimiento preventivo para equipos de frío, climatizaci
 
 El establecimiento mantiene encendidos todos los sectores, equipos y servicios durante la temporada baja, sin ajustar la operación a la ocupación real ni a la demanda de cada periodo.
 
-**Justificación técnica:** La ocupación turística varia fuertemente durante el año. Ajustar sectores, temperaturas, horarios y equipos a la temporada baja evita consumos fijos innecesarios.
+**Justificación técnica:** La producción varía según los pedidos, eventos y coffee breaks, pero los equipos de frío operan igual todo el año, sin ajustarse a la demanda.
 
 **Recomendación asociada:** REC-GEST-06-GEN
 
@@ -237,6 +239,8 @@ Ajustar las temperaturas de consigna a los requisitos sanitarios y de conservaci
 
 **Beneficio esperado:** Evita el frío excesivo innecesario, mejora el control de inocuidad y facilita la detección temprana de fallas.
 
+**Observación del consultor:** Ajustar el refrigerador y los visicoolers a unos 3–5 °C y los congeladores a unos -18 °C, verificando con termómetro.
+
 #### ❄️ REC-CONG-01 · Descongelación y control de escarcha
 
 **Prioridad:** Alta · **Inversión:** Bajo costo · **Complejidad:** Baja · **Ahorro estimado:** 5-15% del consumo de congelación · **Plazo:** Inmediato (0-30 días)
@@ -244,6 +248,8 @@ Ajustar las temperaturas de consigna a los requisitos sanitarios y de conservaci
 Establecer un calendario de descongelación según las instrucciones del fabricante, verificar el funcionamiento de resistencias y desagües, y registrar la actividad.
 
 **Beneficio esperado:** Restablece la transferencia de frío, reduce el tiempo de operación del compresor y mejora la conservación de los productos.
+
+**Observación del consultor:** Descongelar los congeladores cuando la escarcha supere unos 5 mm y revisar o reemplazar los burletes de las puertas que hoy presentan problemas de cierre.
 
 **Atiende hallazgos:** CONG-01
 
@@ -255,6 +261,8 @@ Programar la producción de hielo según la ocupación y el horario de servicio,
 
 **Beneficio esperado:** Reduce el consumo de las cargas continuas de bar y restaurante, mantiene la disponibilidad de hielo y bebidas y prolonga la vida útil de los equipos.
 
+**Observación del consultor:** Evitar usar los visicoolers de exhibición para guardar ingredientes de largo plazo; dejar en ellos solo los productos terminados de mayor rotación.
+
 #### 🏭 REC-PROD-01 · Gestión de standby y apagado programado
 
 **Prioridad:** Alta · **Inversión:** Bajo costo · **Complejidad:** Baja · **Ahorro estimado:** 3-8% del consumo eléctrico · **Plazo:** Inmediato (0-30 días)
@@ -263,6 +271,8 @@ Identificar equipos con consumo permanente, incorporar temporizadores o regletas
 
 **Beneficio esperado:** Elimina consumos evitables fuera del horario de operación sin afectar la disponibilidad de los equipos.
 
+**Observación del consultor:** Desenchufar la selladora al vacío y el horno eléctrico cuando no se usen, ya que funcionan solo a pedido.
+
 #### 🎯 REC-GEST-01 · Implementar un sistema simple de gestión energética
 
 **Prioridad:** Alta · **Inversión:** Bajo costo · **Complejidad:** Media · **Ahorro estimado:** 5-15% del consumo total · **Plazo:** Mediano plazo (3-6 meses)
@@ -270,6 +280,8 @@ Identificar equipos con consumo permanente, incorporar temporizadores o regletas
 Designar un responsable, establecer una línea base de consumo, definir indicadores simples (kWh/mes, costo por venta o por m²) y realizar revisiones mensuales con metas de mejora.
 
 **Beneficio esperado:** Sostiene los ahorros en el tiempo, permite detectar desviaciones y prepara a la empresa para programas como el Sello de Eficiencia Energética.
+
+**Observación del consultor:** Definir una meta sencilla, como mantener o bajar el gasto eléctrico de unos $100.000/mes, y revisar mensualmente consumos, temperaturas y mantenciones.
 
 **Atiende hallazgos:** GEST-01
 
@@ -281,6 +293,8 @@ Incorporar la limpieza de condensadores, serpentines y rejillas en un plan trime
 
 **Beneficio esperado:** Mejora la transferencia de calor, reduce el tiempo de operación del compresor y disminuye el riesgo de fallas.
 
+**Observación del consultor:** Limpiar cada tres meses los condensadores de los visicoolers, el refrigerador y los congeladores, con especial atención al visicooler de segunda mano.
+
 **Atiende hallazgos:** REFR-02
 
 #### 🌡️ REC-CLIM-02 · Mantención periódica de equipos de climatización
@@ -291,6 +305,8 @@ Programar limpieza de filtros y serpentines al menos una vez al año, verificar 
 
 **Beneficio esperado:** Mantiene la eficiencia del equipo, mejora la calidad del aire interior y reduce el riesgo de fallas costosas.
 
+**Observación del consultor:** Limpiar periódicamente el ventilador y mantener despejadas las aberturas con mosquitero, que hoy cumplen la ventilación del local.
+
 #### 🎯 REC-GEST-02 · Medición y monitoreo de consumos
 
 **Prioridad:** Alta · **Inversión:** Bajo costo · **Complejidad:** Media · **Ahorro estimado:** 5-10% del consumo total · **Plazo:** Corto plazo (1-3 meses)
@@ -298,6 +314,8 @@ Programar limpieza de filtros y serpentines al menos una vez al año, verificar 
 Registrar mensualmente la facturación y, si es posible, instalar remarcadores o medidores por área. Mantener una planilla con consumos, costos, producción y observaciones.
 
 **Beneficio esperado:** Permite verificar el impacto de las medidas, comparar períodos y priorizar nuevas acciones con información confiable.
+
+**Observación del consultor:** Solicitar a la administración del centro comercial la lectura mensual del remarcador del local y registrarla junto al consumo de GLP (unos 15 kg/mes).
 
 **Atiende hallazgos:** GEST-02
 
@@ -309,6 +327,8 @@ Levantar un inventario de equipos, definir un calendario de mantención, asignar
 
 **Beneficio esperado:** Mantiene la eficiencia de los equipos, evita fallas en temporada alta y prolonga la vida útil de las inversiones.
 
+**Observación del consultor:** Formalizar en un calendario las mantenciones de congeladores, visicoolers y refrigerador (burletes, condensadores y descongelado), pasando de lo correctivo a lo preventivo.
+
 **Atiende hallazgos:** GEST-05-GEN
 
 #### 📋 REC-GEST-04 · Protocolo de cierre y control de horarios
@@ -319,6 +339,8 @@ Crear una lista de verificación de cierre que incluya luces, climatización, eq
 
 **Beneficio esperado:** Reduce el consumo fuera de horario, evita riesgos operacionales y genera hábitos sostenibles.
 
+**Observación del consultor:** Establecer una rutina de cierre que verifique el cierre de puertas de frío y el apagado de horno, selladora e iluminación.
+
 #### 📋 REC-GEST-06-GEN · Protocolo de operación por temporada y nivel de ocupación
 
 **Prioridad:** Alta · **Inversión:** Bajo costo · **Complejidad:** Media · **Ahorro estimado:** 5-15% del consumo total · **Plazo:** Corto plazo (1-3 meses)
@@ -326,6 +348,8 @@ Crear una lista de verificación de cierre que incluya luces, climatización, eq
 Definir modos de operación para temporada alta, media y baja, establecer qué sectores y equipos se apagan o reducen, asignar responsables, usar listas de verificación y revisar mensualmente el cumplimiento y los consumos.
 
 **Beneficio esperado:** Evita consumos fijos innecesarios en temporada baja, mejora el control operacional y facilita la gestión energética del establecimiento.
+
+**Observación del consultor:** En temporada baja o sin eventos, concentrar los productos en menos equipos y evaluar apagar temporalmente un visicooler o el congelador más pequeño.
 
 **Atiende hallazgos:** GEST-06-GEN
 
@@ -335,6 +359,8 @@ Definir modos de operación para temporada alta, media y baja, establecer qué s
 
 Capacitación sistemática a personal de atención para minimizar aperturas innecesarias o prolongadas de equipos de refrigeración. Evitar sobrecarga de productos que obstruyan la circulación de aire frío. Mantener una adecuada organización de los productos (rotación FIFO) para mejorar la distribución de la carga de frío. Realizar mantenciones periódicas (limpieza de serpentines, revisión de termostatos).
 
+**Observación del consultor:** Complementar con buenas prácticas en cocina: precalentar el horno solo lo necesario, hornear en tandas completas y ajustar la llama de los anafes al tamaño de la olla.
+
 #### 📋 REC-GEST-03 · Capacitación y cultura energética
 
 **Prioridad:** Media · **Inversión:** Bajo costo · **Complejidad:** Baja · **Ahorro estimado:** 3-8% del consumo total · **Plazo:** Corto plazo (1-3 meses)
@@ -342,6 +368,8 @@ Capacitación sistemática a personal de atención para minimizar aperturas inne
 Realizar charlas breves al personal, entregar procedimientos escritos y asignar responsables por turno para el apagado de equipos, manejo de frío y control de temperaturas.
 
 **Beneficio esperado:** Asegura la consistencia de las buenas prácticas y aumenta la adherencia a las medidas de bajo costo.
+
+**Observación del consultor:** Dejar por escrito pautas básicas para quienes apoyan en la producción: cierre de puertas de frío, uso de tapas en la cocción y apagado de equipos al terminar.
 
 **Atiende hallazgos:** GEST-03
 
@@ -353,6 +381,8 @@ Definir horarios y responsables para el retiro de productos, incorporar cortinas
 
 **Beneficio esperado:** Reduce la entrada de aire caliente y la formación de escarcha, con una inversión mínima y participación directa del personal.
 
+**Observación del consultor:** Ordenar los congeladores por tipo de producto (frutas, carnes, pescados) con etiquetas visibles, para reducir el tiempo de apertura al preparar pedidos.
+
 **Atiende hallazgos:** CONG-02
 
 #### ❄️ REC-CONG-03 · Registro y control documentado de la cadena de frío
@@ -363,6 +393,8 @@ Implementar una planilla simple o aplicación para registrar temperaturas, setpo
 
 **Beneficio esperado:** Mejora la inocuidad, detecta desviaciones de consumo y proporciona evidencia para auditorías y programas de calidad.
 
+**Observación del consultor:** Pasar a una planilla simple la revisión diaria de temperaturas que ya se realiza, anotando también cortes y bajas de voltaje, para tener trazabilidad de la cadena de frío.
+
 **Atiende hallazgos:** CONG-03
 
 #### 💡 REC-ILUM-02 · Zonificación y control automático de iluminación
@@ -372,6 +404,8 @@ Implementar una planilla simple o aplicación para registrar temperaturas, setpo
 Separar circuitos por zona funcional e incorporar sensores de presencia en baños, bodegas y áreas de paso, junto con temporizadores para letreros y fachadas.
 
 **Beneficio esperado:** Reduce las horas de operación innecesarias y evita que la iluminación permanezca encendida en sectores desocupados.
+
+**Observación del consultor:** Separar el encendido de las zonas de producción y almacenamiento y evaluar un sensor de presencia en el área de bodega.
 
 **Atiende hallazgos:** ILUM-03
 
@@ -385,6 +419,8 @@ Revisar y optimizar el uso de los equipos de climatización por otros que sean a
 
 **Beneficio esperado:** Mejoramiento de la performance energética de climatización del establecimiento, mediante el uso apropiado con las herramientas adecuadas al requerimiento base del establecimiento.
 
+**Observación del consultor:** Mantener la ventilación natural como estrategia principal; si en el futuro se requiere climatizar, elegir un equipo inverter de alta eficiencia acorde al espacio.
+
 #### 🧊 REC-REFR-05 · Renovación planificada de equipos de frío ineficientes
 
 **Prioridad:** Media · **Inversión:** Alto costo · **Complejidad:** Alta · **Ahorro estimado:** 20-40% del consumo de refrigeración · **Plazo:** Largo plazo (6-12 meses)
@@ -392,6 +428,8 @@ Revisar y optimizar el uso de los equipos de climatización por otros que sean a
 Elaborar un plan de recambio por etapas, priorizando los equipos con mayor antigüedad y horas de operación. Especificar clase energética, refrigerante de bajo GWP y servicio técnico disponible.
 
 **Beneficio esperado:** Reduce el consumo, mejora la confiabilidad y disminuye las emisiones directas e indirectas. Requiere evaluación económica caso a caso.
+
+**Observación del consultor:** Al reemplazar el visicooler simple de segunda mano por el doble previsto, preferir un equipo con etiqueta de eficiencia energética A o superior.
 
 ### Vista por uso final
 
@@ -440,7 +478,7 @@ El siguiente plan ordena las medidas según horizonte de implementación. Se sug
 
 - Se realizara un reporte que se enviará a la usuaria para revisión conjunta, y validar qué elementos se pueden potenciar para alienarse al modelo de negocios.
 
-**Próxima visita sugerida:** 30 de noviembre de 2026
+**Próxima visita sugerida:** 01 de julio de 2027
 
 ## 5. Información complementaria
 
@@ -522,7 +560,7 @@ El puntaje global se calcula como el promedio simple de las 8 dimensiones evalua
 - **Asesor:** Carlos Campos
 - **Grado de consumo:** Ligero
 - **Clasificación global:** Aceptable
-- **Generado:** 02-12-2026, 3:36:34 p. m.
+- **Generado:** 11-12-2026, 11:38:03 a. m.
 
 ---
 

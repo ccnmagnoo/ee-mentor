@@ -11,7 +11,9 @@ comuna: Hanga Roa
 region: Valparaíso
 rubro: Almacén / minimarket
 version: 1
-generado: 2026-11-13T18:01:43.897Z
+estado: final
+origen: manual
+generado: 2026-12-11T14:38:03.361Z
 puntaje_global: 3
 clasificacion: Aceptable
 hallazgos: 11
@@ -226,7 +228,7 @@ Las puertas de congeladores y cámaras se abren con frecuencia durante la jornad
 
 La operación de equipos de congelación se basa en la experiencia del personal, sin registros formales de temperatura, setpoints, ciclos de descongelación ni mantenciones. No se identifican termómetros calibrados en todos los equipos.
 
-**Justificación técnica:** La falta de registros impide detectar desviaciones de consumo y temperatura, y dificulta demostrar la inocuidad de los alimentos. Un registro simple permite ambas cosas.
+**Justificación técnica:** Se hace seguimiento de las temperaturas, pero sin un registro escrito por equipo; con cortes de suministro frecuentes, no queda trazabilidad de la cadena de frío.
 
 **Recomendación asociada:** REC-CONG-03
 
@@ -270,7 +272,7 @@ Los equipos de climatización operan con temperaturas de consigna extremas, sin 
 
 Máquinas, vitrinas, computadores, impresoras y equipos auxiliares permanecen en modo standby o encendidos fuera del horario de operación, sin un protocolo de cierre.
 
-**Justificación técnica:** La suma de consumos en standby puede representar un porcentaje relevante del consumo base. Un protocolo de apagado y temporizadores reduce ese consumo sin inversión significativa.
+**Justificación técnica:** Los equipos de oficina y otros componentes electrónicos permanecen en standby fuera del horario de atención.
 
 **Recomendación asociada:** REC-PROD-01
 
@@ -292,7 +294,7 @@ No existe un responsable designado, una línea base de consumo, indicadores clav
 
 Se dispone solo de la facturación mensual o de remarcadores sin registro sistemático. No se separan consumos por área, proceso o equipo, ni se comparan mes a mes.
 
-**Justificación técnica:** Lo que no se mide no se gestiona. El monitoreo permite verificar el efecto de las medidas y detectar sobreconsumos o fallas de equipos.
+**Justificación técnica:** Se conoce el consumo normalizado (unos 960 kWh/mes y $450.000), pero no se lleva un registro mensual que permita relacionarlo con el funcionamiento de los equipos.
 
 **Recomendación asociada:** REC-GEST-02
 
@@ -332,6 +334,8 @@ Ajustar las temperaturas de consigna a los requisitos sanitarios y de conservaci
 
 **Beneficio esperado:** Evita el frío excesivo innecesario, mejora el control de inocuidad y facilita la detección temprana de fallas.
 
+**Observación del consultor:** Ajustar las consignas según el producto: bebidas a unos 4–7 °C, lácteos a unos 3–5 °C y congelados a unos -18 °C, evitando temperaturas más bajas de lo necesario.
+
 **Atiende hallazgos:** REFR-04
 
 #### ❄️ REC-CONG-01 · Descongelación y control de escarcha
@@ -364,6 +368,8 @@ Definir que vitrinas y mesones refrigerados se usen para exhibición y apoyo de 
 
 **Beneficio esperado:** Reduce el consumo base de refrigeración, mejora la conservación de alimentos y prolonga la vida útil de los equipos de exhibición.
 
+**Observación del consultor:** Diferenciar el uso de los 6 visicoolers según la rotación de productos, evaluando concentrar o apagar alguno en temporada baja.
+
 #### 🎯 REC-GEST-01 · Implementar un sistema simple de gestión energética
 
 **Prioridad:** Alta · **Inversión:** Bajo costo · **Complejidad:** Media · **Ahorro estimado:** 5-15% del consumo total · **Plazo:** Mediano plazo (3-6 meses)
@@ -384,6 +390,8 @@ Incorporar la limpieza de condensadores, serpentines y rejillas en un plan trime
 
 **Beneficio esperado:** Mejora la transferencia de calor, reduce el tiempo de operación del compresor y disminuye el riesgo de fallas.
 
+**Observación del consultor:** Pasar del mantenimiento correctivo a una limpieza trimestral de los condensadores de los 6 visicoolers, que hoy están en estado regular.
+
 #### 🎯 REC-GEST-02 · Medición y monitoreo de consumos
 
 **Prioridad:** Alta · **Inversión:** Bajo costo · **Complejidad:** Media · **Ahorro estimado:** 5-10% del consumo total · **Plazo:** Corto plazo (1-3 meses)
@@ -402,6 +410,8 @@ Registrar mensualmente la facturación y, si es posible, instalar remarcadores o
 
 Capacitación sistemática a personal de atención para minimizar aperturas innecesarias o prolongadas de equipos de refrigeración. Evitar sobrecarga de productos que obstruyan la circulación de aire frío. Mantener una adecuada organización de los productos (rotación FIFO) para mejorar la distribución de la carga de frío. Realizar mantenciones periódicas (limpieza de serpentines, revisión de termostatos).
 
+**Observación del consultor:** Complementar con prácticas como revisar los burletes de las puertas, no sobrecargar las vitrinas y reponer productos en horarios de baja afluencia.
+
 #### 📋 REC-GEST-03 · Capacitación y cultura energética
 
 **Prioridad:** Media · **Inversión:** Bajo costo · **Complejidad:** Baja · **Ahorro estimado:** 3-8% del consumo total · **Plazo:** Corto plazo (1-3 meses)
@@ -409,6 +419,8 @@ Capacitación sistemática a personal de atención para minimizar aperturas inne
 Realizar charlas breves al personal, entregar procedimientos escritos y asignar responsables por turno para el apagado de equipos, manejo de frío y control de temperaturas.
 
 **Beneficio esperado:** Asegura la consistencia de las buenas prácticas y aumenta la adherencia a las medidas de bajo costo.
+
+**Observación del consultor:** Formalizar la cultura ambiental existente con una inducción breve al personal sobre uso de equipos de frío, iluminación y aire acondicionado.
 
 **Atiende hallazgos:** GEST-03
 
@@ -420,6 +432,8 @@ Fijar consignas de 20-22 °C en invierno y 24-26 °C en verano, programar el apa
 
 **Beneficio esperado:** Reduce el consumo sin afectar el confort y evita conflictos térmicos entre equipos y procesos.
 
+**Observación del consultor:** Fijar el aire acondicionado entre 24 y 26 °C y dejar por escrito el horario de uso que hoy se aplica de forma informal, reservándolo para las horas de mayor calor.
+
 **Atiende hallazgos:** CLIM-03
 
 #### 💡 REC-ILUM-03 · Plan de mantención y limpieza de luminarias
@@ -430,6 +444,8 @@ Establecer una pauta semestral de limpieza de luminarias y difusores, revisión 
 
 **Beneficio esperado:** Recupera los niveles de iluminación diseñados, evita sobredimensionar la potencia instalada y prolonga la vida útil de los equipos.
 
+**Observación del consultor:** Definir una limpieza periódica de las luminarias LED para mantener el buen nivel de iluminación actual.
+
 #### ❄️ REC-CONG-02 · Protocolo de apertura y cortinas para congelación
 
 **Prioridad:** Media · **Inversión:** Bajo costo · **Complejidad:** Baja · **Ahorro estimado:** 3-8% del consumo de congelación · **Plazo:** Corto plazo (1-3 meses)
@@ -437,6 +453,8 @@ Establecer una pauta semestral de limpieza de luminarias y difusores, revisión 
 Definir horarios y responsables para el retiro de productos, incorporar cortinas de tiras en cámaras de alta rotación y señalizar la importancia de cerrar puertas.
 
 **Beneficio esperado:** Reduce la entrada de aire caliente y la formación de escarcha, con una inversión mínima y participación directa del personal.
+
+**Observación del consultor:** Ordenar los 4 congeladores vidriados por tipo de producto con señalización visible, para que los clientes encuentren rápido lo que buscan y abran menos tiempo las puertas.
 
 **Atiende hallazgos:** CONG-02
 
@@ -447,6 +465,8 @@ Definir horarios y responsables para el retiro de productos, incorporar cortinas
 Implementar una planilla simple o aplicación para registrar temperaturas, setpoints, descongelaciones y mantenciones. Definir límites de control y acciones correctivas.
 
 **Beneficio esperado:** Mejora la inocuidad, detecta desviaciones de consumo y proporciona evidencia para auditorías y programas de calidad.
+
+**Observación del consultor:** Llevar una planilla diaria de temperaturas por congelador y visicooler, anotando también los cortes de luz y su duración.
 
 **Atiende hallazgos:** CONG-03
 
@@ -533,7 +553,7 @@ El siguiente plan ordena las medidas según horizonte de implementación. Se sug
 
 - Durante la visita técnica realizada mediante videollamada, se acordó elaborar un informe borrador que incluirá los principales hallazgos, oportunidades de mejora y recomendaciones en materia de eficiencia energética identificadas durante la evaluación. Una vez remitido el documento, el cliente realizará una revisión de su contenido con el fin de validar la información levantada, antecedentes operacionales y observaciones asociadas a su instalación. Posteriormente, ambas partes coordinarán la entrega de comentarios y eventuales ajustes para la emisión de la versión final del informe. El cliente manifestó su disposición a analizar las recomendaciones propuestas y evaluar su factibilidad de implementación de acuerdo con las necesidades y recursos disponibles del negocio.
 
-**Próxima visita sugerida:** 14 de diciembre de 2026
+**Próxima visita sugerida:** 01 de julio de 2027
 
 ## 5. Información complementaria
 
@@ -544,7 +564,7 @@ Los siguientes recursos públicos pueden apoyar la implementación de las medida
 - **Sello de Eficiencia Energética (Sello EE).** Programa gratuito para MiPyMEs que reconoce la gestión energética y entrega una hoja de ruta de mejora continua. [https://plataforma.selloee.cl/](https://plataforma.selloee.cl/)
 - **Buscador de instaladores certificados SEC.** Listado oficial de instaladores eléctricos y de gas certificados para regularizaciones, proyectos y modificaciones. [https://www.sec.cl/area-ciudadana/nuevo-buscador-de-instaladores-e-instaladoras/](https://www.sec.cl/area-ciudadana/nuevo-buscador-de-instaladores-e-instaladoras/)
 - **Registro de Consultores Energéticos.** Plataforma para contactar profesionales y empresas que prestan servicios de eficiencia energética y energías renovables. [https://consultores.registroenergetico.cl/](https://consultores.registroenergetico.cl/)
-- **Manual para Equipos de Refrigeración Comercial.** Manual de buenas prácticas de operación y mantenimiento de equipos de refrigeración comercial dirigido para administradores, encargados de locales comerciales, personal de mantención y operadores. Aplicable a equipos tipo Visi coolers, refrigeradores comerciales, congeladores horizontales y verticales, vitrinas refrigeradas. [https://crcamposn.notion.site/Manual-para-equipos-de-refrigeraci-n-416938ab020580039dddf3a96b2ee238?pvs=74](https://crcamposn.notion.site/Manual-para-equipos-de-refrigeraci-n-416938ab020580039dddf3a96b2ee238?pvs=74)
+- **Manual para Equipos de Refrigeración Comercial.** Manual de buenas prácticas de operación y mantenimiento de equipos de refrigeración comercial pequeño y mediano [https://crcamposn.notion.site/Manual-para-equipos-de-refrigeraci-n-416938ab020580039dddf3a96b2ee238?pvs=74](https://crcamposn.notion.site/Manual-para-equipos-de-refrigeraci-n-416938ab020580039dddf3a96b2ee238?pvs=74)
 
 ### Agencia de Sostenibilidad Energética
 
@@ -615,7 +635,7 @@ El puntaje global se calcula como el promedio simple de las 7 dimensiones evalua
 - **Asesor:** Carlos Campos
 - **Grado de consumo:** Moderado
 - **Clasificación global:** Aceptable
-- **Generado:** 13-11-2026, 3:01:43 p. m.
+- **Generado:** 11-12-2026, 11:38:03 a. m.
 
 ---
 

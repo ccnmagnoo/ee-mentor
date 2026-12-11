@@ -4,13 +4,15 @@ grado_consumo = "ligero"
 descripcion_perfil = "El perfil energético de la empresa Revive Gourmet se caracteriza por un consumo energético ligero asociado principalmente a procesos de elaboración y conservación de alimentos, incluyendo servicios de coffee break, alimentos sellados al vacío y preparación de productos para eventos y pedidos especiales. La operación se desarrolla en un centro comercial donde el consumo eléctrico es compartido con otros establecimientos mediante re marcadores, por lo que no dispone de una medición independiente. Sus principales usos energéticos corresponden a la refrigeración y congelación de alimentos, apoyados por dos visicoolers, dos congeladores y un refrigerador, además de equipos de producción como una selladora al vacío y un horno eléctrico de 3 kW. El negocio complementa sus requerimientos térmicos con GLP, utilizado en dos anafres de dos quemadores para las actividades de cocción. En términos de gestión energética, destaca la realización de controles diarios de temperatura para resguardar la calidad e inocuidad de los productos ante eventuales cortes de suministro o variaciones de voltaje; sin embargo, se identifican oportunidades de mejora en la gestión energética formal y en la eficiencia de los equipos de refrigeración y cocción. Las principales oportunidades están asociadas a una mejor administración de los consumos y al fortalecimiento de las prácticas operacionales de eficiencia energética."
 usos_finales = [ "iluminacion", "refrigeracion", "coccion", "equipos_productivos" ]
 acuerdos = [ "Se realizara un reporte que se enviará a la usuaria para revisión conjunta, y validar qué elementos se pueden potenciar para alienarse al modelo de negocios." ]
-proxima_visita = "2026-11-30"
+proxima_visita = "2027-07-01"
 observaciones = "Tiene una buena base de trabajo para implementar un sistema de gestión, se vuelve necesario coordinar en conjunto que acciones son posibles concordar para mejorar la propuesta de valor comercial, usando herramientas como la gestión eficiencia de la energía. El diagnóstico se basa en una visita mediante entrevista telemática, y requiere una eventual revisión en terreno."
+estado = "final"
+origen = "manual"
 schema_version = 1
 id = "VIS-001"
 empresa_id = "EMP-007"
 created_at = "2026-11-06T14:46:07.933Z"
-updated_at = "2026-12-02T18:36:33.442Z"
+updated_at = "2026-12-11T14:38:03.256Z"
 
 [[energeticos]]
 tipo = "electricidad"
@@ -148,19 +150,19 @@ tarifa_actual = "Trifásica"
 
 [[hallazgos]]
 hallazgo_id = "HAL-CONG-01"
-justificacion = ""
+justificacion = "Los 2 congeladores (297 y 150 litros) presentan problemas de cierre según la usuaria; una puerta que no cierra bien facilita el ingreso de humedad y la acumulación de escarcha."
 
 [[hallazgos]]
 hallazgo_id = "HAL-CONG-02"
-justificacion = ""
+justificacion = "Los congeladores se abren con frecuencia durante la preparación de pedidos y eventos, sin una organización interna que permita ubicar rápido los productos."
 
 [[hallazgos]]
 hallazgo_id = "HAL-CONG-03"
-justificacion = ""
+justificacion = "Se revisan las temperaturas a diario para detectar cortes y bajas de voltaje nocturnas, pero no se deja registro escrito de los valores ni de los incidentes."
 
 [[hallazgos]]
 hallazgo_id = "HAL-GEST-01"
-justificacion = ""
+justificacion = "La gestión de la energía se limita a la revisión diaria de los equipos de frío; no existen metas, indicadores ni procedimientos definidos."
 
 [[hallazgos]]
 hallazgo_id = "HAL-GEST-02"
@@ -168,7 +170,7 @@ justificacion = "Si bien existe un chequeo para detectar interrupciones en el fu
 
 [[hallazgos]]
 hallazgo_id = "HAL-GEST-03"
-justificacion = ""
+justificacion = "La usuaria tiene conocimientos de gastronomía y buen manejo de los quemadores, pero no hay pautas escritas de buenas prácticas energéticas para quienes apoyan en la producción."
 
 [[hallazgos]]
 hallazgo_id = "HAL-GEST-05-GEN"
@@ -176,88 +178,88 @@ justificacion = "Si bien hay un chequeo tiempo a tiempo de los equipos, no exist
 
 [[hallazgos]]
 hallazgo_id = "HAL-GEST-06-GEN"
-justificacion = ""
+justificacion = "La producción varía según los pedidos, eventos y coffee breaks, pero los equipos de frío operan igual todo el año, sin ajustarse a la demanda."
 
 [[hallazgos]]
 hallazgo_id = "HAL-ILUM-03"
-justificacion = ""
+justificacion = "La iluminación está en estado adecuado, pero no está zonificada ni normalizada para las áreas de producción de alimentos."
 
 [[hallazgos]]
 hallazgo_id = "HAL-ILUM-06-GEN"
-justificacion = ""
+justificacion = "No aplica a cabañas; el local no tiene control de iluminación por ocupación en las áreas de trabajo y almacenamiento."
 
 [[hallazgos]]
 hallazgo_id = "HAL-REFR-02"
-justificacion = ""
+justificacion = "Uno de los visicoolers es de segunda mano y está en estado regular; no hay registro de limpieza de los condensadores de los equipos de frío."
 
 [[recomendaciones]]
 recomendacion_id = "REC-CLIM-02"
-observacion = ""
+observacion = "Limpiar periódicamente el ventilador y mantener despejadas las aberturas con mosquitero, que hoy cumplen la ventilación del local."
 
 [[recomendaciones]]
 recomendacion_id = "REC-CLIM-05"
-observacion = ""
+observacion = "Mantener la ventilación natural como estrategia principal; si en el futuro se requiere climatizar, elegir un equipo inverter de alta eficiencia acorde al espacio."
 
 [[recomendaciones]]
 recomendacion_id = "REC-CONG-01"
-observacion = ""
+observacion = "Descongelar los congeladores cuando la escarcha supere unos 5 mm y revisar o reemplazar los burletes de las puertas que hoy presentan problemas de cierre."
 
 [[recomendaciones]]
 recomendacion_id = "REC-CONG-02"
-observacion = ""
+observacion = "Ordenar los congeladores por tipo de producto (frutas, carnes, pescados) con etiquetas visibles, para reducir el tiempo de apertura al preparar pedidos."
 
 [[recomendaciones]]
 recomendacion_id = "REC-CONG-03"
-observacion = ""
+observacion = "Pasar a una planilla simple la revisión diaria de temperaturas que ya se realiza, anotando también cortes y bajas de voltaje, para tener trazabilidad de la cadena de frío."
 
 [[recomendaciones]]
 recomendacion_id = "REC-PROD-01"
-observacion = ""
+observacion = "Desenchufar la selladora al vacío y el horno eléctrico cuando no se usen, ya que funcionan solo a pedido."
 
 [[recomendaciones]]
 recomendacion_id = "REC-GEST-01"
-observacion = ""
+observacion = "Definir una meta sencilla, como mantener o bajar el gasto eléctrico de unos $100.000/mes, y revisar mensualmente consumos, temperaturas y mantenciones."
 
 [[recomendaciones]]
 recomendacion_id = "REC-GEST-02"
-observacion = ""
+observacion = "Solicitar a la administración del centro comercial la lectura mensual del remarcador del local y registrarla junto al consumo de GLP (unos 15 kg/mes)."
 
 [[recomendaciones]]
 recomendacion_id = "REC-GEST-03"
-observacion = ""
+observacion = "Dejar por escrito pautas básicas para quienes apoyan en la producción: cierre de puertas de frío, uso de tapas en la cocción y apagado de equipos al terminar."
 
 [[recomendaciones]]
 recomendacion_id = "REC-GEST-04"
-observacion = ""
+observacion = "Establecer una rutina de cierre que verifique el cierre de puertas de frío y el apagado de horno, selladora e iluminación."
 
 [[recomendaciones]]
 recomendacion_id = "REC-GEST-05-GEN"
-observacion = ""
+observacion = "Formalizar en un calendario las mantenciones de congeladores, visicoolers y refrigerador (burletes, condensadores y descongelado), pasando de lo correctivo a lo preventivo."
 
 [[recomendaciones]]
 recomendacion_id = "REC-GEST-06-GEN"
-observacion = ""
+observacion = "En temporada baja o sin eventos, concentrar los productos en menos equipos y evaluar apagar temporalmente un visicooler o el congelador más pequeño."
 
 [[recomendaciones]]
 recomendacion_id = "REC-KB-GESTO-01"
-observacion = ""
+observacion = "Complementar con buenas prácticas en cocina: precalentar el horno solo lo necesario, hornear en tandas completas y ajustar la llama de los anafes al tamaño de la olla."
 
 [[recomendaciones]]
 recomendacion_id = "REC-ILUM-02"
-observacion = ""
+observacion = "Separar el encendido de las zonas de producción y almacenamiento y evaluar un sensor de presencia en el área de bodega."
 
 [[recomendaciones]]
 recomendacion_id = "REC-REFR-02"
-observacion = ""
+observacion = "Limpiar cada tres meses los condensadores de los visicoolers, el refrigerador y los congeladores, con especial atención al visicooler de segunda mano."
 
 [[recomendaciones]]
 recomendacion_id = "REC-REFR-04"
-observacion = ""
+observacion = "Ajustar el refrigerador y los visicoolers a unos 3–5 °C y los congeladores a unos -18 °C, verificando con termómetro."
 
 [[recomendaciones]]
 recomendacion_id = "REC-REFR-05"
-observacion = ""
+observacion = "Al reemplazar el visicooler simple de segunda mano por el doble previsto, preferir un equipo con etiqueta de eficiencia energética A o superior."
 
 [[recomendaciones]]
 recomendacion_id = "REC-REFR-08-GEN"
-observacion = ""
+observacion = "Evitar usar los visicoolers de exhibición para guardar ingredientes de largo plazo; dejar en ellos solo los productos terminados de mayor rotación."

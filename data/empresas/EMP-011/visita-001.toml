@@ -4,13 +4,15 @@ grado_consumo = "moderado"
 descripcion_perfil = ""
 usos_finales = [ "iluminacion", "refrigeracion", "climatizacion", "equipos_productivos", "otros" ]
 acuerdos = [ "Durante la visita técnica realizada mediante videollamada, se acordó elaborar un informe borrador que incluirá los principales hallazgos, oportunidades de mejora y recomendaciones en materia de eficiencia energética identificadas durante la evaluación. Una vez remitido el documento, el cliente realizará una revisión de su contenido con el fin de validar la información levantada, antecedentes operacionales y observaciones asociadas a su instalación. Posteriormente, ambas partes coordinarán la entrega de comentarios y eventuales ajustes para la emisión de la versión final del informe. El cliente manifestó su disposición a analizar las recomendaciones propuestas y evaluar su factibilidad de implementación de acuerdo con las necesidades y recursos disponibles del negocio." ]
-proxima_visita = "2026-12-14"
+proxima_visita = "2027-07-01"
 observaciones = "Se realizado observaciones y recorrido virtual en el establecimiento,. el establecimiento es relativamente nuevo, cuenta con una construcción con buenas terminaciones y buena ventilación."
+estado = "final"
+origen = "manual"
 schema_version = 1
 id = "VIS-001"
 empresa_id = "EMP-011"
 created_at = "2026-11-10T14:42:27.918Z"
-updated_at = "2026-11-13T12:33:58.381Z"
+updated_at = "2026-12-11T14:38:03.339Z"
 
 [[energeticos]]
 tipo = "electricidad"
@@ -134,11 +136,11 @@ justificacion = "Los equipos son accesibles a clientes, tampoco hay una diferenc
 
 [[hallazgos]]
 hallazgo_id = "HAL-CONG-03"
-justificacion = ""
+justificacion = "Se hace seguimiento de las temperaturas, pero sin un registro escrito por equipo; con cortes de suministro frecuentes, no queda trazabilidad de la cadena de frío."
 
 [[hallazgos]]
 hallazgo_id = "HAL-PROD-01"
-justificacion = ""
+justificacion = "Los equipos de oficina y otros componentes electrónicos permanecen en standby fuera del horario de atención."
 
 [[hallazgos]]
 hallazgo_id = "HAL-ERNC-01"
@@ -150,7 +152,7 @@ justificacion = "Existe indicios de un sistema de gestión eficiente de la energ
 
 [[hallazgos]]
 hallazgo_id = "HAL-GEST-02"
-justificacion = ""
+justificacion = "Se conoce el consumo normalizado (unos 960 kWh/mes y $450.000), pero no se lleva un registro mensual que permita relacionarlo con el funcionamiento de los equipos."
 
 [[hallazgos]]
 hallazgo_id = "HAL-GEST-03"
@@ -170,7 +172,7 @@ justificacion = "Los equipos requieren mejorar la disposición para facilitar la
 
 [[recomendaciones]]
 recomendacion_id = "REC-CLIM-03"
-observacion = ""
+observacion = "Fijar el aire acondicionado entre 24 y 26 °C y dejar por escrito el horario de uso que hoy se aplica de forma informal, reservándolo para las horas de mayor calor."
 
 [[recomendaciones]]
 recomendacion_id = "REC-CONG-01"
@@ -178,11 +180,11 @@ observacion = "De haber acumulación en congeladores se recomienda mantener labo
 
 [[recomendaciones]]
 recomendacion_id = "REC-CONG-02"
-observacion = ""
+observacion = "Ordenar los 4 congeladores vidriados por tipo de producto con señalización visible, para que los clientes encuentren rápido lo que buscan y abran menos tiempo las puertas."
 
 [[recomendaciones]]
 recomendacion_id = "REC-CONG-03"
-observacion = ""
+observacion = "Llevar una planilla diaria de temperaturas por congelador y visicooler, anotando también los cortes de luz y su duración."
 
 [[recomendaciones]]
 recomendacion_id = "REC-PROD-01"
@@ -202,11 +204,11 @@ observacion = "Requiere un mejoramiento en el seguimiento de los gastos energét
 
 [[recomendaciones]]
 recomendacion_id = "REC-GEST-03"
-observacion = ""
+observacion = "Formalizar la cultura ambiental existente con una inducción breve al personal sobre uso de equipos de frío, iluminación y aire acondicionado."
 
 [[recomendaciones]]
 recomendacion_id = "REC-KB-GESTO-01"
-observacion = ""
+observacion = "Complementar con prácticas como revisar los burletes de las puertas, no sobrecargar las vitrinas y reponer productos en horarios de baja afluencia."
 
 [[recomendaciones]]
 recomendacion_id = "REC-ILUM-02"
@@ -214,19 +216,19 @@ observacion = "Se encuentra optimizado a grande rasgos, pero podría haber un me
 
 [[recomendaciones]]
 recomendacion_id = "REC-ILUM-03"
-observacion = ""
+observacion = "Definir una limpieza periódica de las luminarias LED para mantener el buen nivel de iluminación actual."
 
 [[recomendaciones]]
 recomendacion_id = "REC-REFR-01"
-observacion = ""
+observacion = "Diferenciar el uso de los 6 visicoolers según la rotación de productos, evaluando concentrar o apagar alguno en temporada baja."
 
 [[recomendaciones]]
 recomendacion_id = "REC-REFR-02"
-observacion = ""
+observacion = "Pasar del mantenimiento correctivo a una limpieza trimestral de los condensadores de los 6 visicoolers, que hoy están en estado regular."
 
 [[recomendaciones]]
 recomendacion_id = "REC-REFR-04"
-observacion = ""
+observacion = "Ajustar las consignas según el producto: bebidas a unos 4–7 °C, lácteos a unos 3–5 °C y congelados a unos -18 °C, evitando temperaturas más bajas de lo necesario."
 
 [[recomendaciones]]
 recomendacion_id = "REC-REFR-06"

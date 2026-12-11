@@ -11,7 +11,9 @@ comuna: Hanga Roa
 region: Valparaíso
 rubro: Restaurante
 version: 1
-generado: 2026-12-02T13:18:46.330Z
+estado: final
+origen: manual
+generado: 2026-12-11T14:33:30.555Z
 puntaje_global: 2.6
 clasificacion: Aceptable
 hallazgos: 15
@@ -624,7 +626,7 @@ El siguiente plan ordena las medidas según horizonte de implementación. Se sug
 
 - Se recomienda considerar un acompañamiento para la implementación gradual de un Sistema de Gestión de la Energía, mediante una metodología simple y de fácil aplicación en cada una de sus etapas. Este enfoque permitiría un escalamiento progresivo, alineado con el crecimiento del negocio y con la evolución de su cultura organizacional.
 
-**Próxima visita sugerida:** 30 de noviembre de 2026
+**Próxima visita sugerida:** 01 de julio de 2027
 
 ## 5. Información complementaria
 
@@ -706,7 +708,7 @@ El puntaje global se calcula como el promedio simple de las 5 dimensiones evalua
 - **Asesor:** Carlos Campos
 - **Grado de consumo:** Moderado
 - **Clasificación global:** Aceptable
-- **Generado:** 02-12-2026, 10:18:46 a. m.
+- **Generado:** 11-12-2026, 11:33:30 a. m.
 
 ---
 

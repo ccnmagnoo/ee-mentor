@@ -6,13 +6,15 @@ usos_finales = [ "iluminacion", "refrigeracion", "acs", "fuerza_motriz", "equipo
 hallazgos = []
 recomendaciones = []
 acuerdos = []
-proxima_visita = "2026-12-07"
+proxima_visita = "2027-07-01"
 observaciones = ""
+estado = "final"
+origen = "manual"
 schema_version = 1
 id = "VIS-001"
 empresa_id = "EMP-012"
 created_at = "2026-11-10T15:12:25.882Z"
-updated_at = "2026-11-13T15:30:15.045Z"
+updated_at = "2026-12-11T14:38:03.366Z"
 
 [[energeticos]]
 tipo = "electricidad"

@@ -4,13 +4,15 @@ grado_consumo = "moderado"
 descripcion_perfil = "El establecimiento opera en un contexto marcado por la fragilidad del sistema eléctrico de la isla, situación que se traduce en interrupciones recurrentes del suministro y que representa una de las principales preocupaciones para el negocio. Según sus propietarios, el aumento sostenido de la demanda energética local, asociado entre otros factores a una mayor utilización de sistemas de climatización producto de las altas temperaturas y los efectos del cambio climático, ha generado una presión creciente sobre la infraestructura eléctrica existente. En este sentido, manifiestan la necesidad de contar con un servicio más confiable y una planificación energética acorde con las proyecciones de crecimiento del consumo.\r\n\r\nComo parte de su compromiso con el desarrollo sostenible y la protección del medio ambiente, los propietarios han expresado interés en incorporar soluciones de energías renovables que permitan reducir su dependencia de la red eléctrica y mejorar la resiliencia energética del establecimiento. Sin embargo, actualmente no cuentan con sistemas de generación renovable, aunque consideran prioritario acceder a opciones de financiamiento que faciliten su implementación.\r\n\r\nDesde el punto de vista operativo, el minimarket presenta un consumo eléctrico principalmente asociado a refrigeración, climatización e iluminación. El local dispone de dos equipos de aire acondicionado. Uno de ellos se utiliza para climatizar el área de ventas, la cual presenta ganancias térmicas importantes debido a la presencia de superficies vidriadas y a la acumulación de calor en los espacios interiores. El segundo equipo se encuentra instalado en una bodega destinada al almacenamiento de dulces y huevos, donde cumple una función complementaria de enfriamiento para mantener condiciones térmicas favorables para los productos almacenados.\r\n\r\nEn materia de refrigeración comercial, el establecimiento cuenta con una cantidad significativa de equipos destinados a la conservación de alimentos y bebidas. Se identificaron dos vitrinas refrigeradas de doble puerta y tres vitrinas refrigeradas simples para la exhibición y almacenamiento de bebidas, yogures, quesos, jamón y mantequilla envasada. Además, dispone de una vitrina refrigerada adicional de doble puerta y otra simple destinadas principalmente a almacenamiento.\r\n\r\nRespecto de la cadena de frío, se constató la existencia de cinco congeladores destinados al almacenamiento de helados, verduras congeladas, carnes, pollo envasado al vacío, hamburguesas y otros productos congelados. Debido a la relevancia de estos equipos para la continuidad operacional del negocio, los cortes de suministro eléctrico representan un riesgo importante para la conservación de los productos y para la calidad del servicio prestado.\r\n\r\nLas actividades de elaboración de alimentos son limitadas y se concentran principalmente en la preparación de productos de venta rápida. Para estas tareas se utiliza una cocina a gas y equipamiento menor, incluyendo una procesadora de alimentos, lo que permite reducir parcialmente la demanda eléctrica asociada a la cocción.\r\n\r\nEn cuanto a iluminación, el establecimiento utiliza tecnología LED de bajo consumo en la totalidad o gran parte de sus espacios, lo que constituye una medida favorable desde el punto de vista de la eficiencia energética. Asimismo, el suministro eléctrico se encuentra bajo tarifa residencial/comercial tipo TE1, sin registrarse observaciones relevantes respecto de la contratación eléctrica vigente.\r\n\r\nEn términos de gestión energética, el negocio no cuenta actualmente con un sistema formal de gestión de la energía ni con procedimientos estructurados para el monitoreo y evaluación periódica del desempeño energético de sus equipos. No obstante, se observan prácticas básicas de seguimiento de consumos y preocupación por el uso eficiente de la energía, lo que evidencia una disposición favorable hacia la adopción futura de medidas de gestión y eficiencia energética que permitan optimizar los costos operacionales y mejorar el desempeño energético del establecimiento."
 usos_finales = [ "iluminacion", "refrigeracion", "climatizacion", "coccion" ]
 acuerdos = [ "Durante la visita técnica realizada mediante videollamada, se acordó elaborar un informe borrador que incluirá los principales hallazgos, oportunidades de mejora y recomendaciones en materia de eficiencia energética identificadas durante la evaluación. Una vez remitido el documento, el cliente realizará una revisión de su contenido con el fin de validar la información levantada, antecedentes operacionales y observaciones asociadas a su instalación. Posteriormente, ambas partes coordinarán la entrega de comentarios y eventuales ajustes para la emisión de la versión final del informe. Asimismo, el cliente manifestó su disposición a analizar las recomendaciones propuestas y evaluar su factibilidad de implementación de acuerdo con las necesidades y recursos disponibles del negocio." ]
-proxima_visita = "2026-11-30"
+proxima_visita = "2027-07-01"
 observaciones = "urante la actividad se recopilaron antecedentes sobre los consumos energéticos, equipamiento existente y prácticas operacionales relacionadas con el uso de la energía. La evaluación se basó en la información proporcionada por el cliente, observaciones realizadas de forma remota y evidencia visual compartida durante la conexión. Si bien esta modalidad permitió identificar oportunidades de mejora energética relevantes, algunas verificaciones técnicas y mediciones específicas requerirían una visita presencial para obtener un nivel de detalle y precisión superior."
+estado = "final"
+origen = "manual"
 schema_version = 1
 id = "VIS-001"
 empresa_id = "EMP-006"
 created_at = "2026-11-04T13:43:49.659Z"
-updated_at = "2026-12-02T15:24:04.712Z"
+updated_at = "2026-12-11T14:38:03.196Z"
 
 [[energeticos]]
 tipo = "electricidad"
@@ -153,23 +155,23 @@ justificacion = "Los equipos cuentan con un sistema no documentado de mantenimie
 
 [[hallazgos]]
 hallazgo_id = "HAL-CLIM-05"
-justificacion = ""
+justificacion = "Uno de los dos equipos de aire acondicionado se usa para mantener fresca la bodega de dulces y huevos, función de conservación para la que un split de confort no está diseñado."
 
 [[hallazgos]]
 hallazgo_id = "HAL-CONG-01"
-justificacion = ""
+justificacion = "Los 5 congeladores operan 24 h en un ambiente cálido y húmedo, con aperturas frecuentes; esto favorece la formación de escarcha en los evaporadores y reduce su rendimiento."
 
 [[hallazgos]]
 hallazgo_id = "HAL-CONG-03"
-justificacion = ""
+justificacion = "Se controla la temperatura de forma manual, pero sin un registro escrito por equipo; ante los cortes de suministro frecuentes no queda trazabilidad de cuánto tiempo estuvo cada congelador fuera de rango."
 
 [[hallazgos]]
 hallazgo_id = "HAL-ENV-02"
-justificacion = ""
+justificacion = "Se observan infiltraciones en puertas y ventanas del área de ventas y la bodega climatizada; con la alta humedad de la isla, esto agrega carga latente a los equipos de aire acondicionado."
 
 [[hallazgos]]
 hallazgo_id = "HAL-KB-ENV-01"
-justificacion = ""
+justificacion = "Las superficies vidriadas del área de ventas y los accesos sin aislación generan ganancias térmicas importantes que obligan a operar el aire acondicionado por más horas."
 
 [[hallazgos]]
 hallazgo_id = "HAL-ERNC-01"
@@ -177,15 +179,15 @@ justificacion = "Hay interés y algunas prospecciones básicas de sistemas de au
 
 [[hallazgos]]
 hallazgo_id = "HAL-GEST-01"
-justificacion = ""
+justificacion = "Existen prácticas básicas, como el monitoreo manual de temperaturas, pero no hay un responsable energético formal, metas de consumo ni procedimientos escritos."
 
 [[hallazgos]]
 hallazgo_id = "HAL-GEST-02"
-justificacion = ""
+justificacion = "El local tiene dos medidores con un consumo cercano a 2.000 kWh/mes (unos $420.000), pero no se registran ni comparan los consumos de cada medidor mes a mes."
 
 [[hallazgos]]
 hallazgo_id = "HAL-GEST-03"
-justificacion = ""
+justificacion = "El personal no ha recibido orientación sobre buenas prácticas como el manejo de puertas de vitrinas y congeladores, el apagado de luces en zonas sin uso o el uso del aire acondicionado."
 
 [[hallazgos]]
 hallazgo_id = "HAL-GEST-04"
@@ -193,7 +195,7 @@ justificacion = "No existe diferenciación horaria de funcionamiento de equipos 
 
 [[hallazgos]]
 hallazgo_id = "HAL-ILUM-03"
-justificacion = ""
+justificacion = "Las 115 luminarias LED operan unas 12 h/día sin zonificación ni sensores; bodegas y zonas de tránsito permanecen encendidas aunque no estén en uso."
 
 [[hallazgos]]
 hallazgo_id = "HAL-REFR-06"
@@ -201,23 +203,23 @@ justificacion = "Los equipos se encuentra en lugares que podría no optimizar su
 
 [[recomendaciones]]
 recomendacion_id = "REC-CLIM-02"
-observacion = ""
+observacion = "Programar al menos dos mantenciones al año para ambos equipos (limpieza de filtros, serpentines y revisión de refrigerante) y dejarlas registradas, considerando el ambiente salino de la isla."
 
 [[recomendaciones]]
 recomendacion_id = "REC-CLIM-05"
-observacion = ""
+observacion = "Evaluar el reemplazo del aire acondicionado de la bodega por un refrigerador o una pequeña cámara de frío comercial para dulces y huevos, con control de temperatura propio."
 
 [[recomendaciones]]
 recomendacion_id = "REC-CONG-01"
-observacion = ""
+observacion = "Descongelar periódicamente los 5 congeladores cuando la escarcha supere unos 5 mm, aprovechando los momentos de menor venta y trasladando temporalmente los productos."
 
 [[recomendaciones]]
 recomendacion_id = "REC-CONG-03"
-observacion = ""
+observacion = "Llevar una planilla diaria de temperatura por congelador (mañana y cierre) y anotar la hora y duración de cada corte de luz, para decidir cuándo un producto debe descartarse."
 
 [[recomendaciones]]
 recomendacion_id = "REC-ENV-02"
-observacion = ""
+observacion = "Sellar con burletes y silicona las puertas y ventanas del área de ventas y de la bodega climatizada, e instalar cierrapuertas para reducir el ingreso de aire caliente y húmedo."
 
 [[recomendaciones]]
 recomendacion_id = "REC-ERNC-01"
@@ -225,35 +227,35 @@ observacion = "Propuesta a evaluar de 6.6kWp nominales"
 
 [[recomendaciones]]
 recomendacion_id = "REC-GEST-01"
-observacion = ""
+observacion = "Designar a la propietaria como responsable energética, fijar una meta de reducción (por ejemplo, 10% en un año) y revisar en forma mensual consumos, temperaturas y mantenciones."
 
 [[recomendaciones]]
 recomendacion_id = "REC-GEST-02"
-observacion = ""
+observacion = "Registrar cada mes los kWh de ambos medidores y el gasto en GLP, para identificar qué circuitos concentran el consumo y evaluar el efecto de las medidas implementadas."
 
 [[recomendaciones]]
 recomendacion_id = "REC-GEST-03"
-observacion = ""
+observacion = "Hacer una charla breve al personal sobre cierre de puertas de equipos de frío, carga ordenada de vitrinas, uso del aire acondicionado y apagado de iluminación en zonas sin uso."
 
 [[recomendaciones]]
 recomendacion_id = "REC-GEST-04"
-observacion = ""
+observacion = "Definir una rutina de cierre que apague iluminación de exhibición, aire acondicionado y equipos no esenciales fuera del horario de atención, manteniendo solo la cadena de frío."
 
 [[recomendaciones]]
 recomendacion_id = "REC-ILUM-02"
-observacion = ""
+observacion = "Separar circuitos por zona (ventas, bodega, tránsito) e instalar sensores de presencia en bodegas y pasillos; limpiar las luminarias, que hoy presentan suciedad."
 
 [[recomendaciones]]
 recomendacion_id = "REC-KB-REFR-01"
-observacion = ""
+observacion = "Verificar a diario con termómetro las temperaturas de las 7 vitrinas refrigeradas y ajustar el termostato según el producto almacenado, evitando operar más frío de lo necesario."
 
 [[recomendaciones]]
 recomendacion_id = "REC-REFR-01"
-observacion = ""
+observacion = "Diferenciar el uso de las vitrinas: concentrar en las de almacenamiento los productos de baja rotación y evaluar si alguna vitrina de exhibición puede apagarse en temporada baja."
 
 [[recomendaciones]]
 recomendacion_id = "REC-REFR-02"
-observacion = ""
+observacion = "Limpiar cada tres meses los condensadores de vitrinas y congeladores; el polvo y la salinidad del ambiente reducen su capacidad y aumentan el consumo."
 
 [[recomendaciones]]
 recomendacion_id = "REC-REFR-03"
@@ -261,8 +263,8 @@ observacion = "Se requiere una planificación de recambio de sellos que se ajust
 
 [[recomendaciones]]
 recomendacion_id = "REC-REFR-04"
-observacion = ""
+observacion = "Ajustar las vitrinas de lácteos y cecinas a unos 3–5 °C y los congeladores a unos -18 °C, revisando que ningún equipo opere a temperaturas más bajas de lo requerido."
 
 [[recomendaciones]]
 recomendacion_id = "REC-REFR-06"
-observacion = ""
+observacion = "Dejar al menos 10 cm de separación entre la parte trasera de los equipos y los muros, y alejarlos de vidrios con sol directo y de otras fuentes de calor."

@@ -11,7 +11,9 @@ comuna: Hanga Roa
 region: Valparaíso
 rubro: Restaurante
 version: 1
-generado: 2026-11-13T18:01:43.990Z
+estado: final
+origen: manual
+generado: 2026-12-11T14:38:03.411Z
 puntaje_global: 2.7
 clasificacion: Aceptable
 hallazgos: 7
@@ -117,7 +119,7 @@ La visita identificó **0 hallazgos** y **1 recomendación** en materia de energ
 
 **Recomendaciones**
 
-- **🌿 REC-ERNC-01 · Estudio e instalación de autoconsumo solar fotovoltaico** — Prioridad media · Inversión: alto costo · Plazo: Largo plazo (6-12 meses). Realizar una prefactibilidad técnica y económica considerando cubierta disponible, curva de consumo y normativa de generación distribuida. Dimensionar el sistema para maximizar el autoconsumo. **Ahorro estimado:** 20-50% del consumo eléctrico diurno.
+- **🌿 REC-ERNC-01 · Estudio e instalación de autoconsumo solar fotovoltaico** — Prioridad media · Inversión: alto costo · Plazo: Largo plazo (6-12 meses). Realizar una prefactibilidad técnica y económica considerando cubierta disponible, curva de consumo y normativa de generación distribuida. Dimensionar el sistema para maximizar el autoconsumo. **Ahorro estimado:** 20-50% del consumo eléctrico diurno. **Observación:** Evaluar un sistema fotovoltaico una vez que se conozca el consumo propio del restaurante, en conjunto con el hotel con el que se comparte el suministro.
 
 #### Oportunidades de optimización y seguimiento
 
@@ -149,7 +151,7 @@ Se identificaron 7 hallazgos. La distribución por impacto es: crítico: 0, alto
 
 Se observa escarcha o hielo acumulado en evaporadores, paredes o puertas de congeladores. El ciclo de descongelación no se realiza de forma programada o no se registra.
 
-**Justificación técnica:** La escarcha actúa como aislante térmico y reduce la transferencia de frío, obligando al equipo a operar más tiempo. Puede además obstruir la circulación de aire.
+**Justificación técnica:** Los 4 congeladores son clase A y tienen menos de 2 años, pero sin un registro de descongelado no se puede verificar que la escarcha se controle a tiempo.
 
 **Recomendación asociada:** REC-CONG-01
 
@@ -159,7 +161,7 @@ Se observa escarcha o hielo acumulado en evaporadores, paredes o puertas de cong
 
 Las puertas de congeladores y cámaras se abren con frecuencia durante la jornada, o permanecen abiertas mientras se retiran productos. No se utilizan cortinas de tiras ni se ha definido un protocolo de acceso.
 
-**Justificación técnica:** Cada apertura introduce aire caliente y húmedo que incrementa la carga térmica y la formación de escarcha. La gestión operacional es una medida de bajo costo y rápida implementación.
+**Justificación técnica:** En la operación del restaurante los congeladores se abren con frecuencia durante el servicio, sin una organización interna que agilice el acceso a los productos.
 
 **Recomendación asociada:** REC-CONG-02
 
@@ -169,7 +171,7 @@ Las puertas de congeladores y cámaras se abren con frecuencia durante la jornad
 
 La operación de equipos de congelación se basa en la experiencia del personal, sin registros formales de temperatura, setpoints, ciclos de descongelación ni mantenciones. No se identifican termómetros calibrados en todos los equipos.
 
-**Justificación técnica:** La falta de registros impide detectar desviaciones de consumo y temperatura, y dificulta demostrar la inocuidad de los alimentos. Un registro simple permite ambas cosas.
+**Justificación técnica:** Los equipos reciben mantención de técnicos especializados, pero no hay un seguimiento escrito y trazable de temperaturas, mantenciones y operación de cada uno.
 
 **Recomendación asociada:** REC-CONG-03
 
@@ -181,7 +183,7 @@ La operación de equipos de congelación se basa en la experiencia del personal,
 
 No existe un responsable designado, una línea base de consumo, indicadores clave ni un procedimiento de revisión periódica. Las acciones energéticas son reactivas y no se documentan.
 
-**Justificación técnica:** Sin gestión sistemática las mejoras no se sostienen y las desviaciones se detectan tarde. Es la brecha transversal más frecuente en las MiPyMEs diagnosticadas.
+**Justificación técnica:** La gestión energética es básica y reactiva, centrada en el costo; no existen procedimientos formales, indicadores ni metas de desempeño.
 
 **Recomendación asociada:** REC-GEST-01
 
@@ -191,7 +193,7 @@ No existe un responsable designado, una línea base de consumo, indicadores clav
 
 Se dispone solo de la facturación mensual o de remarcadores sin registro sistemático. No se separan consumos por área, proceso o equipo, ni se comparan mes a mes.
 
-**Justificación técnica:** Lo que no se mide no se gestiona. El monitoreo permite verificar el efecto de las medidas y detectar sobreconsumos o fallas de equipos.
+**Justificación técnica:** El medidor se comparte con el hotel y dos tiendas, por lo que no se conoce el consumo propio del restaurante, que forma parte de una cuenta de unos $1.500.000/mes.
 
 **Recomendación asociada:** REC-GEST-02
 
@@ -201,7 +203,7 @@ Se dispone solo de la facturación mensual o de remarcadores sin registro sistem
 
 El personal no ha recibido orientación sobre el uso eficiente de equipos, apagado de luces, manejo de puertas de frío o control de temperaturas. Las prácticas dependen de cada turno.
 
-**Justificación técnica:** Muchas medidas de bajo costo dependen del comportamiento. La capacitación y los procedimientos escritos aseguran consistencia y sostenibilidad de los ahorros.
+**Justificación técnica:** No se identificaron instancias de capacitación del personal de cocina y servicio en buenas prácticas de uso de la energía.
 
 **Recomendación asociada:** REC-GEST-03
 
@@ -211,7 +213,7 @@ El personal no ha recibido orientación sobre el uso eficiente de equipos, apaga
 
 Luces, climatización, equipos de cocción y letreros permanecen encendidos después del cierre o antes de la apertura. No existe una lista de verificación de cierre.
 
-**Justificación técnica:** La operación fuera de horario es un desperdicio evitable. Una pauta de cierre simple y asignada a un responsable puede reducir el consumo base diario.
+**Justificación técnica:** Extractores, freidora e iluminación pueden quedar operando más allá del servicio, sin una rutina de cierre que lo controle.
 
 **Recomendación asociada:** REC-GEST-04
 
@@ -229,6 +231,8 @@ Ajustar las temperaturas de consigna a los requisitos sanitarios y de conservaci
 
 **Beneficio esperado:** Evita el frío excesivo innecesario, mejora el control de inocuidad y facilita la detección temprana de fallas.
 
+**Observación del consultor:** Ajustar los visicoolers de bebidas a unos 4–7 °C, el refrigerador a unos 3–5 °C y los congeladores a unos -18 °C, verificando con termómetro.
+
 #### ❄️ REC-CONG-01 · Descongelación y control de escarcha
 
 **Prioridad:** Alta · **Inversión:** Bajo costo · **Complejidad:** Baja · **Ahorro estimado:** 5-15% del consumo de congelación · **Plazo:** Inmediato (0-30 días)
@@ -236,6 +240,8 @@ Ajustar las temperaturas de consigna a los requisitos sanitarios y de conservaci
 Establecer un calendario de descongelación según las instrucciones del fabricante, verificar el funcionamiento de resistencias y desagües, y registrar la actividad.
 
 **Beneficio esperado:** Restablece la transferencia de frío, reduce el tiempo de operación del compresor y mejora la conservación de los productos.
+
+**Observación del consultor:** Incorporar al mantenimiento actual un calendario de descongelado de los 4 congeladores, registrando la fecha de cada intervención.
 
 **Atiende hallazgos:** CONG-01
 
@@ -247,6 +253,8 @@ Incorporar la limpieza de condensadores, serpentines y rejillas en un plan trime
 
 **Beneficio esperado:** Mejora la transferencia de calor, reduce el tiempo de operación del compresor y disminuye el riesgo de fallas.
 
+**Observación del consultor:** Mantener una limpieza trimestral de condensadores de visicoolers, refrigerador y congeladores, coordinada con las visitas del técnico.
+
 #### 🎯 REC-GEST-02 · Medición y monitoreo de consumos
 
 **Prioridad:** Alta · **Inversión:** Bajo costo · **Complejidad:** Media · **Ahorro estimado:** 5-10% del consumo total · **Plazo:** Corto plazo (1-3 meses)
@@ -254,6 +262,8 @@ Incorporar la limpieza de condensadores, serpentines y rejillas en un plan trime
 Registrar mensualmente la facturación y, si es posible, instalar remarcadores o medidores por área. Mantener una planilla con consumos, costos, producción y observaciones.
 
 **Beneficio esperado:** Permite verificar el impacto de las medidas, comparar períodos y priorizar nuevas acciones con información confiable.
+
+**Observación del consultor:** Una vez instalado el remarcador o medidor propio, registrar cada mes los kWh del restaurante y el consumo de GLP (unos 45 kg/mes).
 
 **Atiende hallazgos:** GEST-02
 
@@ -265,6 +275,8 @@ Crear una lista de verificación de cierre que incluya luces, climatización, eq
 
 **Beneficio esperado:** Reduce el consumo fuera de horario, evita riesgos operacionales y genera hábitos sostenibles.
 
+**Observación del consultor:** Definir una rutina de cierre con lista de verificación: apagar freidora, cocina, extractores e iluminación del salón, manteniendo solo los equipos de frío.
+
 **Atiende hallazgos:** GEST-04
 
 #### 📋 REC-KB-GESTO-01 · Buenas prácticas complementarias y capacitación
@@ -272,6 +284,8 @@ Crear una lista de verificación de cierre que incluya luces, climatización, eq
 **Prioridad:** Media · **Inversión:** Bajo costo · **Complejidad:** Media · **Ahorro estimado:** Por cuantificar · **Plazo:** Corto plazo (1-3 meses)
 
 Capacitación sistemática a personal de atención para minimizar aperturas innecesarias o prolongadas de equipos de refrigeración. Evitar sobrecarga de productos que obstruyan la circulación de aire frío. Mantener una adecuada organización de los productos (rotación FIFO) para mejorar la distribución de la carga de frío. Realizar mantenciones periódicas (limpieza de serpentines, revisión de termostatos).
+
+**Observación del consultor:** Complementar con prácticas como usar tapas en la cocción, ajustar la llama al tamaño de la olla y precalentar la freidora solo antes del servicio.
 
 #### 📋 REC-GEST-03 · Capacitación y cultura energética
 
@@ -281,6 +295,8 @@ Realizar charlas breves al personal, entregar procedimientos escritos y asignar 
 
 **Beneficio esperado:** Asegura la consistencia de las buenas prácticas y aumenta la adherencia a las medidas de bajo costo.
 
+**Observación del consultor:** Hacer una charla breve al personal de cocina y servicio sobre manejo de puertas de frío, encendido de freidora y cocina solo cuando se usan, y uso de extractores.
+
 **Atiende hallazgos:** GEST-03
 
 #### 🧊 REC-KB-REFR-01 · Control activo de puntos de temperatura equipos de refrigeración
@@ -288,6 +304,8 @@ Realizar charlas breves al personal, entregar procedimientos escritos y asignar 
 **Prioridad:** Media · **Inversión:** Bajo costo · **Complejidad:** Baja · **Ahorro estimado:** 5-20% de los quipos de frío · **Plazo:** Corto plazo (1-3 meses)
 
 Realizar un control periódico de las temperaturas de conservación y establecer un plan de mantenimiento preventivo para los equipos de refrigeración. Se recomienda además verificar el estado de sellos, burletes y condensadores, manteniendo estos últimos limpios para optimizar el rendimiento energético. Asimismo, evaluar la necesidad real de mantener todos los equipos operativos de manera permanente según la demanda efectiva de productos.
+
+**Observación del consultor:** Verificar a diario las temperaturas de los 3 visicoolers y el refrigerador dual y ajustarlas según el producto (bebidas, coctelería, insumos).
 
 #### 🧊 REC-REFR-01 · Gestión diferenciada de equipos de refrigeración
 
@@ -297,6 +315,8 @@ Definir que vitrinas y mesones refrigerados se usen para exhibición y apoyo de 
 
 **Beneficio esperado:** Reduce el consumo base de refrigeración, mejora la conservación de alimentos y prolonga la vida útil de los equipos de exhibición.
 
+**Observación del consultor:** Diferenciar el uso de los visicoolers según la demanda del servicio, evaluando concentrar productos y apagar alguno en temporada baja.
+
 #### 🎯 REC-GEST-01 · Implementar un sistema simple de gestión energética
 
 **Prioridad:** Media · **Inversión:** Bajo costo · **Complejidad:** Media · **Ahorro estimado:** 5-15% del consumo total · **Plazo:** Mediano plazo (3-6 meses)
@@ -304,6 +324,8 @@ Definir que vitrinas y mesones refrigerados se usen para exhibición y apoyo de 
 Designar un responsable, establecer una línea base de consumo, definir indicadores simples (kWh/mes, costo por venta o por m²) y realizar revisiones mensuales con metas de mejora.
 
 **Beneficio esperado:** Sostiene los ahorros en el tiempo, permite detectar desviaciones y prepara a la empresa para programas como el Sello de Eficiencia Energética.
+
+**Observación del consultor:** Designar un responsable energético, definir indicadores simples (por ejemplo, kWh y kg de GLP por servicio) y revisarlos en forma mensual.
 
 **Atiende hallazgos:** GEST-01
 
@@ -315,6 +337,8 @@ Establecer una pauta semestral de limpieza de luminarias y difusores, revisión 
 
 **Beneficio esperado:** Recupera los niveles de iluminación diseñados, evita sobredimensionar la potencia instalada y prolonga la vida útil de los equipos.
 
+**Observación del consultor:** Incluir la limpieza de las 30 luminarias en la rutina de aseo, con especial atención a las de cocina, expuestas a grasa y vapor.
+
 #### ❄️ REC-CONG-02 · Protocolo de apertura y cortinas para congelación
 
 **Prioridad:** Media · **Inversión:** Bajo costo · **Complejidad:** Baja · **Ahorro estimado:** 3-8% del consumo de congelación · **Plazo:** Corto plazo (1-3 meses)
@@ -322,6 +346,8 @@ Establecer una pauta semestral de limpieza de luminarias y difusores, revisión 
 Definir horarios y responsables para el retiro de productos, incorporar cortinas de tiras en cámaras de alta rotación y señalizar la importancia de cerrar puertas.
 
 **Beneficio esperado:** Reduce la entrada de aire caliente y la formación de escarcha, con una inversión mínima y participación directa del personal.
+
+**Observación del consultor:** Ordenar los congeladores por tipo de insumo con etiquetas visibles, para que el personal de cocina abra las puertas el menor tiempo posible durante el servicio.
 
 **Atiende hallazgos:** CONG-02
 
@@ -333,6 +359,8 @@ Implementar una planilla simple o aplicación para registrar temperaturas, setpo
 
 **Beneficio esperado:** Mejora la inocuidad, detecta desviaciones de consumo y proporciona evidencia para auditorías y programas de calidad.
 
+**Observación del consultor:** Llevar una planilla diaria de temperaturas por equipo y una bitácora de las mantenciones que realizan los técnicos, para tener trazabilidad.
+
 **Atiende hallazgos:** CONG-03
 
 #### 💡 REC-ILUM-02 · Zonificación y control automático de iluminación
@@ -342,6 +370,8 @@ Implementar una planilla simple o aplicación para registrar temperaturas, setpo
 Separar circuitos por zona funcional e incorporar sensores de presencia en baños, bodegas y áreas de paso, junto con temporizadores para letreros y fachadas.
 
 **Beneficio esperado:** Reduce las horas de operación innecesarias y evita que la iluminación permanezca encendida en sectores desocupados.
+
+**Observación del consultor:** Separar la iluminación del salón, la cocina y las zonas de apoyo, y ajustar los niveles de luz al uso de cada espacio, que hoy no están normalizados.
 
 ### Costo medio
 
@@ -353,6 +383,8 @@ Separar los consumos productivos, administrativos y residenciales en medidores i
 
 **Beneficio esperado:** Permite aplicar la tarifa correcta, transparentar costos por área y evitar subsidios cruzados.
 
+**Observación del consultor:** Instalar un remarcador para el restaurante dentro del medidor compartido con el hotel y las tiendas, o evaluar un medidor individual, para asignar costos reales.
+
 ### Alto costo
 
 #### 🌿 REC-ERNC-01 · Estudio e instalación de autoconsumo solar fotovoltaico
@@ -362,6 +394,8 @@ Separar los consumos productivos, administrativos y residenciales en medidores i
 Realizar una prefactibilidad técnica y económica considerando cubierta disponible, curva de consumo y normativa de generación distribuida. Dimensionar el sistema para maximizar el autoconsumo.
 
 **Beneficio esperado:** Reduce la dependencia de la red, estabiliza costos y mejora el posicionamiento de sostenibilidad del negocio.
+
+**Observación del consultor:** Evaluar un sistema fotovoltaico una vez que se conozca el consumo propio del restaurante, en conjunto con el hotel con el que se comparte el suministro.
 
 ### Vista por uso final
 
@@ -406,7 +440,7 @@ El siguiente plan ordena las medidas según horizonte de implementación. Se sug
 
 - Se acuerda realizar el levantamiento y análisis de la información disponible con el fin de elaborar un informe técnico que incluya la caracterización energética del establecimiento, la identificación de oportunidades de mejora y recomendaciones para fortalecer la gestión de la energía. Una vez elaborado, el documento será sometido a una instancia de revisión conjunta con el representante del negocio, con el propósito de validar antecedentes, complementar información relevante y ajustar las recomendaciones según la realidad operacional del local. Adicionalmente, se incorporará la evaluación de un sistema fotovoltaico existente, considerando parámetros básicos de desempeño, condiciones de operación y potencial aporte a la reducción del consumo energético de la instalación, con el objetivo de determinar preliminarmente su nivel de performance y posibles acciones de optimización.
 
-**Próxima visita sugerida:** 07 de diciembre de 2026
+**Próxima visita sugerida:** 01 de julio de 2027
 
 ## 5. Información complementaria
 
@@ -417,7 +451,7 @@ Los siguientes recursos públicos pueden apoyar la implementación de las medida
 - **Sello de Eficiencia Energética (Sello EE).** Programa gratuito para MiPyMEs que reconoce la gestión energética y entrega una hoja de ruta de mejora continua. [https://plataforma.selloee.cl/](https://plataforma.selloee.cl/)
 - **Buscador de instaladores certificados SEC.** Listado oficial de instaladores eléctricos y de gas certificados para regularizaciones, proyectos y modificaciones. [https://www.sec.cl/area-ciudadana/nuevo-buscador-de-instaladores-e-instaladoras/](https://www.sec.cl/area-ciudadana/nuevo-buscador-de-instaladores-e-instaladoras/)
 - **Registro de Consultores Energéticos.** Plataforma para contactar profesionales y empresas que prestan servicios de eficiencia energética y energías renovables. [https://consultores.registroenergetico.cl/](https://consultores.registroenergetico.cl/)
-- **Manual para Equipos de Refrigeración Comercial.** Manual de buenas prácticas de operación y mantenimiento de equipos de refrigeración comercial dirigido para administradores, encargados de locales comerciales, personal de mantención y operadores. Aplicable a equipos tipo Visi coolers, refrigeradores comerciales, congeladores horizontales y verticales, vitrinas refrigeradas. [https://crcamposn.notion.site/Manual-para-equipos-de-refrigeraci-n-416938ab020580039dddf3a96b2ee238?pvs=74](https://crcamposn.notion.site/Manual-para-equipos-de-refrigeraci-n-416938ab020580039dddf3a96b2ee238?pvs=74)
+- **Manual para Equipos de Refrigeración Comercial.** Manual de buenas prácticas de operación y mantenimiento de equipos de refrigeración comercial pequeño y mediano [https://crcamposn.notion.site/Manual-para-equipos-de-refrigeraci-n-416938ab020580039dddf3a96b2ee238?pvs=74](https://crcamposn.notion.site/Manual-para-equipos-de-refrigeraci-n-416938ab020580039dddf3a96b2ee238?pvs=74)
 
 ### Agencia de Sostenibilidad Energética
 
@@ -488,7 +522,7 @@ El puntaje global se calcula como el promedio simple de las 6 dimensiones evalua
 - **Asesor:** Carlos Campos
 - **Grado de consumo:** Moderado
 - **Clasificación global:** Aceptable
-- **Generado:** 13-11-2026, 3:01:43 p. m.
+- **Generado:** 11-12-2026, 11:38:03 a. m.
 
 ---
 

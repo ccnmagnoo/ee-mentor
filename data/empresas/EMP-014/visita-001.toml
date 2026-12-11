@@ -4,13 +4,15 @@ grado_consumo = "moderado"
 descripcion_perfil = ""
 usos_finales = [ "iluminacion", "refrigeracion", "coccion" ]
 acuerdos = [ "Se acuerda realizar el levantamiento y análisis de la información disponible con el fin de elaborar un informe técnico que incluya la caracterización energética del establecimiento, la identificación de oportunidades de mejora y recomendaciones para fortalecer la gestión de la energía. Una vez elaborado, el documento será sometido a una instancia de revisión conjunta con el representante del negocio, con el propósito de validar antecedentes, complementar información relevante y ajustar las recomendaciones según la realidad operacional del local. Adicionalmente, se incorporará la evaluación de un sistema fotovoltaico existente, considerando parámetros básicos de desempeño, condiciones de operación y potencial aporte a la reducción del consumo energético de la instalación, con el objetivo de determinar preliminarmente su nivel de performance y posibles acciones de optimización." ]
-proxima_visita = "2026-12-07"
+proxima_visita = "2027-07-01"
 observaciones = "La visita técnica fue realizada de manera telemática, permitiendo recopilar antecedentes generales de la operación, equipamiento y patrones de consumo energético del establecimiento. No obstante, debido a las limitaciones propias de esta modalidad, algunos aspectos requieren ser verificados directamente en terreno, entre ellos las características de las instalaciones eléctricas, la identificación de cargas relevantes, las condiciones reales de operación de los equipos y la factibilidad de implementar sistemas de medición mediante remarcadores o un nuevo medidor independiente. Por lo anterior, se recomienda efectuar una visita presencial en una etapa posterior para complementar el diagnóstico, validar la información recopilada y profundizar en las oportunidades de mejora identificadas."
+estado = "final"
+origen = "manual"
 schema_version = 1
 id = "VIS-001"
 empresa_id = "EMP-014"
 created_at = "2026-11-11T15:27:51.609Z"
-updated_at = "2026-11-13T11:26:43.587Z"
+updated_at = "2026-12-11T14:38:03.390Z"
 
 [[energeticos]]
 tipo = "electricidad"
@@ -163,100 +165,100 @@ tarifa_actual = "Tarifa Domiciliaria"
 
 [[hallazgos]]
 hallazgo_id = "HAL-CONG-01"
-justificacion = ""
+justificacion = "Los 4 congeladores son clase A y tienen menos de 2 años, pero sin un registro de descongelado no se puede verificar que la escarcha se controle a tiempo."
 
 [[hallazgos]]
 hallazgo_id = "HAL-CONG-02"
-justificacion = ""
+justificacion = "En la operación del restaurante los congeladores se abren con frecuencia durante el servicio, sin una organización interna que agilice el acceso a los productos."
 
 [[hallazgos]]
 hallazgo_id = "HAL-CONG-03"
-justificacion = ""
+justificacion = "Los equipos reciben mantención de técnicos especializados, pero no hay un seguimiento escrito y trazable de temperaturas, mantenciones y operación de cada uno."
 
 [[hallazgos]]
 hallazgo_id = "HAL-GEST-01"
-justificacion = ""
+justificacion = "La gestión energética es básica y reactiva, centrada en el costo; no existen procedimientos formales, indicadores ni metas de desempeño."
 
 [[hallazgos]]
 hallazgo_id = "HAL-GEST-02"
-justificacion = ""
+justificacion = "El medidor se comparte con el hotel y dos tiendas, por lo que no se conoce el consumo propio del restaurante, que forma parte de una cuenta de unos $1.500.000/mes."
 
 [[hallazgos]]
 hallazgo_id = "HAL-GEST-03"
-justificacion = ""
+justificacion = "No se identificaron instancias de capacitación del personal de cocina y servicio en buenas prácticas de uso de la energía."
 
 [[hallazgos]]
 hallazgo_id = "HAL-GEST-04"
-justificacion = ""
+justificacion = "Extractores, freidora e iluminación pueden quedar operando más allá del servicio, sin una rutina de cierre que lo controle."
 
 [[recomendaciones]]
 recomendacion_id = "REC-CONG-01"
-observacion = ""
+observacion = "Incorporar al mantenimiento actual un calendario de descongelado de los 4 congeladores, registrando la fecha de cada intervención."
 
 [[recomendaciones]]
 recomendacion_id = "REC-CONG-02"
-observacion = ""
+observacion = "Ordenar los congeladores por tipo de insumo con etiquetas visibles, para que el personal de cocina abra las puertas el menor tiempo posible durante el servicio."
 
 [[recomendaciones]]
 recomendacion_id = "REC-CONG-03"
-observacion = ""
+observacion = "Llevar una planilla diaria de temperaturas por equipo y una bitácora de las mantenciones que realizan los técnicos, para tener trazabilidad."
 
 [[recomendaciones]]
 recomendacion_id = "REC-ERNC-01"
 prioridad = "media"
-observacion = ""
+observacion = "Evaluar un sistema fotovoltaico una vez que se conozca el consumo propio del restaurante, en conjunto con el hotel con el que se comparte el suministro."
 
 [[recomendaciones]]
 recomendacion_id = "REC-GEST-01"
 prioridad = "media"
-observacion = ""
+observacion = "Designar un responsable energético, definir indicadores simples (por ejemplo, kWh y kg de GLP por servicio) y revisarlos en forma mensual."
 
 [[recomendaciones]]
 recomendacion_id = "REC-GEST-02"
-observacion = ""
+observacion = "Una vez instalado el remarcador o medidor propio, registrar cada mes los kWh del restaurante y el consumo de GLP (unos 45 kg/mes)."
 
 [[recomendaciones]]
 recomendacion_id = "REC-GEST-03"
 prioridad = "media"
-observacion = ""
+observacion = "Hacer una charla breve al personal de cocina y servicio sobre manejo de puertas de frío, encendido de freidora y cocina solo cuando se usan, y uso de extractores."
 
 [[recomendaciones]]
 recomendacion_id = "REC-GEST-04"
 prioridad = "alta"
-observacion = ""
+observacion = "Definir una rutina de cierre con lista de verificación: apagar freidora, cocina, extractores e iluminación del salón, manteniendo solo los equipos de frío."
 
 [[recomendaciones]]
 recomendacion_id = "REC-KB-GESTO-01"
 prioridad = "media"
-observacion = ""
+observacion = "Complementar con prácticas como usar tapas en la cocción, ajustar la llama al tamaño de la olla y precalentar la freidora solo antes del servicio."
 
 [[recomendaciones]]
 recomendacion_id = "REC-ILUM-02"
-observacion = ""
+observacion = "Separar la iluminación del salón, la cocina y las zonas de apoyo, y ajustar los niveles de luz al uso de cada espacio, que hoy no están normalizados."
 
 [[recomendaciones]]
 recomendacion_id = "REC-ILUM-03"
-observacion = ""
+observacion = "Incluir la limpieza de las 30 luminarias en la rutina de aseo, con especial atención a las de cocina, expuestas a grasa y vapor."
 
 [[recomendaciones]]
 recomendacion_id = "REC-KB-REFR-01"
 prioridad = "media"
-observacion = ""
+observacion = "Verificar a diario las temperaturas de los 3 visicoolers y el refrigerador dual y ajustarlas según el producto (bebidas, coctelería, insumos)."
 
 [[recomendaciones]]
 recomendacion_id = "REC-REFR-01"
 prioridad = "media"
-observacion = ""
+observacion = "Diferenciar el uso de los visicoolers según la demanda del servicio, evaluando concentrar productos y apagar alguno en temporada baja."
 
 [[recomendaciones]]
 recomendacion_id = "REC-REFR-02"
 prioridad = "alta"
-observacion = ""
+observacion = "Mantener una limpieza trimestral de condensadores de visicoolers, refrigerador y congeladores, coordinada con las visitas del técnico."
 
 [[recomendaciones]]
 recomendacion_id = "REC-REFR-04"
-observacion = ""
+observacion = "Ajustar los visicoolers de bebidas a unos 4–7 °C, el refrigerador a unos 3–5 °C y los congeladores a unos -18 °C, verificando con termómetro."
 
 [[recomendaciones]]
 recomendacion_id = "REC-TAR-04"
-observacion = ""
+observacion = "Instalar un remarcador para el restaurante dentro del medidor compartido con el hotel y las tiendas, o evaluar un medidor individual, para asignar costos reales."

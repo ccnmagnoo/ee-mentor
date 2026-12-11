@@ -11,7 +11,9 @@ comuna: Hanga Roa
 region: Valparaíso
 rubro: Hostal
 version: 1
-generado: 2026-12-02T19:07:00.546Z
+estado: final
+origen: manual
+generado: 2026-12-11T14:38:03.334Z
 puntaje_global: 2.8
 clasificacion: Aceptable
 hallazgos: 5
@@ -163,7 +165,7 @@ Los indicadores se calculan con la generación medida y, cuando no existe medici
 
 **Recomendaciones**
 
-- **🌿 REC-ERNC-01 · Estudio e instalación de autoconsumo solar fotovoltaico** — Prioridad media · Inversión: alto costo · Plazo: Largo plazo (6-12 meses). Realizar una prefactibilidad técnica y económica considerando cubierta disponible, curva de consumo y normativa de generación distribuida. Dimensionar el sistema para maximizar el autoconsumo. **Ahorro estimado:** 20-50% del consumo eléctrico diurno.
+- **🌿 REC-ERNC-01 · Estudio e instalación de autoconsumo solar fotovoltaico** — Prioridad media · Inversión: alto costo · Plazo: Largo plazo (6-12 meses). Realizar una prefactibilidad técnica y económica considerando cubierta disponible, curva de consumo y normativa de generación distribuida. Dimensionar el sistema para maximizar el autoconsumo. **Ahorro estimado:** 20-50% del consumo eléctrico diurno. **Observación:** Dimensionar el sistema fotovoltaico proyectado según el consumo real (unos 530 kWh/mes), considerando la estacionalidad turística y la normativa de conexión vigente en la isla.
 
 #### Oportunidades de optimización y seguimiento
 
@@ -261,6 +263,8 @@ Instalar fotocélula o reloj astronómico, sectorizar los circuitos de fachada, 
 
 **Beneficio esperado:** Reduce el consumo nocturno, evita el encendido durante horas de luz natural y mantiene la seguridad y la imagen del establecimiento.
 
+**Observación del consultor:** Controlar la iluminación exterior y de senderos con fotocelda y temporizador, o con sensores de movimiento, para evitar que quede encendida toda la noche.
+
 #### 🎯 REC-GEST-01 · Implementar un sistema simple de gestión energética
 
 **Prioridad:** Alta · **Inversión:** Bajo costo · **Complejidad:** Media · **Ahorro estimado:** 5-15% del consumo total · **Plazo:** Mediano plazo (3-6 meses)
@@ -268,6 +272,8 @@ Instalar fotocélula o reloj astronómico, sectorizar los circuitos de fachada, 
 Designar un responsable, establecer una línea base de consumo, definir indicadores simples (kWh/mes, costo por venta o por m²) y realizar revisiones mensuales con metas de mejora.
 
 **Beneficio esperado:** Sostiene los ahorros en el tiempo, permite detectar desviaciones y prepara a la empresa para programas como el Sello de Eficiencia Energética.
+
+**Observación del consultor:** Retomar los compromisos asociados al Sello S, designar un responsable y definir metas de consumo por cabaña ocupada.
 
 **Atiende hallazgos:** GEST-01
 
@@ -279,6 +285,8 @@ Registrar mensualmente la facturación y, si es posible, instalar remarcadores o
 
 **Beneficio esperado:** Permite verificar el impacto de las medidas, comparar períodos y priorizar nuevas acciones con información confiable.
 
+**Observación del consultor:** Separar mediante remarcadores el consumo de las 4 cabañas del consumo domiciliario, para conocer el gasto real del negocio y su variación según la ocupación.
+
 **Atiende hallazgos:** GEST-02
 
 #### 📋 REC-GEST-06-GEN · Protocolo de operación por temporada y nivel de ocupación
@@ -289,6 +297,8 @@ Definir modos de operación para temporada alta, media y baja, establecer qué s
 
 **Beneficio esperado:** Evita consumos fijos innecesarios en temporada baja, mejora el control operacional y facilita la gestión energética del establecimiento.
 
+**Observación del consultor:** Definir un protocolo para cabañas desocupadas: refrigeradores apagados o en mínimo, iluminación y equipos desconectados, y reactivación antes de cada llegada.
+
 #### 📋 REC-GEST-03 · Capacitación y cultura energética
 
 **Prioridad:** Media · **Inversión:** Bajo costo · **Complejidad:** Baja · **Ahorro estimado:** 3-8% del consumo total · **Plazo:** Corto plazo (1-3 meses)
@@ -297,6 +307,8 @@ Realizar charlas breves al personal, entregar procedimientos escritos y asignar 
 
 **Beneficio esperado:** Asegura la consistencia de las buenas prácticas y aumenta la adherencia a las medidas de bajo costo.
 
+**Observación del consultor:** Preparar material breve para huéspedes y personal sobre uso de ventiladores, iluminación y agua caliente, alineado con el enfoque de sustentabilidad del alojamiento.
+
 #### 💡 REC-ILUM-03 · Plan de mantención y limpieza de luminarias
 
 **Prioridad:** Media · **Inversión:** Bajo costo · **Complejidad:** Baja · **Ahorro estimado:** 5-15% del consumo de iluminación · **Plazo:** Inmediato (0-30 días)
@@ -304,6 +316,8 @@ Realizar charlas breves al personal, entregar procedimientos escritos y asignar 
 Establecer una pauta semestral de limpieza de luminarias y difusores, revisión de conexiones y reemplazo de equipos con parpadeo o baja intensidad.
 
 **Beneficio esperado:** Recupera los niveles de iluminación diseñados, evita sobredimensionar la potencia instalada y prolonga la vida útil de los equipos.
+
+**Observación del consultor:** Incorporar a la limpieza habitual de las cabañas la limpieza de luminarias y difusores, con una frecuencia definida y registrada.
 
 **Atiende hallazgos:** ILUM-04
 
@@ -314,6 +328,8 @@ Establecer una pauta semestral de limpieza de luminarias y difusores, revisión 
 Separar circuitos por zona funcional e incorporar sensores de presencia en baños, bodegas y áreas de paso, junto con temporizadores para letreros y fachadas.
 
 **Beneficio esperado:** Reduce las horas de operación innecesarias y evita que la iluminación permanezca encendida en sectores desocupados.
+
+**Observación del consultor:** Definir niveles de iluminación por tipo de espacio (dormitorio, cocina, baño, exterior) y ajustar la cantidad y potencia de luminarias a ese perfil.
 
 **Atiende hallazgos:** ILUM-03
 
@@ -327,6 +343,8 @@ Incorporar llaves de tarjeta o sensores de presencia, temporizadores en baños y
 
 **Beneficio esperado:** Evita que las luces queden encendidas en recintos desocupados y reduce el consumo sin afectar la comodidad del huésped.
 
+**Observación del consultor:** Evaluar un interruptor general por cabaña o un sistema de llavero que corte la iluminación y los equipos no esenciales cuando el huésped sale.
+
 ### Alto costo
 
 #### 🏠 REC-ENV-03 · Aislación térmica de cubierta y muros
@@ -337,6 +355,8 @@ Incorporar aislación térmica en cubierta y muros priorizando las áreas con ma
 
 **Beneficio esperado:** Reduce la demanda de climatización de forma sostenida, mejora el confort y puede disminuir el riesgo de humedad y deterioro estructural.
 
+**Observación del consultor:** Evaluar incorporar aislación bajo la cubierta de zincalum, que hoy transmite gran parte del calor solar al interior de las cabañas de OSB.
+
 #### 🌿 REC-ERNC-01 · Estudio e instalación de autoconsumo solar fotovoltaico
 
 **Prioridad:** Media · **Inversión:** Alto costo · **Complejidad:** Alta · **Ahorro estimado:** 20-50% del consumo eléctrico diurno · **Plazo:** Largo plazo (6-12 meses)
@@ -344,6 +364,8 @@ Incorporar aislación térmica en cubierta y muros priorizando las áreas con ma
 Realizar una prefactibilidad técnica y económica considerando cubierta disponible, curva de consumo y normativa de generación distribuida. Dimensionar el sistema para maximizar el autoconsumo.
 
 **Beneficio esperado:** Reduce la dependencia de la red, estabiliza costos y mejora el posicionamiento de sostenibilidad del negocio.
+
+**Observación del consultor:** Dimensionar el sistema fotovoltaico proyectado según el consumo real (unos 530 kWh/mes), considerando la estacionalidad turística y la normativa de conexión vigente en la isla.
 
 **Atiende hallazgos:** ERNC-01
 
@@ -354,6 +376,8 @@ Realizar una prefactibilidad técnica y económica considerando cubierta disponi
 Evaluar doble vidriado hermético, láminas de control solar, aleros o persianas en las fachadas con mayor exposición. Priorizar las superficies con mayor ganancia o pérdida térmica.
 
 **Beneficio esperado:** Mejora el confort, reduce la demanda de climatización y protege los productos y mobiliario de la radiación solar.
+
+**Observación del consultor:** Instalar protección solar exterior (aleros, celosías o vegetación) en las ventanas de las cabañas con mayor exposición, para reducir las ganancias de calor sin climatización.
 
 ### Vista por uso final
 
@@ -392,7 +416,7 @@ El siguiente plan ordena las medidas según horizonte de implementación. Se sug
 
 - Se acuerda promover el desarrollo de una política de gestión energética integrada al modelo de negocio del establecimiento, orientada a mejorar progresivamente el desempeño energético de las instalaciones y fortalecer la sustentabilidad de la operación. Dicha política deberá implementarse de manera gradual, considerando la realidad operativa, capacidades de inversión y necesidades específicas del emprendimiento, incorporando acciones tales como el monitoreo de consumos, definición de metas de reducción, mantención eficiente de equipos, mejora de la envolvente térmica, optimización de la iluminación y sensibilización de trabajadores y huéspedes. Asimismo, se establece el compromiso de revisar periódicamente los avances alcanzados, priorizando medidas de bajo costo y alto impacto que contribuyan al confort de los usuarios y a la reducción de los costos operacionales asociados al consumo de energía.
 
-**Próxima visita sugerida:** 30 de noviembre de 2026
+**Próxima visita sugerida:** 01 de julio de 2027
 
 ## 5. Información complementaria
 
@@ -474,7 +498,7 @@ El puntaje global se calcula como el promedio simple de las 8 dimensiones evalua
 - **Asesor:** Carlos Campos
 - **Grado de consumo:** Moderado
 - **Clasificación global:** Aceptable
-- **Generado:** 02-12-2026, 4:07:00 p. m.
+- **Generado:** 11-12-2026, 11:38:03 a. m.
 
 ---
 

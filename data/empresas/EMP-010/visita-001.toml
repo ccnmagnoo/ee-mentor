@@ -5,13 +5,15 @@ descripcion_perfil = "El servicio concentra su operación en actividades de hosp
 usos_finales = [ "iluminacion", "refrigeracion", "climatizacion", "acs" ]
 equipos = []
 acuerdos = [ "Se acuerda promover el desarrollo de una política de gestión energética integrada al modelo de negocio del establecimiento, orientada a mejorar progresivamente el desempeño energético de las instalaciones y fortalecer la sustentabilidad de la operación. Dicha política deberá implementarse de manera gradual, considerando la realidad operativa, capacidades de inversión y necesidades específicas del emprendimiento, incorporando acciones tales como el monitoreo de consumos, definición de metas de reducción, mantención eficiente de equipos, mejora de la envolvente térmica, optimización de la iluminación y sensibilización de trabajadores y huéspedes. Asimismo, se establece el compromiso de revisar periódicamente los avances alcanzados, priorizando medidas de bajo costo y alto impacto que contribuyan al confort de los usuarios y a la reducción de los costos operacionales asociados al consumo de energía." ]
-proxima_visita = "2026-11-30"
+proxima_visita = "2027-07-01"
 observaciones = "El establecimiento se encuentra próximo a incorporar un sistema de generación fotovoltaica compuesto por 18 paneles solares, con una potencia nominal estimada entre 10 y 12 kWp, cuya instalación está programada para finales de noviembre por la empresa Solari Energía. Esta iniciativa representa un avance significativo en la incorporación de energías renovables y en la reducción de los costos operacionales asociados al consumo eléctrico. En este contexto, se acuerda realizar un dimensionamiento y evaluación del desempeño energético del sistema, con el objetivo de estimar su aporte a la demanda eléctrica del establecimiento, determinar porcentajes de autoconsumo, identificar oportunidades de optimización y establecer indicadores de seguimiento que permitan evaluar los beneficios económicos y energéticos de la inversión una vez que el sistema entre en operación."
+estado = "final"
+origen = "manual"
 schema_version = 1
 id = "VIS-001"
 empresa_id = "EMP-010"
 created_at = "2026-11-09T17:29:04.782Z"
-updated_at = "2026-12-02T19:07:00.483Z"
+updated_at = "2026-12-11T14:38:03.313Z"
 
 [[energeticos]]
 tipo = "electricidad"
@@ -129,44 +131,44 @@ justificacion = "Hay limpieza permanente de los espacios, pero se vuelve necesar
 
 [[recomendaciones]]
 recomendacion_id = "REC-ENV-01"
-observacion = ""
+observacion = "Instalar protección solar exterior (aleros, celosías o vegetación) en las ventanas de las cabañas con mayor exposición, para reducir las ganancias de calor sin climatización."
 
 [[recomendaciones]]
 recomendacion_id = "REC-ENV-03"
-observacion = ""
+observacion = "Evaluar incorporar aislación bajo la cubierta de zincalum, que hoy transmite gran parte del calor solar al interior de las cabañas de OSB."
 
 [[recomendaciones]]
 recomendacion_id = "REC-ERNC-01"
-observacion = ""
+observacion = "Dimensionar el sistema fotovoltaico proyectado según el consumo real (unos 530 kWh/mes), considerando la estacionalidad turística y la normativa de conexión vigente en la isla."
 
 [[recomendaciones]]
 recomendacion_id = "REC-GEST-01"
-observacion = ""
+observacion = "Retomar los compromisos asociados al Sello S, designar un responsable y definir metas de consumo por cabaña ocupada."
 
 [[recomendaciones]]
 recomendacion_id = "REC-GEST-02"
-observacion = ""
+observacion = "Separar mediante remarcadores el consumo de las 4 cabañas del consumo domiciliario, para conocer el gasto real del negocio y su variación según la ocupación."
 
 [[recomendaciones]]
 recomendacion_id = "REC-GEST-03"
-observacion = ""
+observacion = "Preparar material breve para huéspedes y personal sobre uso de ventiladores, iluminación y agua caliente, alineado con el enfoque de sustentabilidad del alojamiento."
 
 [[recomendaciones]]
 recomendacion_id = "REC-GEST-06-GEN"
-observacion = ""
+observacion = "Definir un protocolo para cabañas desocupadas: refrigeradores apagados o en mínimo, iluminación y equipos desconectados, y reactivación antes de cada llegada."
 
 [[recomendaciones]]
 recomendacion_id = "REC-ILUM-02"
-observacion = ""
+observacion = "Definir niveles de iluminación por tipo de espacio (dormitorio, cocina, baño, exterior) y ajustar la cantidad y potencia de luminarias a ese perfil."
 
 [[recomendaciones]]
 recomendacion_id = "REC-ILUM-03"
-observacion = ""
+observacion = "Incorporar a la limpieza habitual de las cabañas la limpieza de luminarias y difusores, con una frecuencia definida y registrada."
 
 [[recomendaciones]]
 recomendacion_id = "REC-ILUM-05-GEN"
-observacion = ""
+observacion = "Controlar la iluminación exterior y de senderos con fotocelda y temporizador, o con sensores de movimiento, para evitar que quede encendida toda la noche."
 
 [[recomendaciones]]
 recomendacion_id = "REC-ILUM-06-GEN"
-observacion = ""
+observacion = "Evaluar un interruptor general por cabaña o un sistema de llavero que corte la iluminación y los equipos no esenciales cuando el huésped sale."
