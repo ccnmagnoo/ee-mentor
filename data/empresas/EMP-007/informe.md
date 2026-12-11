@@ -13,7 +13,7 @@ rubro: Taller
 version: 1
 estado: final
 origen: manual
-generado: 2026-12-11T14:38:03.280Z
+generado: 2026-12-11T14:48:55.241Z
 puntaje_global: 2.6
 clasificacion: Aceptable
 hallazgos: 11
@@ -560,7 +560,7 @@ El puntaje global se calcula como el promedio simple de las 8 dimensiones evalua
 - **Asesor:** Carlos Campos
 - **Grado de consumo:** Ligero
 - **Clasificación global:** Aceptable
-- **Generado:** 11-12-2026, 11:38:03 a. m.
+- **Generado:** 11-12-2026, 11:48:55 a. m.
 
 ---
 

@@ -13,7 +13,7 @@ rubro: Restaurante
 version: 1
 estado: final
 origen: manual
-generado: 2026-12-11T14:33:30.555Z
+generado: 2026-12-11T14:41:19.956Z
 puntaje_global: 2.6
 clasificacion: Aceptable
 hallazgos: 15
@@ -708,7 +708,7 @@ El puntaje global se calcula como el promedio simple de las 5 dimensiones evalua
 - **Asesor:** Carlos Campos
 - **Grado de consumo:** Moderado
 - **Clasificación global:** Aceptable
-- **Generado:** 11-12-2026, 11:33:30 a. m.
+- **Generado:** 11-12-2026, 11:41:19 a. m.
 
 ---
 

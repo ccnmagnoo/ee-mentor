@@ -13,7 +13,7 @@ rubro: Hostal
 version: 1
 estado: final
 origen: manual
-generado: 2026-12-11T14:38:03.334Z
+generado: 2026-12-11T14:49:56.341Z
 puntaje_global: 2.8
 clasificacion: Aceptable
 hallazgos: 5
@@ -498,7 +498,7 @@ El puntaje global se calcula como el promedio simple de las 8 dimensiones evalua
 - **Asesor:** Carlos Campos
 - **Grado de consumo:** Moderado
 - **Clasificación global:** Aceptable
-- **Generado:** 11-12-2026, 11:38:03 a. m.
+- **Generado:** 11-12-2026, 11:49:56 a. m.
 
 ---
 

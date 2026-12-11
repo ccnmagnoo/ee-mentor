@@ -6,7 +6,7 @@ region = "Valparaíso"
 rubro = "Almacén / minimarket"
 contacto = "Silvia Moraga Salas"
 telefono = "+56982148263"
-correo = "banquetsilvia@hotmail.com"
+correo = "banquetesilvia@hotmail.com"
 trabajadores = 4
 superficie_m2 = 80
 observaciones = "Descripción del negocio para reporte energético\r\n\r\nLa empresa inició sus operaciones en agosto de 2020 como un emprendimiento familiar, surgido a partir de la experiencia previa de sus propietarios en el rubro gastronómico. Su modelo de negocio se orienta a la comercialización de productos de necesidades básicas, incluyendo abarrotes, alimentos, bebidas, cigarrillos y otros artículos de consumo habitual, privilegiando la oferta de productos provenientes de productores locales.\r\n\r\nSi bien cuenta con una trayectoria relativamente reciente en el formato de minimarket, ha logrado consolidar una propuesta diferenciadora mediante la elaboración y venta de alimentos preparados en sus propias instalaciones, tales como sándwiches, café y otros productos alimenticios. Asimismo, participa en iniciativas de apoyo comunitario asociadas al programa municipal “Pro-Empleo” del 2020, ofreciendo alimentos a precios accesibles, en muchos casos cercanos a los $1.000 o a valores de bajo costo.\r\n\r\nComo parte de su identidad comercial, el establecimiento no comercializa bebidas alcohólicas, considerando su ubicación frente a un entorno deportivo y familiar. Esta decisión constituye un elemento distintivo de su propuesta de valor y refleja su compromiso con el bienestar de la comunidad. Esto se consolidad que en materia de responsabilidad social empresarial, el negocio mantiene una participación activa en actividades comunitarias, promoviendo y apoyando eventos deportivos, familiares y de vida saludable, fortaleciendo así su vínculo con el entorno local y contribuyendo al desarrollo de hábitos saludables entre sus clientes y vecinos. Dicho compromiso se extiende a aspectos ambientales y energéticos para el uso responsable de la energía en post del desarrollo sostenible de la isla."
@@ -16,7 +16,7 @@ longitud = -109.4303547
 schema_version = 1
 id = "EMP-006"
 created_at = "2026-11-04T13:18:18.582Z"
-updated_at = "2026-12-02T14:56:09.869Z"
+updated_at = "2026-12-11T14:47:48.423Z"
 
 [sistema_fotovoltaico]
 estado = "en_evaluacion"
